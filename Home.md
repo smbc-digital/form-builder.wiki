@@ -12,6 +12,7 @@ Use buttons to allow navigation between flows.
 
 *  [Checkbox](https://github.com/smbc-digital/form-builder/wiki/Checkbox)
 
+Let users select one or more options with checkboxes.
 
 *  [DateInput](https://github.com/smbc-digital/form-builder/wiki/DateInput)
 
