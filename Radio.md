@@ -7,34 +7,53 @@
         * Options[*object*] __*__
             * Text (*string*) __*__
             * Value (*string*) __*__
-            * Hint (*string*)
         * CustomValidationMessage (*string*)
         * Hint (*string*)
         * Optional (*boolean*)
-        * TargetMapping (*string*)  
+        * TargetMapping (*string*)
 
 ## Example Json
 
 ###  Radio JSON example:
  ```json
- {
-    "Type": "Radio",
-    "Properties": {
-      "QuestionId": "radButton",
-      "Label": "Do you like things?",
-      "Hint": "<strong>Things</strong> like this and that",
-      "Optional": true,
-      "Options": [
-        {
-          "Text": "Yes",
-          "Value": "yes",
-          "Hint": "<strong>This</strong> is an affirmative response."
-        },
-        {
-          "Text": "No",
-          "Value": "no",
-          "Hint": "This is a negative response."
+{
+          "Type": "Select",
+          "Properties": {
+            "QuestionId": "select",
+            "Label": "Favourite day of the week",
+            "Hint": "This is the <strong> hint </strong>",
+            "CustomValidationMessage": "Awooga",
+            "Optional": false,
+            "Options": [
+              {
+                "Text": "Sunday",
+                "Value": "sunday"
+              },
+              {
+                "Text": "Monday",
+                "Value": "monday"
+              },
+              {
+                "Text": "Tuesday",
+                "Value": "tuesday"
+              },
+              {
+                "Text": "Wednesday",
+                "Value": "wednesday"
+              },
+              {
+                "Text": "Thursday",
+                "Value": "thursday"
+              },
+              {
+                "Text": "Friday",
+                "Value": "friday"
+              },
+              {
+                "Text": "Saturday",
+                "Value": "saturday"
+              }
+            ]
+          }
         }
-      ]
- }
- ```
+```
