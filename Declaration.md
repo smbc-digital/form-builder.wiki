@@ -1,4 +1,4 @@
-# Checkbox
+# Declaration
 
 ## Properties
    * <a name="checkboxprops">**Checkbox**</a>
@@ -8,4 +8,8 @@
         * CustomValidationMessage (*string*)
         * Hint (*string*)
         * Optional (*boolean*)
-        * TargetMapping (*string*)  
+        * TargetMapping (*string*)
+        * LegendAsH1 (*boolean*)
+        * 
+
+ 
