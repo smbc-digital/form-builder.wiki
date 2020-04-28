@@ -19,7 +19,7 @@ Let users select one or more options with checkboxes.
 
 *  [Declaration](https://github.com/smbc-digital/form-builder/wiki/Declaration)
 
-Let users select one or more options with checkboxes.
+Let users accept declaration
 
 *  [DateInput](https://github.com/smbc-digital/form-builder/wiki/DateInput)
 
