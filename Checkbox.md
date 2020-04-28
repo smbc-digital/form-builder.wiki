@@ -1,5 +1,8 @@
 # Checkbox
 
+## Related
+* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+
 ## Properties
    * <a name="checkboxprops">**Checkbox**</a>
         * Label (*string*) __*__
