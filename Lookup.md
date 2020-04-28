@@ -1,10 +1,25 @@
 ## Lookup
-Lookup allows the reuse of Options for certain element types list below. If a lookup and options within the element are declared the lookup properties will be appended after the options declared within properties.
+Lookup allows the reuse of Options for certain element types list below. If a lookup and options are declared the lookup properties will be appended after the options declared within properties.
 
 ## Valid on Element types
 * [Checkbox](https://github.com/smbc-digital/form-builder/wiki/Checkbox/)
 * [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio/)
 * [Select](https://github.com/smbc-digital/form-builder/wiki/Radio/)
+
+### Lookup json example
+```json
+[
+  {
+    "Text": "Apples",
+    "Value": "Apples",
+    "Hint": "Golden Delicious are amazing"
+  },
+  {
+    "Text": "Pear",
+    "Value": "Pear"
+  }
+]
+```
 
 ## Example Json
 ### Example with lookup data source
