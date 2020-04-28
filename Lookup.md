@@ -2,9 +2,9 @@
 Lookup allows the reuse of Options for certain element types list below. If a lookup and options within the element are declared the lookup properties will be appended after the options declared within properties.
 
 ## Valid on Element types
-* Checkbox
-* Radio
-* Select
+* [Checkbox](https://github.com/smbc-digital/form-builder/wiki/Checkbox/)
+* [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio/)
+* [Select](https://github.com/smbc-digital/form-builder/wiki/Radio/)
 
 ## Example Json
 ### Example with lookup data source
