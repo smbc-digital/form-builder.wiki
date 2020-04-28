@@ -1,5 +1,8 @@
 # Select
 
+## Related
+* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+
 ## Properties
    * <a name="radioprops">**Radio**</a>
         * Label (*string*) __*__
