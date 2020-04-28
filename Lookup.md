@@ -1,0 +1,39 @@
+## Lookup
+Lookup allows the reuse of Options for certain element types list below. If a lookup and options within the element are declared the lookup properties will be appended after the options declared within properties.
+
+## Valid on Element types
+* Checkbox
+* Radio
+* Select
+
+## Example Json
+### Example with lookup data source
+```json
+{
+                    "Type": "Checkbox",
+                    "Lookup": "fruits",
+                    "Properties": {
+                        "Hint": "You can select <strong>more than one option</strong>",
+                        "Label": "The options within this checkbox are located within an external template",
+                        "QuestionId": "CheckBoxList"
+                    }
+                }
+```
+
+### Example with lookup data source and additonal form options
+```json
+{
+             "Type": "Checkbox",
+             "Lookup": "fruits",
+             "Properties": {
+                 "Hint": "You can select <strong>more than one option</strong>",
+                 "Label": "The options within this checkbox are located within an external template",
+                 "QuestionId": "CheckBoxList",
+                 "Options": [
+                  {
+                      "Value": "apple",
+                     "Text": "Apple"
+                  }]
+              }
+}
+```
