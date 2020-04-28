@@ -1,5 +1,8 @@
 # Formbuilder wiki
 
+## Element Properties
+*  [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
+
 ## Elements Guide 
 
 *  [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
