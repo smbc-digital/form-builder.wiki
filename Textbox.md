@@ -16,7 +16,7 @@
         * Min (*string*) (maxium value in integer e.g '0')
         * Email (*boolean*) (required to validate it as an email address)
         * Postcode (*boolean*) (need this to validate it as a postcode e.g. L15 3HJ)
-        * Tel (*boolean*) (sets autofill for a phone number field to be "tel")
+        * Telephone (*boolean*) (sets autofill for a phone number field to be "tel")
 
 
 ## Example Json
