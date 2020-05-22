@@ -3,6 +3,7 @@
 ## Properties
    * <a name="textboxprops">**Textbox**</a>
         * Label (*string*) __*__
+        * LabelAsH1 (*boolean*) For pages with a single question this should be true
         * QuestionId (*string*) __*__
         * CustomValidationMessage (*string*)
         * Hint (*string*)
