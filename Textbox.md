@@ -17,6 +17,7 @@
         * Email (*boolean*) (required to validate it as an email address)
         * Postcode (*boolean*) (need this to validate it as a postcode e.g. L15 3HJ)
         * Telephone (*boolean*) (sets autofill for a phone number field to be "tel")
+        * Purpose (*string*) (required for autocomplete fields; refer to [w3 for guidance](https://www.w3.org/TR/html52/sec-forms.html#autofilling-form-controls-the-autocomplete-attribute))
 
 
 ## Example Json
@@ -65,7 +66,8 @@
       "Label": "Email address",
       "Hint": "ie: someone@example.com",
       "CustomValidationMessage": "Check the email address and try again",
-      "Email": true
+      "Email": true,
+      "Purpose": "email"
     }
   }
 ```
@@ -77,7 +79,8 @@
     "Properties": {
       "QuestionId": "postcode",
       "Label": "Postcode",
-      "Postcode": true
+      "Postcode": true,
+      "Purpose": "postal-code"
     }
   }
 ```
@@ -89,7 +92,8 @@
     "Properties": {
       "QuestionId": "stopckportPostcode",
       "Label": "Postcode",
-      "StockportPostcode": true
+      "StockportPostcode": true,
+      "Purpose": "postal-code"
     }
   }
 ```
@@ -101,7 +105,8 @@
     "Properties": {
       "QuestionId": "phoneNumber",
       "Label": "Phone Number",
-      "Tel": true
+      "Tel": true,
+      "Purpose": "tel"
     }
   }
 ```
