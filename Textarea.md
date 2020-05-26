@@ -9,7 +9,8 @@
         * Hint (*string*)
         * MaxLength (*int*) (defaults to 200)
         * Optional (*boolean*) (defaults to false)
-        * TargetMapping (*string*)  
+        * TargetMapping (*string*)
+        * DisplayCharacterCount (*boolean*) (defaults to false)  
 
 ## Example Json
 
