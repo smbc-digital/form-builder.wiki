@@ -23,21 +23,18 @@
 
 ###  Address example:
 ```json
-    {
-        "Type": "Address",
-            "Properties": {
-                "QuestionId": "customers-address",
-                "AddressProvider": "Fake",
-                "PostcodeLabel": "Postcode",
-                "AddressLabel": "Address",
-                "Hint": "This is an additional hint",
-                "SelectHint": "Select the address below",
-                "MaxLength": "10",
-                "Optional": false,
-                "CustomValidationMessage": "This is postcode custom validation message",
-                "SelectCustomValidationMessage": "This is select address custom validation message",
-                "StockportPostcode": true,
-                "AddressIAG": "Address Information and Guidance"
-            }
-    }
+        {
+          "Type": "Address",
+          "Properties": {
+            "QuestionId": "address",
+            "AddressProvider": "Fake",
+            "StrongLabel": true,
+            "SelectLabel": "Select an address",
+            "AddressLabel": "Enter your postcode",
+            "AddressManualLabel": "Enter your address",
+            "MaxLength": 60,
+            "Optional": false,
+            "StockportPostcode": true
+          }
+        }
 ```
