@@ -23,6 +23,11 @@
 
 ###  Address example:
 ```json
+    {
+      "Title": "What is your home address?",
+      "PageSlug": "address",
+      "HideBackButton": true,
+      "Elements": [
         {
           "Type": "Address",
           "Properties": {
@@ -33,8 +38,15 @@
             "AddressLabel": "Enter your postcode",
             "AddressManualLabel": "Enter your address",
             "MaxLength": 60,
-            "Optional": false,
             "StockportPostcode": true
           }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "nextStep",
+            "Text": "Continue"
+          }
         }
+      ]
 ```
