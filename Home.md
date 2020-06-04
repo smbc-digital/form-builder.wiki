@@ -1,5 +1,9 @@
 # Formbuilder wiki
 
+## Pages
+
+*  Success
+
 ## Element Properties
 *  [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 
