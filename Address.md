@@ -50,3 +50,6 @@
 ```
 
 ![info-search](https://user-images.githubusercontent.com/35955528/83885525-61de7000-a73e-11ea-8222-4c01f38a7c47.png)
+![info-select](https://user-images.githubusercontent.com/35955528/83885713-a538de80-a73e-11ea-8b1d-72b8ea0108a1.png)
+![info-manual](https://user-images.githubusercontent.com/35955528/83885709-a4a04800-a73e-11ea-8187-51592b4ac823.png)
+
