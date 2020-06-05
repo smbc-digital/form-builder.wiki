@@ -6,7 +6,6 @@
     * AddressProvider (*string*) __*__
     * PostcodeLabel (*string*) __*__
     * AddressLabel (*string*) __*__
-    * AddressManualLabel (*string*) __*__
     * Hint (*string*) (hint which appears above the postcode input)
     * SelectHint (*string*) (hint which appears above the select input)
     * AddressManualHint (*string*) (hint which appears above the manual address inputs)
@@ -36,7 +35,6 @@
             "StrongLabel": true,
             "SelectLabel": "Select an address",
             "AddressLabel": "Enter your postcode",
-            "AddressManualLabel": "Enter your address",
             "MaxLength": 60,
             "StockportPostcode": true
           }
