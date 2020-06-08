@@ -10,11 +10,11 @@
 |  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list |  |
 |  Optional                |     bool    | ❌  |  true |  |
 |  StockportPoscode        |     bool    | ❌  |  false |  |
-| CustomValidationMessage  |     string  | ❌  |        | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
-|  SelectCustomValidationMessage        |     string | ❌  |  | Set a custom validation message for when user does not select an address from the dropdown |
-|  TargetMapping           |     string  | ❌  |  |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
+|  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an address from the dropdown |
+|  TargetMapping           |     string  | ❌  | ❌ |  |
 |  AdressIAG               |     string  | ❌  | You must live in Stockport. |  |
-|  StrongLabel             |     bool    | ❌  |  |  |
+|  StrongLabel             |     bool    | ❌  | false |  |
 
 
 ## Example Json
