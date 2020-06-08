@@ -17,7 +17,7 @@
 |  StrongLabel             |     bool    | ❌  | false |  |
 
 
-## Example Json
+## Example DS Json for address
 
 ###  Address example:
 ```json
@@ -46,7 +46,28 @@
       ]
 ```
 
+|  Key | Property                          |
+|------|-----------------------------------|
+|  1   |    Page:Title                     |
+|  2   |    StockportPoscode               |
+|  3   |    AddressLabel                   |
+
 ![info-search](https://user-images.githubusercontent.com/35955528/83885525-61de7000-a73e-11ea-8222-4c01f38a7c47.png)
+
+|  Key | Property                          |
+|------|-----------------------------------|
+|  1   |    Page:Title                     |
+|  2   |    SelectLabel                    |
+|  3   |    AddressManualLinkText          |
+|  4   |    Page:Button                    |
+
 ![info-select](https://user-images.githubusercontent.com/35955528/83885713-a538de80-a73e-11ea-8b1d-72b8ea0108a1.png)
+
+|  Key | Property                                                                     |
+|------|------------------------------------------------------------------------------|
+|  1   |    Page:Title                                                                |
+|  2   |    This IAG will only appear if the users search postcode returns 0 results  |
+|  3   |    Page:Button                                                               |
+
 ![info-manual](https://user-images.githubusercontent.com/35955528/83885709-a4a04800-a73e-11ea-8187-51592b4ac823.png)
 
