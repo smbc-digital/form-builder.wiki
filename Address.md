@@ -15,7 +15,8 @@
 |  TargetMapping           |     string  | ❌  | ❌ |  |
 |  AdressIAG               |     string  | ❌  | You must live in Stockport. |  |
 |  StrongLabel             |     bool    | ❌  | false |  |
-
+|  MaxLength               |     int     | ❌  | 200   |  |
+|  LabelAsH1               |     bool    | ❌  | false |  |
 
 ## Example DS Json for address
 
