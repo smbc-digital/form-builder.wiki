@@ -9,7 +9,7 @@
 |  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
 |  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the defauly link text for navigating to the manual address view |
 |  Optional                |     bool    | ❌  |  true |  |
-|  StockportPoscode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the adressIAG message if enabled |
+|  StockportPostcode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the adressIAG message if enabled |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an address from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -51,7 +51,7 @@
 |------|------------------------------------------------------------------------------|
 |  1   |    Page:Title                                                                |
 |  2   |    Page:Button                                                               |
-|  3   |    StockportPostcode/dressIAG              |
+|  3   |    StockportPostcode/AdressIAG              |
 |  4   |    AddressLabel                            |
 |  5   |    SelectLabel                             |
 |  6   |    AddressManualLinkText                   |
