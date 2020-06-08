@@ -46,29 +46,16 @@
         }
       ]
 ```
-
-|  Key | Property                          |
-|------|-----------------------------------|
-|  1   |    Page:Title                     |
-|  2   |    StockportPoscode               |
-|  3   |    AddressLabel                   |
-
-![info-search](https://user-images.githubusercontent.com/35955528/83885525-61de7000-a73e-11ea-8222-4c01f38a7c47.png)
-
-|  Key | Property                          |
-|------|-----------------------------------|
-|  1   |    Page:Title                     |
-|  2   |    SelectLabel                    |
-|  3   |    AddressManualLinkText          |
-|  4   |    Page:Button                    |
-
-![info-select](https://user-images.githubusercontent.com/35955528/83885713-a538de80-a73e-11ea-8b1d-72b8ea0108a1.png)
+![info-manual](https://user-images.githubusercontent.com/35955528/84031572-d1966a00-a98d-11ea-9a16-f8e042fda812.png)
+![info-search](https://user-images.githubusercontent.com/35955528/84031574-d22f0080-a98d-11ea-8317-0d6dae40e21a.png)
+![info-select](https://user-images.githubusercontent.com/35955528/84031575-d2c79700-a98d-11ea-9af3-f52e6bdff3bc.png)
 
 |  Key | Property                                                                     |
 |------|------------------------------------------------------------------------------|
 |  1   |    Page:Title                                                                |
-|  2   |    This IAG will only appear if the users search postcode returns 0 results  |
-|  3   |    Page:Button                                                               |
-
-![info-manual](https://user-images.githubusercontent.com/35955528/83885709-a4a04800-a73e-11ea-8187-51592b4ac823.png)
-
+|  2   |    Page:Button                                                               |
+|  3   |    StockportPostcode              |
+|  4   |    AddressLabel                   |
+|  5   |    SelectLabel                    |
+|  6   |    AddressManualLinkText          |
+|  7   |    This IAG will only appear if the users search postcode returns 0 results  |
