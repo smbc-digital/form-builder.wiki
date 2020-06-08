@@ -3,27 +3,21 @@
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |   |
-|  AddressProvider         |    string   | ✔️  |  ❌ |   |
+|  AddressProvider         |    enum     | ✔️  |  ❌ |   |
 |  AddressLabel            |     string  | ✔️  |  ❌ |   |
+|  SelectLabel             |     string  | ✔️  |  ❌ |   |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
+|  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
+|  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
+|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list |  |
+|  Optional                |     bool    | ❌  |  true |  |
+|  StockportPoscode        |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |        | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
+|  SelectCustomValidationMessage        |     string | ❌  |  | Set a custom validation message for when user does not select an address from the dropdown |
+|  TargetMapping           |     string  | ❌  |  |  |
+|  AdressIAG               |     string  | ❌  | You must live in Stockport. |  |
+|  StrongLabel             |     bool    | ❌  |  |  |
 
-## Properties
-  * <a name="Address">**Address**</a>
-    * QuestionId (*string*) __*__
-    * AddressProvider (*string*) __*__
-    * AddressLabel (*string*) __*__
-    * SelectLabel (*string*) __*__
-    * Hint (*string*) (hint which appears above the postcode input)
-    * SelectHint (*string*) (hint which appears above the select input)
-    * AddressManualHint (*string*) (hint which appears above the manual address inputs)
-    * AddressManualLinkText (*string*) (Default: 'I cannot find my address in the list')
-    * MaxLength (*string*)
-    * Optional (*boolean*)
-    * StockportPoscodde (*boolean*)
-    * CustomValidationMessage (*string*) (Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode.
-    * SelectCustomValidationMessage (*string*) (Set a custom validation message for when user does not select an address from the             dropdown)
-    * TargetMapping (*string*)
-    * AdressIAG (*string*)
-    * StrongLabel (*bool*)
 
 ## Example Json
 
