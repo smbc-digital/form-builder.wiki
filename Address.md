@@ -1,22 +1,22 @@
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |   |
-|  AddressProvider         |    enum     | ✔️  |  ❌ |   |
-|  AddressLabel            |     string  | ✔️  |  ❌ |   |
-|  SelectLabel             |     string  | ✔️  |  ❌ |   |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  AddressProvider         |    enum     | ✔️  |  ❌ |  Address provider used for address data lookup |
+|  AddressLabel            |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
 |  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
-|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list |  |
+|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the defauly link text for navigating to the manual address view |
 |  Optional                |     bool    | ❌  |  true |  |
-|  StockportPoscode        |     bool    | ❌  |  false |  |
+|  StockportPoscode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the adressIAG message if enabled |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an address from the dropdown |
-|  TargetMapping           |     string  | ❌  | ❌ |  |
-|  AdressIAG               |     string  | ❌  | You must live in Stockport. |  |
-|  StrongLabel             |     bool    | ❌  | false |  |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  AdressIAG               |     string  | ❌  | You must live in Stockport. | Ability to change the AddressIAG displayed when StockportPoscode is enabled |
+|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
-|  LabelAsH1               |     bool    | ❌  | false |  |
+|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
 ## Example DS Json for address
 
@@ -51,10 +51,10 @@
 |------|------------------------------------------------------------------------------|
 |  1   |    Page:Title                                                                |
 |  2   |    Page:Button                                                               |
-|  3   |    StockportPostcode              |
-|  4   |    AddressLabel                   |
-|  5   |    SelectLabel                    |
-|  6   |    AddressManualLinkText          |
+|  3   |    StockportPostcode/dressIAG              |
+|  4   |    AddressLabel                            |
+|  5   |    SelectLabel                             |
+|  6   |    AddressManualLinkText                   |
 |  7   |    This IAG will only appear if the users search postcode returns 0 results  |
 
 ![info-manual](https://user-images.githubusercontent.com/35955528/84031572-d1966a00-a98d-11ea-9a16-f8e042fda812.png)
