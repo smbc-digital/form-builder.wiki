@@ -1,15 +1,21 @@
 # Address
 
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |   |
+|  AddressProvider         |    string   | ✔️  |  ❌ |   |
+|  AddressLabel            |     string  | ✔️  |  ❌ |   |
+
 ## Properties
   * <a name="Address">**Address**</a>
     * QuestionId (*string*) __*__
     * AddressProvider (*string*) __*__
-    * PostcodeLabel (*string*) __*__
     * AddressLabel (*string*) __*__
+    * SelectLabel (*string*) __*__
     * Hint (*string*) (hint which appears above the postcode input)
     * SelectHint (*string*) (hint which appears above the select input)
     * AddressManualHint (*string*) (hint which appears above the manual address inputs)
-    * AddressManualLinkText(*string*) (Default: 'I cannot find my address in the list')
+    * AddressManualLinkText (*string*) (Default: 'I cannot find my address in the list')
     * MaxLength (*string*)
     * Optional (*boolean*)
     * StockportPoscodde (*boolean*)
@@ -17,6 +23,7 @@
     * SelectCustomValidationMessage (*string*) (Set a custom validation message for when user does not select an address from the             dropdown)
     * TargetMapping (*string*)
     * AdressIAG (*string*)
+    * StrongLabel (*bool*)
 
 ## Example Json
 
@@ -34,9 +41,7 @@
             "AddressProvider": "Fake",
             "StrongLabel": true,
             "SelectLabel": "Select an address",
-            "AddressLabel": "Enter your postcode",
-            "MaxLength": 60,
-            "StockportPostcode": true
+            "AddressLabel": "Enter your postcode"
           }
         },
         {
