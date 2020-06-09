@@ -1,6 +1,10 @@
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id | 
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
+|  Optional                |     bool    | ❌  |  true |  |
+|  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
 
 
 # DateInput
