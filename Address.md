@@ -9,11 +9,11 @@
 |  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
 |  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the defauly link text for navigating to the manual address view |
 |  Optional                |     bool    | ❌  |  true |  |
-|  StockportPostcode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the adressIAG message if enabled |
+|  StockportPostcode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the addressIAG message if enabled |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an address from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  AdressIAG               |     string  | ❌  | You must live in Stockport. | Ability to change the AddressIAG displayed when StockportPoscode is enabled |
+|  AddressIAG              |     string  | ❌  | You must live in Stockport. | Ability to change the AddressIAG displayed when StockportPoscode is enabled |
 |  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
@@ -65,7 +65,7 @@
             "SelectLabel": "Select an address",
             "LabelAsH1": true,
             "StockportPostcode": true,
-            "AdressIAG": "The address you enter must be within stockport",
+            "AddressIAG": "The address you enter must be within stockport",
             "TargetMapping": "customer.address",
             "CustomValidationMessage": "Please enter a valid postcode",
             "SelectCustomValidationMessage": "Please select an address",
@@ -90,7 +90,7 @@
 |------|------------------------------------------------------------------------------|
 |  1   |    Page:Title                                                                |
 |  2   |    Page:Button                                                               |
-|  3   |    StockportPostcode/AdressIAG              |
+|  3   |    StockportPostcode/AddressIAG              |
 |  4   |    AddressLabel                            |
 |  5   |    SelectLabel                             |
 |  6   |    AddressManualLinkText                   |
