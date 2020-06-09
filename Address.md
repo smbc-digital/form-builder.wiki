@@ -34,7 +34,46 @@
             "AddressProvider": "Fake",
             "StrongLabel": true,
             "SelectLabel": "Select an address",
-            "AddressLabel": "Enter your postcode"
+            "AddressLabel": "Enter your postcode",
+          }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "nextStep",
+            "Text": "Continue"
+          }
+        }
+      ]
+```
+
+
+###  All possible properties example:
+```json
+    {
+      "Title": "What is your home address?",
+      "PageSlug": "address",
+      "HideBackButton": true,
+      "Elements": [
+        {
+          "Type": "Address",
+          "Properties": {
+            "QuestionId": "address",
+            "AddressProvider": "Fake",
+            "StrongLabel": true,
+            "AddressLabel": "Enter your postcode",
+            "SelectLabel": "Select an address",
+            "LabelAsH1": true,
+            "StockportPostcode": true,
+            "AdressIAG": "The address you enter must be within stockport",
+            "TargetMapping": "customer.address",
+            "CustomValidationMessage": "Please enter a valid postcode",
+            "SelectCustomValidationMessage": "Please select an address",
+            "AddressManualLinkText": "Enter address manually",
+            "Hint": "Enter a postcode e.g. sk11aa"
+            "SelectHint":"Select a address from the dropdown or use the manual entry",
+            "AddressManualHint":"Enter your address line 1, line 2, and postcode",
+            "Optional": true
           }
         },
         {
