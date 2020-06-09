@@ -69,12 +69,6 @@
             "SelectCustomValidationMessage": "Custom street select validation message",
             "TargetMapping": "customer.street"
           }
-        },
-        {
-          "Type": "Button",
-          "Properties": {
-            "ButtonId": "nextStep"
-          }
         }
       ]
     }
