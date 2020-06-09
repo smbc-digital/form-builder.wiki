@@ -4,9 +4,9 @@
 |  OrganisationProvider    |    enum     | ✔️  |  ❌ |  Organisation provider used for organisation data lookup |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
-|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
-|  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
-|  Optional                |     bool    | ❌  |  true |  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the postcode input  |
+|  SelectHint              |     string  | ❌  |  ❌ | Hint which appears above the select input  |
+|  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a organisation) |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an organisation from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
