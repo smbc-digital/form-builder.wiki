@@ -70,7 +70,7 @@
             "CustomValidationMessage": "Please enter a valid postcode",
             "SelectCustomValidationMessage": "Please select an address",
             "AddressManualLinkText": "Enter address manually",
-            "Hint": "Enter a postcode e.g. sk11aa"
+            "Hint": "Enter a postcode e.g. sk11aa",
             "SelectHint":"Select a address from the dropdown or use the manual entry",
             "AddressManualHint":"Enter your address line 1, line 2, and postcode",
             "Optional": true
