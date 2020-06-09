@@ -5,16 +5,16 @@
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
 |  Optional                |     bool    | ❌  |  true |  |
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
-
+|  RestrictPastDate        |     bool    | ❌  |  false | Prevents user from entering a date in the past  |
+|  RestrictCurrentDate     |     bool    | ❌  |  false | Prevents user from entering todays date  |
+|  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
+|  ValidationMessageInvalidDate | string | ❌ | ❌ | Set a custom validation message for when a user enters an invalid date | 
 
 # DateInput
 
 ## Properties
   * <a name="DateInputprops">**DateInput**</a>
-    * Label (*string*) __*__
-    * QuestionId (*string*) __*__
-    * Hint (*string*)
-    * RestrictFutureDate (*boolean*) (Defaults to false. If true, it will prevent users entering a date in the future)
+    
     * RestrictPastDate (*boolean*) (Defaults to false. If true, it will prevent users entering a date in the past)
     * RestrictCurrentDate (*boolean*) (Defaults to false. If true, it will prevent users entering today's date)
     * CustomValidationMessage (*string*) (Set a custom validation message for when a user doesn't input a date)
