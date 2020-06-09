@@ -1,47 +1,17 @@
 # Formbuilder wiki
 
-## Pages
+## Formbuilder uses a json file to render and process pages for a form
 
-*  Success
-
-## Element Properties
-*  [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
-
-## Elements Guide 
-
-*  [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
-
-Let users search and select an address.
-
-*  [Button](https://github.com/smbc-digital/form-builder/wiki/Button)
-
-Use buttons to allow navigation between flows.
-
-*  [Checkbox](https://github.com/smbc-digital/form-builder/wiki/Checkbox)
-
-Let users select one or more options with checkboxes.
-
-*  [Declaration](https://github.com/smbc-digital/form-builder/wiki/Declaration)
-
-Let users accept declaration
-
-*  [DateInput](https://github.com/smbc-digital/form-builder/wiki/DateInput)
-
-
-*  [DatePicker](https://github.com/smbc-digital/form-builder/wiki/DatePicker)
-
-
-*  [FileUpload](https://github.com/smbc-digital/form-builder/wiki/FileUpload)
-
-
-*  [Image](https://github.com/smbc-digital/form-builder/wiki/Image)
-*  [Link](https://github.com/smbc-digital/form-builder/wiki/Link)
-*  [OL](https://github.com/smbc-digital/form-builder/wiki/OL)
-*  [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
-*  [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
-*  [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
-*  [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
-*  [Textarea](https://github.com/smbc-digital/form-builder/wiki/Textarea)
-*  [Textbox](https://github.com/smbc-digital/form-builder/wiki/Textbox)
-*  [Time](https://github.com/smbc-digital/form-builder/wiki/Time)
-*  [UL](https://github.com/smbc-digital/form-builder/wiki/UL)
+### Contents
+* [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
+* [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
+* [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
+* [Validators](https://github.com/smbc-digital/form-builder/wiki/Validators)
+* [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
+* [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
+* [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
+* [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
+* [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
+* [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
+* [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable-elements)
+* [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-lookups) 
