@@ -18,9 +18,9 @@
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
-## Example DS Json for address
+## Address examples
 
-###  Address example:
+### DS Json for address:
 ```json
     {
       "Title": "What is your home address?",
