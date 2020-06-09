@@ -39,7 +39,7 @@
           "Type": "Button",
           "Properties": {
             "ButtonId": "nextStep",
-            "Text": "Next step"
+            "Text": "Continue"
           }
         }
       ]
@@ -69,14 +69,14 @@
             "Optional": true,
             "CustomValidationMessage": "Custom org validation message",
             "SelectCustomValidationMessage": "Custom org select validation message",
-            "TargetMapping": "customer.address"
+            "TargetMapping": "customer.org"
           }
         },
         {
           "Type": "Button",
           "Properties": {
             "ButtonId": "nextStep",
-            "Text": "Next step"
+            "Text": "Continue"
           }
         }
       ]
