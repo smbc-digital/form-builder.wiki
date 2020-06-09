@@ -6,7 +6,7 @@
 |  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
-|  Optional                |     bool    | ❌  |  true |  |
+|  Optional                |     bool    | ❌  |  false|  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a street) |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an street from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
