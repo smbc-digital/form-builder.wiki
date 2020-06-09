@@ -1,3 +1,8 @@
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id | 
+
+
 # DateInput
 
 ## Properties
