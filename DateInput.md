@@ -3,25 +3,22 @@
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
-|  Optional                |     bool    | ❌  |  true |  |
+|  Optional                |     bool    | ❌  |  false |  |
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
 |  RestrictPastDate        |     bool    | ❌  |  false | Prevents user from entering a date in the past  |
 |  RestrictCurrentDate     |     bool    | ❌  |  false | Prevents user from entering todays date  |
 |  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
-|  ValidationMessageInvalidDate | string | ❌ | ❌ | Set a custom validation message for when a user enters an invalid date | 
+|  ValidationMessageInvalidDate | string | ❌ | ❌ | Set a custom validation message for when a user enters an invalid date |
+|  ValidationMessageRestrictFutureDate | string | ❌ | ❌ | Set a custom validation message for when a user enters a date in the future |
+|  ValidationMessageRestrictPastDate | string | ❌ | ❌ | Set a custom validation message for when a user enters a date in the past |
+|  ValidationMessageRestrictCurrentDate | string | ❌ | ❌ | Set a custom validation message for when a user enters todays date |
+
 
 # DateInput
 
 ## Properties
   * <a name="DateInputprops">**DateInput**</a>
-    
-    * RestrictPastDate (*boolean*) (Defaults to false. If true, it will prevent users entering a date in the past)
-    * RestrictCurrentDate (*boolean*) (Defaults to false. If true, it will prevent users entering today's date)
-    * CustomValidationMessage (*string*) (Set a custom validation message for when a user doesn't input a date)
-    * ValidationMessageInvalidDate (*string*) (Set a custom validation message for when a user enters an invalid date)
-    * ValidationMessageRestrictFutureDate (*string*) (Set a custom validation message for when a user enters a date in the future)
-    * ValidationMessageRestrictPastDate (*string*) (Set a custom validation message for when a user enters a date in the past)
-    * ValidationMessageRestrictCurrentDate (*string*) (Set a custom validation message for when a user enters today's date)
+
     * UpperLimitValidationMessage (*string*) (Set a custom validation message for when a user enters the year greater than 100 years           from today)
     * TargetMapping (*string*)  
 
