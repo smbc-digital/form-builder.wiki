@@ -12,19 +12,12 @@
 |  ValidationMessageRestrictFutureDate | string | ❌ | ❌ | Set a custom validation message for when a user enters a date in the future |
 |  ValidationMessageRestrictPastDate | string | ❌ | ❌ | Set a custom validation message for when a user enters a date in the past |
 |  ValidationMessageRestrictCurrentDate | string | ❌ | ❌ | Set a custom validation message for when a user enters todays date |
+|  UpperLimitValidationMessage | string | ❌ | ❌ | Set a custom validation message for when a user enters a year greater than the set upper limit |
+|  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
 
+## Date input examples
 
-# DateInput
-
-## Properties
-  * <a name="DateInputprops">**DateInput**</a>
-
-    * UpperLimitValidationMessage (*string*) (Set a custom validation message for when a user enters the year greater than 100 years           from today)
-    * TargetMapping (*string*)  
-
-## Example Json
-
-### Image JSON example:
+### DS Json for date input:
 ```json
     {
         "Type": "DateInput",
