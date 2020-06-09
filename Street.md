@@ -1,30 +1,81 @@
-# Street
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  StreetProvider    |    enum     | ✔️  |  ❌ |  Street provider used for street data lookup |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
+|  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
+|  Optional                |     bool    | ❌  |  true |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a street) |
+|  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an street from the dropdown |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  MaxLength               |     int     | ❌  | 200   |  |
+|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
-## Properties
-  * <a name="Street">**Street**</a>
-    * QuestionId (*string*) __*__
-    * StreetProvider (*string*) __*__ (Fake or CRM)
-    * StreetLabel (*string*) (Default: Search for a street)
-    * SelectLabel (*string*) (Default: Street)
-    * Hint (*string*) (Hint message when a user is searching for a street)
-    * SelectHint (*string*) (Hint which appear above the select)
-    * MaxLength (*string*) (Default: 200)
-    * Optional (*boolean*) (Default: false)
-    * TargetMapping (*string*)  
+## Street examples
 
-## Example Json
-
-###  Address example:
+### DS Json for street:
 ```json
-    {
+ {
+      "Title": "Enter your street",
+      "PageSlug": "street-search",
+      "HideTitle": true,
+      "Elements": [
+        {
           "Type": "Street",
           "Properties": {
-            "QuestionId": "street-address",
-            "StreetLabel": "Search for a street by name",
-            "Hint": "e.g. 'Hibbert' or 'Hibbert Lane'",
-            "SelectLabel": "Street",
-            "StreetProvider": "CRM",
-            "MaxLength": "20"
+            "QuestionId": "customersstreet",
+            "Label": "What street are you asking about?",
+            "LabelAsH1": true,
+            "StrongLabel": true,
+            "SelectLabel": "Select your street",
+            "StreetProvider": "Fake"
           }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "nextStep"
+          }
+        }
+      ]
+    }
+```
+
+
+
+###  All possible properties example:
+```json
+ {
+      "Title": "Enter your street",
+      "PageSlug": "street-search",
+      "HideTitle": true,
+      "Elements": [
+        {
+          "Type": "Street",
+          "Properties": {
+            "LabelAsH1": true,
+            "StrongLabel": true,
+            "QuestionId": "street",
+            "Label": "What street are you asking about?",
+            "SelectLabel": "Select your street",
+            "Hint": "This is an additional hint",
+            "SelectHint": "This is an additional hint",
+            "StreetProvider": "Fake",
+            "Optional": true,
+            "CustomValidationMessage": "Custom street validation message",
+            "SelectCustomValidationMessage": "Custom street select validation message",
+            "TargetMapping": "customer.street"
+          }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "nextStep"
+          }
+        }
+      ]
     }
 ```
