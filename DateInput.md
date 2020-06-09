@@ -2,6 +2,7 @@
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  LabelAsH1               |     bool    | ❌  |  ❌ | Display Label as h1 not a label  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
 |  Optional                |     bool    | ❌  |  false |  |
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
