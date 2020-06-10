@@ -1,21 +1,17 @@
-# Image
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  AltText              |    string   | ✔️  |  ❌ |  Alt text for the image |
+|  Source                   |     string  | ✔️  |  ❌ | Source url to the image  |
+|  ClassName                    |     string  | ❌  |  ❌ | Class to be applied   |
 
-## Properties
-   * <a name="imgprops">**Img** (Image)</a>
-      * AltText (*string*) __*__
-      * Source (*string*) __*__
-      * ClassName (*string*)
-
-## Example Json
-
-### Image JSON example:
+## Checkbox examples
 ```json
   {
-    "Type": "img",
-    "Properties": {
-       "Source": "http://url.com/image",
-       "AltText": "alt image text",
-       "ClassName": "image-class"
-    }
-  }
+     "Type": "img",
+          "Properties": {
+            "Source": "http://images.source.com/image.png",
+            "AltText": "Flu Jab",
+            "ClassName": "form-builder-img"
+      }
+   },
 ```
