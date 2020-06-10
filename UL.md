@@ -1,23 +1,26 @@
-# UL
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  ListItems     |    string[] | ✔️  |  ❌ | List of UL values |
 
-## Properties
-   * <a name="ulprops">**UL** (Unordered List)</a>
-      * ListItems[*string*] __*__
-      * ClassName (*string*)
 
-## Example Json
+## UL example
+![image](https://user-images.githubusercontent.com/35955528/84283881-70100000-ab33-11ea-8f56-fd018f4cd15c.png)
 
-### Unordered List JSON example:
 ```json
-{
-  "Type": "ul",
-  "Properties": {
-    "ClassName":  "indented-list",
-    "ListItems": [
-      "List Item 1",
-      "List Item 2",
-      "List Item 3"
-    ]
-  }
-}
+ {
+    "Title": "Enter your street",
+    "PageSlug": "street-search",
+    "Elements": [
+          {
+            "Type": "ul",
+            "Properties": {
+              "ListItems": [
+                "List Item 1",
+                "List Item 2",
+                "List Item 3"
+              ]
+            }
+          },
+      ]
+    }
 ```
