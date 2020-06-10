@@ -14,7 +14,7 @@
   - [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
   - [OrderedList](https://github.com/smbc-digital/form-builder/wiki/OL)
   - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
-  - [P](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+  - [P](https://github.com/smbc-digital/form-builder/wiki/P)
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
