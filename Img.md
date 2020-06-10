@@ -1,1 +1,96 @@
-gf
+## Related
+* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+* [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the options  |
+|  Optional                |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  StrongLabel             |     bool    | ❌  | true  | Labels associated to inputs are strong |
+|  LegendAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a legend |
+|  Options                 |     object  | ✔️  |  ❌   | Select options |
+
+## Checkbox examples
+### DS Json for single checkbox on a page:
+```json
+{
+  "Title": "Your hobbies",
+  "HideTitle": true,
+  "PageSlug": "your-hobbies",
+  "HideBackButton": true,
+  "Elements": [
+    {
+      "Type": "Checkbox",
+      "Properties": {
+        "QuestionId": "whatHobbies",
+        "Label": "What are your hobbies?",
+        "LegendAsH1": true,
+        "Options": [
+          {
+            "Text": "Start writing a book",
+            "Value": "book"
+          },
+          {
+            "Text": "Take a photography course",
+            "Value": "photography"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+### DS Json for checkboxes:
+```json
+  {
+    "Type": "Checkbox",
+    "Properties": {
+      "QuestionId": "whatHobbies",
+      "Label": "What are your hobbies?",
+      "StrongLabel": true,
+      "Options": [
+        {
+          "Text": "Start writing a book",
+          "Value": "book"
+        },
+        {
+          "Text": "Take a photography course",
+          "Value": "photography"
+        }
+      ]
+    }
+  }
+```
+
+### All possible properties example:
+```json
+  {
+    "Type": "Checkbox",
+    "Properties": {
+      "QuestionId": "whatHobbies",
+      "Hint": "You can select more than one option",
+      "StrongLabel": true,
+      "LegendAsH1": true,
+      "Label": "What are your hobbies?",
+      "Optional": true,
+      "TargetMapping": "customer.Hobbies",
+      "CustomValidationMessage": "Select your favorite day",
+      "Options": [
+        {
+          "Text": "Start writing a book",
+          "Value": "book"
+        },
+        {
+          "Text": "Take a photography course",
+          "Value": "photography",
+          "Hint": "You just need a phone or camera and passion for photography"
+        }
+      ]
+    }
+  }
+``` 
