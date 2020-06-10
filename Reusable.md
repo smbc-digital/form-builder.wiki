@@ -14,8 +14,7 @@ It should be valid on all element types.
 }
 ```
 
-## Example Json
-### Example with lookup data source
+### Example form with reusable element
 ```json
         {
           "Type": "Reusable",
