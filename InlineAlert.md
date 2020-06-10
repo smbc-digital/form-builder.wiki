@@ -12,7 +12,6 @@
  {
     "Title": "Enter your street",
     "PageSlug": "street-search",
-    "HideTitle": true,
     "Elements": [
          {
             "Type": "InlineAlert",
