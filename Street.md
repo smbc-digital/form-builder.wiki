@@ -10,7 +10,7 @@
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a street) |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an street from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
