@@ -1,15 +1,47 @@
-# Declaration
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  Text                    |     string  | ✔️  |  ❌ | Describes what the reason of the checkbox is  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the declaration checkbox  |
+|  Optional                |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not check the declaration checkbox |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
-## Properties
-   * <a name="checkboxprops">**Checkbox**</a>
-        * Label (*string*) __*__
-        * QuestionId (*string*) __*__
-        * Text[*string*] 
-        * CustomValidationMessage (*string*)
-        * Hint (*string*)
-        * Optional (*boolean*)
-        * TargetMapping (*string*)
-        * LegendAsH1 (*boolean*)
-        * 
+## Declaration picker examples
+### DS Json for declaration
+```json
+{
+"Title": "Required Declaration",
+   "PageSlug": "page1",
+   "HideTitle": false,
+   "Elements": [
+      {
+         "Type": "Declaration",
+         "Properties": {
+            "Label": "Declaration",
+            "QuestionId": "Declaration",
+            "Text": "I agree to the terms and conditions"
+         }
+      }
+   ]
+}
+```
 
- 
+### All possible properties example:
+```json
+{
+   "Type": "Declaration",
+   "Properties": {
+      "Label": "Declaration",
+      "LegendAsH1": true,
+      "QuestionId": "Declaration",
+      "Text": "I agree to the terms and conditions",
+      "Hint": "This is a required declaration",
+      "CustomValidationMessage": "You must agree to the terms and conditions",
+      "Optional": false,
+      "TargetMapping": "customer.Declaration"
+   }
+}
+```
