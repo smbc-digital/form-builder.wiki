@@ -10,7 +10,7 @@
 |  Optional                |     bool    | ❌  |  true |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 
@@ -66,7 +66,6 @@
             "Hint":"select hint",
             "StrongLabel": true,
             "Optional": false,
-            "Optional": true,
             "CustomValidationMessage": "Select your favorite day",
             "TargetMapping": "customer.DaysOfWeek",
             "LabelAsH1": true,
