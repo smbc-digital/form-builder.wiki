@@ -6,7 +6,7 @@
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not pick a date. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LabelAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a label |
 |  RestrictFutureDate      |     bool    | ❌  | false | Prevents users from entering a date in the future |
 |  RestrictPastDate        |     bool    | ❌  | false | Prevents users from entering a date in the past |
