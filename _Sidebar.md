@@ -22,7 +22,7 @@
   - [Textbox](https://github.com/smbc-digital/form-builder/wiki/Texbox)
   - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
   - [Unordered List](https://github.com/smbc-digital/form-builder/wiki/UL)
-  - [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-lookups)
+  - [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
   - [Submit form]()
   - [Next page]()
@@ -37,4 +37,4 @@
 - [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
-- [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
+
