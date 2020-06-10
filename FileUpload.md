@@ -1,6 +1,9 @@
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
+|  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
+|  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
+|  AllowedFileTypes |  string[] | ❌ | ".png", ".jpg", ".jpeg", ".pdf", ".docx", ".doc", ".odt" | Set the accepted file types |
 
 # FileUpload
 
