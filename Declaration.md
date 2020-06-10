@@ -9,7 +9,7 @@
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
 
-## Declaration picker examples
+## Declaration examples
 ### DS Json for declaration
 ```json
 {
