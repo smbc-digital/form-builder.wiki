@@ -2,6 +2,7 @@
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  StrongLabel             |     bool    | ❌  |  false | Display 'Day/Month/Year' labels strongly  |
 |  LabelAsH1               |     bool    | ❌  |  ❌ | Display Label as h1 not a label  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
 |  Optional                |     bool    | ❌  |  false |  |
