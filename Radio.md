@@ -1,42 +1,95 @@
-# Radio
-
 ## Related
-* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+* [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
 
-## Properties
-   * <a name="radioprops">**Radio**</a>
-        * Label (*string*) __*__
-        * QuestionId (*string*) __*__
-        * Options[*object*] __*__
-            * Text (*string*) __*__
-            * Value (*string*) __*__
-        * CustomValidationMessage (*string*)
-        * Hint (*string*)
-        * Optional (*boolean*)
-        * TargetMapping (*string*)
 
-## Example Json
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the options  |
+|  Optional                |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
+|  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend |
+|  Options                 |     object  | ✔️  |  ❌   | Select options |
 
-###  Radio JSON example:
- ```json
+
+## Radio examples
+### DS Json for single radio on a page
+```json
 {
-   "Type": "Radio",
-   "Properties": {
-     "QuestionId": "radButton",
-     "Label": "Do you like things?",
-     "Hint": "<strong>Things</strong> like this and that",
-     "Optional": true,
-     "Options": [
-       {
-         "Text": "Yes",
-         "Value": "yes",
-         "Hint": "<strong>This</strong> is an affirmative response."
-       },
-       {
-         "Text": "No",
-         "Value": "no",
-         "Hint": "This is a negative response."
-       }
-     ]
+  "Title": "Radio",
+  "HideTitle": false,
+  "PageSlug": "radio",
+  "Elements": [
+    {
+      "Type": "Radio",
+      "Properties": {
+        "QuestionId": "radButton",
+        "Label": "Do you like things?",
+        "Options": [
+          {
+            "Text": "Yes",
+            "Value": "yes"
+          },
+          {
+            "Text": "No",
+            "Value": "no"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+### DS Json for radios:
+```json
+{
+  "Type": "Radio",
+  "Properties": {
+    "QuestionId": "radButton",
+    "Label": "Do you like things?",
+    "StrongLabel": true,
+    "Options": [
+      {
+        "Text": "Yes",
+        "Value": "yes"
+      },
+      {
+        "Text": "No",
+        "Value": "no"
+      }
+    ]
+  }
+}
+```
+
+### All possible properties example:
+```json
+{
+  "Type": "Radio",
+  "Properties": {
+    "QuestionId": "radButton",
+    "Label": "Do you like things?",
+    "StrongLabel": true,
+    "Hint": "Things like shoes, clothes, gardening tools, etc.",
+    "LegendAsH1": true,
+    "Optional": true,
+    "TargetMapping": "customer.ThingsILike",
+    "CustomValidationMessage": "Select yes or no",
+    "Options": [
+      {
+        "Text": "Yes",
+        "Value": "yes",
+        "Hint": "Yes, very much!"
+      },
+      {
+        "Text": "No",
+        "Value": "no"
+      }
+    ]
+  }
 }
 ```
