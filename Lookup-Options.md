@@ -9,9 +9,19 @@ Options for checkbox, select or radio are defined as stated below.
 |  Hint                   |     ✔️  | ❌  |  ✔️ |
 
 ```json
-  {
-    "Text": "Apples",
-    "Value": "Apples",
-    "Hint": "Golden Delicious are amazing"
-  }
+"Options": [
+    {
+      "Text": "Learn a foreign language",
+      "Value": "language",
+      "Hint": "Ie: chinese, russian, romanian"
+    },
+    {
+      "Text": "Start writing a book",
+      "Value": "book"
+    },
+    {
+      "Text": "Take a photography course",
+      "Value": "photography"
+    }
+  ]
 ```
