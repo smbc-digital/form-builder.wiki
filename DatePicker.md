@@ -1,32 +1,69 @@
-# DatePicker
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the date picker input  |
+|  Optional                |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not pick a date. |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  LabelAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a label |
+|  RestrictFutureDate      |     bool    | ❌  | false | Prevents users from entering a date in the future |
+|  RestrictPastDate        |     bool    | ❌  | false | Prevents users from entering a date in the past |
+|  RestrictCurrentDate     |     bool    | ❌  | false | Prevents users from entering today's date |
+|  Max                     |     int     | ❌  | ❌    | The maximum year the user can enter |
+|  UpperLimitValidationMessage  |  string  | ❌  | ❌    | Set a custom validation message for when a user enters a date greater than today's date 100 years from now or if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value |
 
-## Properties
-  * <a name="DatePicker">**DatePicker**</a>
-    * Label (*string*) __*__
-    * QuestionId (*string*) __*__
-    * Hint (*string*)
-    * RestrictFutureDate (*boolean*) (Defaults to false. If true, it will prevent users entering a date in the future)
-    * RestrictPastDate (*boolean*) (Defaults to false. If true, it will prevent users entering a date in the past)
-    * RestrictCurrentDate (*boolean*) (Defaults to false. If true, it will prevent users entering today's date)
-    * Max (*integer*) (The maximum year the user can enter, e.g. if max is set 2500, the maximum date a user can enter is today's date  in the year 2500
-    * CustomValidationMessage (*string*) (Set a custom validation message for when a user doesn't input a date)
-    * UpperLimitValidationMessage (*string*) (Set a custom validation message for when a user enters a date greater than today's date 100 years from now OR if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value)
-    * TargetMapping (*string*)  
-
-## Example Json
-
-###  DatePicker:
+## Date picker examples
+### DS Json for a single date picker on a page:
 ```json
+{
+  "Title": "Date picker",
+  "HideTitle": true,
+  "PageSlug": "date-picker",
+  "Elements": [
     {
-          "Type": "DatePicker",
-          "Properties": {
-            "QuestionId": "passportIssued1",
-            "Label": "When was your passport issued?",
-            "Hint": "For example, 12 11 2007",
-            "RestrictFutureDate": false,
-            "RestrictPastDate": true,
-            "RestrictCurrentDate": false,
-            "CustomValidationMessage": "This field is required"
-          }
+      "Type": "DatePicker",
+      "Properties": {
+        "QuestionId": "passportIssued",
+        "Label": "When was your passport issued?",
+        "LabelAsH1": true
+      }
     }
+  ]
+}
+```
+
+### DS Json for date picker:
+```json
+{
+  "Type": "DatePicker",
+  "Properties": {
+    "QuestionId": "passportIssued",
+    "Label": "When was your passport issued?",
+    "StrongLabel": true
+  }
+}
+```
+
+### All possible properties example:
+```json
+{
+  "Type": "DatePicker",
+  "Properties": {
+    "QuestionId": "passportIssued",
+    "Label": "When was your passport issued?",
+    "StrongLabel": true,
+    "Hint": "Date picker hint",
+    "Optional": false,
+    "CustomValidationMessage": "Check the date and try again",
+    "TargeMapping": "customer.Passport",
+    "LabelAsH1": "true",
+    "RestrictFutureDate": true,
+    "RestrictPastDate": false,
+    "RestrictCurrentDate": false,
+    "Max": 2100,
+    "UpperLimitValidationMessage": "Check the year and try again"
+  }
+}
 ```
