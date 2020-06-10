@@ -45,7 +45,6 @@
           "Properties": {
             "QuestionId": "selectone",
             "Label": "Favourite day of the week",
-            "StrongLabel": true,
             "Options": [
               {
                 "Text": "Sunday",
