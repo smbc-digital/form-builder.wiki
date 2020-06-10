@@ -8,7 +8,7 @@
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  Optional                |     bool    | ❌  |  true |  |
-| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not select an option |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
