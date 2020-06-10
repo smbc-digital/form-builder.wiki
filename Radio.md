@@ -1,5 +1,6 @@
 ## Related
 * [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+* [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
 
 
 |  Property | Type  | Required  | Default Value  | Description  |
