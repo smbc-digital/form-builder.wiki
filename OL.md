@@ -1,22 +1,26 @@
-# UL
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  ListItems     |    string[] | ✔️  |  ❌ | List of OL values |
 
-## Properties
-   * <a name="olprops">**OL** (Ordered List)</a>
-      * ListItems[*string*] __*__
-      * ClassName (*string*)
 
-## Example Json
+## Ol example
+![image](https://user-images.githubusercontent.com/35955528/84283784-553d8b80-ab33-11ea-8840-291a4802c1df.png)
 
-### Ordered List JSON example:
 ```json
-{
-  "Type": "ol",
-  "Properties": {
-    "ListItems": [
-      "Ordered List Item 1",
-      "Ordered List Item 2",
-      "Ordered List Item 3"
-    ]
-  }
-}
+ {
+    "Title": "Enter your street",
+    "PageSlug": "street-search",
+    "Elements": [
+          {
+            "Type": "ol",
+            "Properties": {
+              "ListItems": [
+                "Ordered List Item 1",
+                "Ordered List Item 2",
+                "Ordered List Item 3"
+              ]
+            }
+          },
+      ]
+    }
 ```
