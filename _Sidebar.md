@@ -6,7 +6,7 @@
   - [Date Picker](https://github.com/smbc-digital/form-builder/wiki/DatePicker)
   - [Declaration](https://github.com/smbc-digital/form-builder/wiki/Declaration)
   - [File Upload](https://github.com/smbc-digital/form-builder/wiki/FileUpload)
-  - [H1-H6](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+  - [H1-H6](https://github.com/smbc-digital/form-builder/wiki/H1-H6)
   - [HR](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
   - [Image](https://github.com/smbc-digital/form-builder/wiki/Image)
   - [Inline Alert](https://github.com/smbc-digital/form-builder/wiki/InlineAlert)
