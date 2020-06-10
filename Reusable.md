@@ -1,4 +1,3 @@
-## Reusable
 Reusable elements allow you to specify a pre-built element that will be imported and used with the form/
 
 It should be valid on all element types.
