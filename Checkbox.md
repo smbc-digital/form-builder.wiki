@@ -10,7 +10,7 @@
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
+|  StrongLabel             |     bool    | ❌  | true  | Labels associated to inputs are strong |
 |  LegendAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a legend |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 
