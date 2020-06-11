@@ -14,4 +14,4 @@
 * [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 * [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
 * [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable-elements)
-* [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-lookups) 
+* [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup) 
