@@ -14,6 +14,8 @@ The success page is a required page within the form DSL. It is based off the Gov
 |  Elements                |     object[]  | ❌  |    ❌    | Set of additonal elements which can be configured to appear below the smbc-panel |
 
 ## Success page example
+![image](https://user-images.githubusercontent.com/35955528/84388080-e6703900-abeb-11ea-9d45-d020bfc0a878.png)
+
 ```json
     {
       "Title": "Thank you for submitting your views on fruit",
