@@ -19,6 +19,6 @@ _Insert some text explaining what is meant by 'elements'_
 - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
 - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
 - [Textarea](https://github.com/smbc-digital/form-builder/wiki/Textarea)
-- [Textbox](https://github.com/smbc-digital/form-builder/wiki/Texbox)
+- [Textbox](https://github.com/smbc-digital/form-builder/wiki/TextBox)
 - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
 - [Unordered List](https://github.com/smbc-digital/form-builder/wiki/UL)
