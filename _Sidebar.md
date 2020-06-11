@@ -16,7 +16,7 @@
   - [P](https://github.com/smbc-digital/form-builder/wiki/P)
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
   - [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
-  - [Reusable lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
+  - [Reusable lookup](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
   - [Textarea](https://github.com/smbc-digital/form-builder/wiki/Textarea)
