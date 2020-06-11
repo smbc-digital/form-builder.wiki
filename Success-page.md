@@ -1,7 +1,7 @@
 ## Related
 * [Design system success page](https://github.com/smbc-digital/stockportgov-design-system/wiki/Success-page-template)
 
-The success page is a required page within the form DSL. It is based off the Govuk and success pattern developed by the UX team. For use within formbuilder a page must be created with the page slug 'success'.
+The success page is a required page within the form DSL. It is based off the Govuk and success pattern developed by the UX team. For use within formbuilder a page must be created with the page slug 'success'. Your reference number will appear automatically if the service being called returns a reference number.
 
 
 
