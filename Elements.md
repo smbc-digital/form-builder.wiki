@@ -11,7 +11,7 @@ _Insert some text explaining what is meant by 'elements'_
 - [File Upload](https://github.com/smbc-digital/form-builder/wiki/FileUpload)
 - [Image](https://github.com/smbc-digital/form-builder/wiki/Image)
 - [Inline Alert](https://github.com/smbc-digital/form-builder/wiki/InlineAlert)
-- [Link](https://github.com/smbc-digital/form-builder/wiki/Link)
+- [Links](https://github.com/smbc-digital/form-builder/wiki/Links)
 - [Lookup](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 - [OrderedList](https://github.com/smbc-digital/form-builder/wiki/OL)
 - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
