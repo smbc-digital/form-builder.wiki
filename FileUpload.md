@@ -5,7 +5,7 @@
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  AllowedFileTypes |  Array[string] | ❌ | [".png", ".jpg", ".jpeg", ".pdf", ".docx", ".doc", ".odt"] | Set the accepted file types |
-|  MaxFileSize |  string |  ❌ | tbc | The maximum file size in Mb |
+|  MaxFileSize |  string |  ❌ | tbc | The maximum file size in Mb (the default value is the maximum accepted value) |
 
 ## File upload examples
 
