@@ -2,7 +2,7 @@
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
-|  StrongLabel             |     bool    | ❌  |  true | Display 'Day/Month/Year' labels strongly  |
+|  StrongLabel             |     bool    | ❌  |  true | Display label strongly  |
 |  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
 |  Optional                |     bool    | ❌  |  false |  |
