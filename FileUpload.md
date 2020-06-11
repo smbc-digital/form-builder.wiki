@@ -6,20 +6,9 @@
 |  AllowedFileTypes |  Array[string] | ❌ | [".png", ".jpg", ".jpeg", ".pdf", ".docx", ".doc", ".odt"] | Set the accepted file types |
 |  MaxFileSize |  string |  ❌ | 
 
-# FileUpload
+## File upload examples
 
-## Properties
-* <a name="FileUpload">**FileUpload**</a>
-  * QuestionId (*string*) __*__
-  * Label (*string*) __*__
-  * TargetMapping (*string*)
-  * AllowedFileTypes (*Array[string]*) (Default: .png", .jpg", .jpeg, .pdf, .docx, .doc, .odt)
-  * MaxFileSize (*string*) in Mb
-  * Optional (*boolean*) defaults to false
-
-## Example Json
-
-###  FileUpload:
+###  DS Json for file upload:
 ```json
         {
           "Type": "FileUpload",
