@@ -24,7 +24,7 @@
   - [Textbox](https://github.com/smbc-digital/form-builder/wiki/TextBox)
   - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
   - [Unordered List](https://github.com/smbc-digital/form-builder/wiki/UL)
-  - [Warning](https://github.com/smbc-digital/form-builder/wiki/UL)
+  - [Warning](https://github.com/smbc-digital/form-builder/wiki/Warning)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
   - [Submit form]()
   - [Next page]()
