@@ -1,23 +1,36 @@
-# Button
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  ButtonId              |    string   | ✔️  |  ❌ |  Unique button id |
+|  Text                  |     string  | ❌  |  Continue/ Submit - for SubmitForm behaviour | Text describing the action the button performs  |
+|  ClassName             |     string  | ❌  |  govuk-button | Adds class to the button, ie: govuk-button--secondary  |
+|  Disabled              |     bool  | ❌  |  false | Disables the button  |
 
-## Properties
-   * <a name="buttonprops">**Button**</a>
-        * Text (*string*) (defaulted to "Next step")
-        * ClassName (*string*) (defaulted to "button-primary")
-        * ButtonId (*string*)
-        * HidePreviousLink (*bool*) (defaulted to false)
-
-## Example Json
-
-### Button JSON example:
+## Button examples
+### DS Json for button:
 ```json
-  {
-    "Type": "Button",
-    "Properties": {
-      "ButtonId": "nextStep",
-      "Text": "Custom text",
-      "className": "button-secondary",
-      "HidePreviousLink": true
+{
+  "Title": "Your hobbies",
+  "PageSlug": "your-hobbies",
+  "Elements": [
+    {
+      "Type": "Button",
+      "Properties": {
+        "ButtonId": "nextStep"
+      }
     }
+  ]
+}
+```
+
+### All possible properties example:
+```json
+{
+  "Type": "Button",
+  "Properties": {
+    "ButtonId": "nextStep",
+    "Text": "Custom text",
+    "ClassName": "govuk-button--warning",
+    "Disabled": false
   }
-```  
+}
+```
