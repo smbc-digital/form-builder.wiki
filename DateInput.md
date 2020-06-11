@@ -1,4 +1,4 @@
-Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-input) for styling information and reference images
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-input) for styling information and reference images
 
 ## DSL properties
 
