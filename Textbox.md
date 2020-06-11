@@ -1,37 +1,34 @@
-# Textbox
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  StrongLabel             |     bool    | ❌  |  true | Display 'Day/Month/Year' labels strongly  |
+|  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
+|  Optional                |     bool    | ❌  |  false |  |
+|  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
+|  MaxLength               |   int  | ❌  |  200  | The maximum length of the input value |
+|  Regex                   |   string  | ❌  |  ❌ | The regex pattern for validating input |
+|  RegexValidationMessage  |   string  | ❌  | Check the {label} and try again | The validation message that appears if the input doesn't match the Regex pattern |
+|  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
+|  Numeric | bool | ❌ | false | Used to validate input as numeric |
+|  Max | string | ❌ | ❌ | Maximum integer value of input e.g. '25' |
+|  Min | string | ❌ | ❌ | Minimum integer value of input e.g. '0' |
+|  Email | bool | ❌ | false | Used to validate input as an email address (you don't need a separate Regex for email if this is true) |
+|  Postcode | bool | ❌ | false | Used to validate input as a postcode (you don't need a separate Regex for postcode if this is true) |
+|  StockportPostcode | bool | ❌ | false | Used to validate input as a Stockport postcode (you don't need a separate Regex for Stockport postcode if this is true) |
+| Purpose | string | ❓ | ❌ | Required for autocomplete fields (refer to [w3 for guidance] on which field types require this (https://www.w3.org/TR/html52/sec-forms.html#autofilling-form-controls-the-autocomplete-attribute))
 
-## Properties
-   * <a name="textboxprops">**Textbox**</a>
-        * Label (*string*) __*__
-        * LabelAsH1 (*boolean*) For pages with a single question this should be true
-        * QuestionId (*string*) __*__
-        * CustomValidationMessage (*string*)
-        * Hint (*string*)
-        * MaxLength (*int*) (defaulted to 200)
-        * Optional (*boolean*) (defaults to false)
-        * Regex (*string*) - The regex pattern to use
-        * RegexValidationMessage (*string*) -  The validation message that appears if the input does not match the Regex pattern         (Default: Check the {Label} and try again)
-        * TargetMapping (*string*)  
-        * Numeric (*boolean*) (required to validate it as an numeric input)
-        * Max (*string*) (maxium value in integer e.g '25')
-        * Min (*string*) (maxium value in integer e.g '0')
-        * Email (*boolean*) (required to validate it as an email address)
-        * Postcode (*boolean*) (need this to validate it as a postcode e.g. L15 3HJ)
-        * Telephone (*boolean*) (sets autofill for a phone number field to be "tel")
-        * Purpose (*string*) (required for autocomplete fields; refer to [w3 for guidance](https://www.w3.org/TR/html52/sec-forms.html#autofilling-form-controls-the-autocomplete-attribute))
+## Textbox examples
 
-
-## Example Json
-
-### Textbox JSON example (has to be a valid UK National Insurance Number):
+### DS Json for National Insurance textbox:
 ```json
   {
     "Type": "Textbox",
     "Properties": {
       "QuestionId": "niNumber",
       "Label": "NI Number",
-      "Hint": "e.g: AB123456Z",     
-      "Optional": false,
+      "Hint": "e.g: AB123456Z",
       "MaxLength": 9,
       "Regex": "^[A-Za-z]{2}[0-9]{6}[A-Za-z]{1}$",
       "RegexValidationMessage": "Enter a valid NI Number",
@@ -40,7 +37,7 @@
   }
 ```
 
-### Textbox Numeric example:
+### DS Json for numeric textbox :
 ```json
   {
     "Type": "Textbox",
@@ -49,7 +46,7 @@
       "Label": "How Many Children",
       "Hint": "3",
       "CustomValidationMessage": "The children should be between 0 and 20",
-      "Optional": false,
+      "Optional": true,
       "Max": 20,
       "Min": 0,
       "Numeric": true
@@ -58,7 +55,7 @@
 ```
 
 
-### Textbox Email example:
+### DS Json for email textbox :
 ```json
   {
     "Type": "Textbox",
@@ -73,7 +70,7 @@
   }
 ```
 
-### Textbox Postcode example:
+### DS Json for postcode textbox :
 ```json
   {
     "Type": "Textbox",
@@ -106,7 +103,6 @@
     "Properties": {
       "QuestionId": "phoneNumber",
       "Label": "Phone Number",
-      "Tel": true,
       "Purpose": "tel"
     }
   }
