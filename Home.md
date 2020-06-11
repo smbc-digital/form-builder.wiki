@@ -13,5 +13,5 @@
 * [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
 * [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 * [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
-* [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable-elements)
+* [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
 * [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup) 
