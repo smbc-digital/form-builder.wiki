@@ -23,11 +23,13 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "Type": "Textarea",
     "Properties": {
       "Label": "Enter your issue",
+      "LabelAsH1": true,
       "QuestionId": "issueOne",
       "CustomValidationMessage": "Custom validation message",
       "Hint": "Hint text",
       "MaxLength": "2000",
-      "Optional": true
+      "Optional": true,
+      "DisplayCharacterCount": true
     }
   }
 ```
