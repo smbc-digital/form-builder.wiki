@@ -1,20 +1,23 @@
-# Textarea
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Text-area) for styling information and reference images
 
-## Properties
-   * <a name="textboxprops">**Textbox**</a>
-        * Label (*string*) __*__
-        * LabelAsH1 (*boolean*) For pages with a single question this should be true
-        * QuestionId (*string*) __*__
-        * CustomValidationMessage (*string*)
-        * Hint (*string*)
-        * MaxLength (*int*) (defaults to 200)
-        * Optional (*boolean*) (defaults to false)
-        * TargetMapping (*string*)
-        * DisplayCharacterCount (*boolean*) (defaults to false)  
+## DSL properties
 
-## Example Json
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  StrongLabel             |     bool    | ❌  |  true | Display label strongly  |
+|  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+|  CustomValidationMessage |    string   | ❌  |  ❌ | Set a custom validation message for when user doesn't complete the input |
+|  Hint  |  string | ❌ | ❌ | Hint which appears above the input |
+|  MaxLength  |  int | ❌ | 200 | The maximum length of the input value |
+|  Optional  |  bool | ❌ | false |  |
+|  TargetMapping  |  string |  ❌ |  ❌ |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
+|  DisplayCharacterCount | bool | ❌ | false | Displays a countdown of the remaining characters available |
 
-### Textarea JSON example:
+## Textarea examples
+
+### DS Json for textarea:
 ```json
   {
     "Type": "Textarea",
@@ -24,7 +27,7 @@
       "CustomValidationMessage": "Custom validation message",
       "Hint": "Hint text",
       "MaxLength": "2000",
-      "Optional": false
+      "Optional": true
     }
   }
 ```
