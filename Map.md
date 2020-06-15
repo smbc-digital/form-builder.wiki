@@ -8,7 +8,7 @@
 ## Checkbox examples
 ```json
  {
-"Type": "Map",
+   "Type": "Map",
    "Properties": {
      "QuestionId": "map",
       "NoMapContent": "JS disabled, please call.....",
