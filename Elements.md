@@ -22,6 +22,7 @@ _Insert some text explaining what is meant by 'elements'_
   - [Reusable lookup](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
+  - [Summary](https://github.com/smbc-digital/form-builder/wiki/Summary)
   - [Textarea](https://github.com/smbc-digital/form-builder/wiki/Textarea)
   - [Textbox](https://github.com/smbc-digital/form-builder/wiki/TextBox)
   - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
