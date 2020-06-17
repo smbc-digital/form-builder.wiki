@@ -1,3 +1,5 @@
+FormName is configured within the top level of the form DSL
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  FormName              |    string   | ✔️  |  ❌ | Form name, displayed within header section |
