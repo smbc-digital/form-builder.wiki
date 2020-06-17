@@ -10,6 +10,7 @@
 * [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
 * [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
 * [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
+* [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
 * [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
 * [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 * [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
