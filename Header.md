@@ -8,7 +8,10 @@ FormName is configured within the top level of the form DSL
 ### FormJson Example:
 ```json
 {
-  "FormName": "Full Journey of Elements"
+  "FormName": "Full Journey of Elements",
+  "BaseURL": "address",
+  "StartPageSlug": "page1",
+  "Pages": []
 }
 ```
 
