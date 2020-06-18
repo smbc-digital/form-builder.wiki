@@ -1,3 +1,7 @@
+## Related
+* [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues/)
+
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Question id for the map element |
