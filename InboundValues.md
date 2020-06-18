@@ -30,6 +30,10 @@ Inbound values is used when data from an external source will be provided to for
                 {
                     "QuestionId": "map.lng",
                     "Name": "lat"
+                },
+                {
+                    "QuestionId": "data",
+                    "Name": "info"
                 }
             ]
         }
