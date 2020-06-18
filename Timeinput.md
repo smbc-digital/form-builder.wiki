@@ -1,0 +1,64 @@
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the time input  |
+|  Optional                |     bool    | ❌  |  false |  |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a time.|
+|  CustomValidationMessageAmPm |     bool    | ❌  | false |  Set a custom validation message for when user does not select am or pm. |
+|  ValidationMessageInvalidTime |     bool    | ❌  | false |  Set a custom validation message for when user does not enter a valid time |
+|  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
+|  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
+|  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend |
+|  MaxLength               |     int  | ❌  |  2   | Set max length for the input field |
+
+## Time input examples
+### DS Json for single time input on a page
+```json
+{
+  "Title": "Page 1",
+  "PageSlug": "page1",
+  "HideTitle": false,
+  "Elements": [
+    {
+      "Type": "TimeInput",
+      "Properties": {
+        "QuestionId": "timeid",
+        "LegendAsH1": true,
+        "Label": "What time did it happen?",
+      }
+    }
+  ]
+}
+```
+
+### DS Json for time input
+```json
+{
+  "Type": "TimeInput",
+  "Properties": {
+    "QuestionId": "timeid",
+    "Label": "What time did it happen?"
+  }
+}
+```
+
+### All possible properties example:
+```json
+{
+  "Type": "TimeInput",
+  "Properties": {
+    "QuestionId": "timeid",
+    "LegendAsH1": true,
+    "Label": "What time did it happen?",
+    "StrongLabel": true,
+    "Hint": "For example, 10:30 AM",
+    "CustomValidationMessage": "This field is required",
+    "ValidationMessageInvalidTime": "Enter a valid time",
+    "CustomValidationMessageAmPm": "You must choose AM or PM",
+    "MaxLength": "4",
+    "TargetMapping": "customer.time",
+    "Optional": false
+  }
+}
+```
