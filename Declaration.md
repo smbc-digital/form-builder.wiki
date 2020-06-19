@@ -1,13 +1,17 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes) for styling information and reference images
+
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Text                    |     string  | ✔️  |  ❌ | Describes what the reason of the checkbox is  |
-|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the declaration checkbox  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the declaration checkbox  |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not check the declaration checkbox |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
-|  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
+|  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 
 ## Declaration examples
 ### DS Json for declaration
