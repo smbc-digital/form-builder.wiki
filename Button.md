@@ -1,3 +1,7 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Button) for styling information and reference images
+
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  ButtonId              |    string   | ✔️  |  ❌ |  Unique button id |
