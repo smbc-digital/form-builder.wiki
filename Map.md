@@ -1,6 +1,9 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Map) for styling information and reference images
+
 ## Related
 * [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues/)
 
+## DSL properties
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
@@ -9,7 +12,9 @@
 |  Source                   |     string  | ✔️  |  ❌ | Source url to map js files  |
 |  NoMapContent                    |     string  | ✔️  |  ❌ | Content to be shown if user does not have js enabled within their browser   |
 
-## Checkbox examples
+## Map examples
+
+### DS Json for maps:
 ```json
  {
    "Type": "Map",
