@@ -16,7 +16,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
-|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
+|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 
 ## Street examples
 
