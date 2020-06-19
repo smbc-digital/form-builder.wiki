@@ -1,7 +1,7 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes) for styling information and reference images
 
 ## Related
-* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup/)
 * [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
 
 ## DSL properties
