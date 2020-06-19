@@ -1,3 +1,7 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Address-picker) for styling information and reference images
+
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
@@ -16,7 +20,7 @@
 |  AddressIAG              |     string  | ❌  | You must live in Stockport. | Ability to change the AddressIAG displayed when StockportPoscode is enabled |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
-|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
+|  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 
 ## Address examples
 
