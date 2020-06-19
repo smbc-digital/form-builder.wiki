@@ -14,7 +14,7 @@ _Insert some text explaining what is meant by 'elements'_
   - [Inline Alert](https://github.com/smbc-digital/form-builder/wiki/InlineAlert)
   - [Links](https://github.com/smbc-digital/form-builder/wiki/Links)
   - [Map](https://github.com/smbc-digital/form-builder/wiki/Map)
-  - [OrderedList](https://github.com/smbc-digital/form-builder/wiki/OL)
+  - [Ordered List](https://github.com/smbc-digital/form-builder/wiki/OL)
   - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
   - [P](https://github.com/smbc-digital/form-builder/wiki/P)
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
