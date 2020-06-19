@@ -1,4 +1,6 @@
-FormName is configured within the top level of the form DSL
+FormName is configured within the top level of the form DSL. Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Header) for styling information and reference images
+
+## DSL properties
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
