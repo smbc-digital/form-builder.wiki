@@ -1,3 +1,5 @@
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
@@ -9,7 +11,7 @@
 |  ValidationMessageInvalidTime |     bool    | ❌  | false |  Set a custom validation message for when user does not enter a valid time |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
-|  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend |
+|  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  MaxLength               |     int  | ❌  |  2   | Set max length for the input field |
 
 ## Time input examples
