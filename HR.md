@@ -1,3 +1,7 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Typography) for styling information and reference images
+
+## DSL properties
+
 This element has no properties.
 
 ## HR example
