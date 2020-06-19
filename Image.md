@@ -1,3 +1,5 @@
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  AltText              |    string   | ✔️  |  ❌ |  Alt text for the image |
