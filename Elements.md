@@ -18,8 +18,6 @@ _Insert some text explaining what is meant by 'elements'_
   - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
   - [P](https://github.com/smbc-digital/form-builder/wiki/P)
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
-  - [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
-  - [Reusable lookup](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
   - [Summary](https://github.com/smbc-digital/form-builder/wiki/Summary)
