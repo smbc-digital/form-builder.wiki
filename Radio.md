@@ -1,7 +1,10 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button) for styling information and reference images
+
 ## Related
 * [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
 * [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
 
+## DSL properties
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
@@ -12,11 +15,12 @@
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
-|  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend |
+|  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 
 
 ## Radio examples
+
 ### DS Json for single radio on a page
 ```json
 {
