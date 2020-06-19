@@ -1,3 +1,7 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Select) for styling information and reference images
+
+## DSL properties
+
 ## Related
 * [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
 * [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
