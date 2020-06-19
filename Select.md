@@ -16,7 +16,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not select an option |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
-|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label |
+|  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 
 ## Select examples
