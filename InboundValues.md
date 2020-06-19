@@ -4,7 +4,7 @@ Inbound values is used when data from an external source will be provided to for
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  IncomingValues            |    object[]   | ✔️  |  ❌ | Form name, displayed within header section |
+|  IncomingValues            |    object[]   | ✔️  |  ❌ | List of inbound values the page accepts |
 
 ## IncomingValues
 |  Property | Type  | Required  | Default Value  | Description  |
