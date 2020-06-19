@@ -1,3 +1,7 @@
+Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Date-picker) for styling information and reference images
+
+## DSL properties
+
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
@@ -7,7 +11,7 @@
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not pick a date. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
-|  LabelAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a label |
+|  LabelAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  RestrictFutureDate      |     bool    | ❌  | false | Prevents users from entering a date in the future |
 |  RestrictPastDate        |     bool    | ❌  | false | Prevents users from entering a date in the past |
 |  RestrictCurrentDate     |     bool    | ❌  | false | Prevents users from entering today's date |
