@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  Text     |    enum     | ✔️  |  ❌ |  Text value for element |
+|  Text     |    string     | ✔️  |  ❌ |  Text value for element |
 
 ## P example
 
