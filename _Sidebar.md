@@ -27,6 +27,7 @@
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
+  - [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
   - [Textarea](https://github.com/smbc-digital/form-builder/wiki/Textarea)
   - [Textbox](https://github.com/smbc-digital/form-builder/wiki/TextBox)
   - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
