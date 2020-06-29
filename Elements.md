@@ -18,7 +18,7 @@ Elements are the component parts of each form page. They are small sections of j
   - [Ordered List](https://github.com/smbc-digital/form-builder/wiki/OL)
   - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
   - [P](https://github.com/smbc-digital/form-builder/wiki/P)
-  - [PaymentSummary](https://github.com/smbc-digital/form-builder/wiki/Payment-summary)
+  - [Payment Summary](https://github.com/smbc-digital/form-builder/wiki/Payment-summary)
   - [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio)
   - [Select](https://github.com/smbc-digital/form-builder/wiki/Select)
   - [Street](https://github.com/smbc-digital/form-builder/wiki/Street)
