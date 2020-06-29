@@ -27,79 +27,79 @@ Refer to [UX Patterns](https://github.com/smbc-digital/Patterns/wiki/Pay) for in
         "QuestionId": "paymentAmount",
         "CalculationSlugs": [
           {
-                "Environment": "local",
-                "URL": "https://url",
-                "AuthToken": "token"
-              },
-              {
-                "Environment": "Int",
-                "URL": "https://url",
-                "AuthToken": "token"
-              },
-              {
-                "Environment": "QA",
-                "URL": "https://url",
-                "AuthToken": "token"
-              },
-              {
-                "Environment": "Staging",
-                "URL": "https://url",
-                "AuthToken": "token"
-              },
-              {
-                "Environment": "Prod",
-                "URL": "https://url",
-                "AuthToken": "token"
-              }
-            ]
+            "Environment": "local",
+            "URL": "https://url",
+            "AuthToken": "token"
+          },
+          {
+            "Environment": "Int",
+            "URL": "https://url",
+            "AuthToken": "token"
+          },
+          {
+            "Environment": "QA",
+            "URL": "https://url",
+            "AuthToken": "token"
+          },
+          {
+            "Environment": "Staging",
+            "URL": "https://url",
+            "AuthToken": "token"
+          },
+          {
+            "Environment": "Prod",
+            "URL": "https://url",
+            "AuthToken": "token"
           }
+         ]
+      }
+   },
+   {
+     "Type": "Button",
+     "Properties": {
+       "ButtonId": "submit",
+       "Text": "Continue to payment"
+     }
+   }
+  ],
+  "Behaviours": [
+    {
+      "conditions": [],
+      "behaviourType": "SubmitAndPay",
+      "PageSlug": "",
+      "SubmitSlugs": [
+        {
+          "Environment": "local",
+          "URL": "https://url",
+          "AuthToken": "token",
+          "callbackUrl": "http://callbackurl"
         },
         {
-          "Type": "Button",
-          "Properties": {
-            "ButtonId": "submit",
-            "Text": "Continue to payment"
-          }
-        }
-      ],
-      "Behaviours": [
+          "Environment": "Int",
+          "URL": "https://url",
+          "AuthToken": "token",
+          "callbackUrl": "http://callbackurl"
+        },
         {
-          "conditions": [],
-          "behaviourType": "SubmitAndPay",
-          "PageSlug": "",
-          "SubmitSlugs": [
-            {
-              "Environment": "local",
-                "URL": "https://url",
-                "AuthToken": "token",
-              "callbackUrl": "http://callbackurl"
-            },
-            {
-              "Environment": "Int",
-                "URL": "https://url",
-                "AuthToken": "token",
-              "callbackUrl": "http://callbackurl"
-            },
-            {
-              "Environment": "QA",
-                "URL": "https://url",
-                "AuthToken": "token",
-              "callbackUrl": "http://callbackurl"
-            },
-            {
-              "Environment": "Staging",
-                "URL": "https://url",
-                "AuthToken": "token",
-              "callbackUrl": "http://callbackurl"
-            },
-            {
-              "Environment": "Prod",
-                "URL": "https://url",
-                "AuthToken": "token",
-              "callbackUrl": "http://callbackurl"
-            }
-          ]
+          "Environment": "QA",
+          "URL": "https://url",
+          "AuthToken": "token",
+          "callbackUrl": "http://callbackurl"
+        },
+        {
+          "Environment": "Staging",
+          "URL": "https://url",
+          "AuthToken": "token",
+          "callbackUrl": "http://callbackurl"
+        },
+        {
+          "Environment": "Prod",
+          "URL": "https://url",
+          "AuthToken": "token",
+          "callbackUrl": "http://callbackurl"
         }
       ]
     }
+  ]
+}
 ```
