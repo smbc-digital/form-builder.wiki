@@ -4,7 +4,7 @@ Any form that processes a payment must have a payment configuration set up.
 ### Simple payment calculations
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the simple calculation that uses the config only. An example of this would be additional black bin.
 
-### Example simple calculation payment configuration
+### Example simple calculation payment configuration:
 ```json
 {
   "formName": "pay-using-config",
@@ -22,7 +22,7 @@ Where a form only allows 1 item at a set cost to be ordered at a time, you can u
 ### Complex payment calculations
 Where a form allows 1 or more items to be ordered at a time, or where the cost is dependent on question answers, you should use the complex calculation that uses the forms Service API. An example of this would be pest control.
 
-### Example complex calculation payment configuration
+### Example complex calculation payment configuration:
 ```json
 {
   "formName": "pay-using-service",
