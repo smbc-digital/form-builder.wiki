@@ -18,9 +18,9 @@ Where a form only allows 1 item at a set cost to be ordered at a time, you can u
   }
 }
 ```
-
+*** 
 ### Complex payment calculations
-Where a form allows 1 or more items  to be ordered at a time, or where the cost is dependent on question answers, you should use the complex calculation that uses the forms Service API. An example of this would be pest control.
+Where a form allows 1 or more items to be ordered at a time, or where the cost is dependent on question answers, you should use the complex calculation that uses the forms Service API. An example of this would be pest control.
 
 ### Example complex calculation payment configuration
 ```json
