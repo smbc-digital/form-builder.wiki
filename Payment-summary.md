@@ -51,7 +51,7 @@ Refer to [UX Patterns](https://github.com/smbc-digital/Patterns/wiki/Pay) for in
             "URL": "https://url",
             "AuthToken": "token"
           }
-         ]
+        ]
       }
    },
    {
