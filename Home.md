@@ -12,6 +12,7 @@
 * [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
 * [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues)
 * [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
+* [Payment calculations](https://github.com/smbc-digital/form-builder/wiki/Payment-calculations)
 * [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
 * [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
 * [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
