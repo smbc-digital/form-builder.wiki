@@ -1,6 +1,8 @@
 Refer to [UX Patterns](https://github.com/smbc-digital/Patterns/wiki/Pay) for information and mock ups for the pay pattern
 
-**The payment summary page MUST have a slug of payment-summary**
+## Additional information
+- **The payment summary page MUST have a slug of payment-summary**
+- **There must be a payment configuration set up for this element to work, see [payment calculations](https://github.com/smbc-digital/form-builder/wiki/Payment-calculations) for more detailed information on how to calculate payment amounts**
 
 ## DSL properties
 
