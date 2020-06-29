@@ -18,15 +18,15 @@ Refer to [UX Patterns](https://github.com/smbc-digital/Patterns/wiki/Pay) for in
 ### DS Json for a full page with payment summary:
 ```json
 {
-      "Title": "Pay now",
-      "PageSlug": "payment-summary",
-      "Elements": [
-        {
-          "Type": "PaymentSummary",
-          "Properties": {
-            "QuestionId": "paymentAmount",
-            "CalculationSlugs": [
-              {
+  "Title": "Pay now",
+  "PageSlug": "payment-summary",
+  "Elements": [
+    {
+      "Type": "PaymentSummary",
+      "Properties": {
+        "QuestionId": "paymentAmount",
+        "CalculationSlugs": [
+          {
                 "Environment": "local",
                 "URL": "https://url",
                 "AuthToken": "token"
