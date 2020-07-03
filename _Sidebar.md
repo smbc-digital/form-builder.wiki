@@ -4,7 +4,7 @@
   - [Submit and pay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
 - [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
-  - [Contains](https://github.com/smbc-digital/form-builder/wiki/contains)
+  - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
   - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
