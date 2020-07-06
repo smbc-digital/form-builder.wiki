@@ -1,12 +1,8 @@
 Actions allow you to specify actions which are performed on a page or form bases, These actions run on the `POST` action if attached to a page, or on successful submission of the form if attached to the form.
 
-
-## Form Actions
-
-coming soon....
-
-## Page Actions
-
+* [Retrieve External Data](https://github.com/smbc-digital/form-builder/wiki/Actions/_edit#retrieve-external-data)
+* [Email](#)(coming soon...)
+* [SMS](#) (coming soon...)
 
 # Retrieve External Data
 
