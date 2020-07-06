@@ -4,6 +4,7 @@
 
 ### Contents
 * [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
+* [Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)
 * [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
 * [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
 * [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
