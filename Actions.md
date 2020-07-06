@@ -1,4 +1,4 @@
-Actions allow you to specify actions which are performed on a page or form bases, These actions run on the `POST` action if attached to a page, or on successful submission of the form if attached to the form.
+Actions allow you to specify actions which are performed on a page or form bases. These actions run on the `POST` action if attached to a page, or on successful submission of the form if attached to the form.
 
 * [Retrieve External Data](https://github.com/smbc-digital/form-builder/wiki/Actions#retrieve-external-data)
 * [Email](#)(coming soon...)
@@ -6,7 +6,7 @@ Actions allow you to specify actions which are performed on a page or form bases
 
 # Retrieve External Data
 
-Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data, The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
+Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
 
 Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
 
