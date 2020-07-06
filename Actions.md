@@ -11,7 +11,7 @@ Retrieve external data action type allows you to perform a request to an endpoin
 Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
 
 ```
-`{{questionId}}`
+{{questionId}}
 ```
 
 
