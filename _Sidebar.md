@@ -4,13 +4,16 @@
   - [Submit and pay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
 - [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
-  - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
-  - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
-  - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
-  - [Is Before](https://github.com/smbc-digital/form-builder/wiki/is-before)
-  - [Is After](https://github.com/smbc-digital/form-builder/wiki/is-after)
-  - [Fewer Than](https://github.com/smbc-digital/form-builder/wiki/fewer-than)
-  - [More Than](https://github.com/smbc-digital/form-builder/wiki/more-than)
+  - String Conditions
+    - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
+    - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
+    - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
+  - Date Conditions
+    - [Is Before](https://github.com/smbc-digital/form-builder/wiki/is-before)
+    - [Is After](https://github.com/smbc-digital/form-builder/wiki/is-after)
+  - Integer Conditions
+    - [Fewer Than](https://github.com/smbc-digital/form-builder/wiki/fewer-than)
+    - [More Than](https://github.com/smbc-digital/form-builder/wiki/more-than)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
