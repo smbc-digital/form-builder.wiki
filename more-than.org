@@ -1,4 +1,4 @@
-This compares an integer value if the filed value is more than the comparison value it returns true
+This compares two integer values. If the filed value is more than the comparison value it returns true
 
 ** Syntax
 
@@ -10,4 +10,4 @@ This compares an integer value if the filed value is more than the comparison va
  }
 ```
 
-The above compares number to 10. It greater than 10 returns true.
+The above compares number to 10. If it is greater than 10 returns true.
