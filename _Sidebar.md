@@ -13,8 +13,8 @@
     - [Is Before](https://github.com/smbc-digital/form-builder/wiki/is-before)
     - [Is After](https://github.com/smbc-digital/form-builder/wiki/is-after)
   - Integer Conditions
-    - [Fewer Than](https://github.com/smbc-digital/form-builder/wiki/fewer-than)
-    - [More Than](https://github.com/smbc-digital/form-builder/wiki/more-than)
+    - [Greater Than](https://github.com/smbc-digital/form-builder/wiki/more-than)
+    - [Less Than](https://github.com/smbc-digital/form-builder/wiki/less-than)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
