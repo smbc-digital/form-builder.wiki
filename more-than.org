@@ -1,0 +1,13 @@
+This compares an integer value if the filed value is more than the comparison value it returns true
+
+** Syntax
+
+```json
+ {
+            "conditionType": "greaterThan",
+            "comparisonValue": 10,
+            "questionId": "number"
+ }
+```
+
+The above compares number to 10. It greater than 10 returns true.
