@@ -1,6 +1,6 @@
 This compares an integer value if the filed value is less than the comparison value it returns true
 
-** Syntax
+## Syntax
 
 ```json
  {
