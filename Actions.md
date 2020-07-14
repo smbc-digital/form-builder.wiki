@@ -39,23 +39,23 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 ## Example
 ```json
-      "PageActions": [
-        {
-          "Type": "RetrieveExternalData",
-          "Properties": {
-            "URL": "https://localhost:44359/api/v1/Home",
-            "AuthToken": "token",
-            "TargetQuestionId": "mapPost"
-          }
-        },
-        {
-          "Type": "RetrieveExternalData",
-          "Properties": {
-            "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
-            "TargetQuestionId": "mapGet"
-          }
-        }
-      ]
+"PageActions": [
+  {
+    "Type": "RetrieveExternalData",
+    "Properties": {
+      "URL": "https://localhost:44359/api/v1/Home",
+      "AuthToken": "token",
+      "TargetQuestionId": "mapPost"
+    }
+  },
+  {
+    "Type": "RetrieveExternalData",
+    "Properties": {
+      "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
+      "TargetQuestionId": "mapGet"
+    }
+  }
+]
 ```
 
 
@@ -82,14 +82,15 @@ To use an email address entered from a page, you can specify the questionId requ
 
 ## Example
 ```json
-      "PageActions": [
-      {
-          "Type": "UserEmail",
-          "Properties": {
-              "To": "email.address@stockport.gov.uk, {{primaryEmailAddress}}, {{secondaryEmailAddress}}",
-              "From": "noreply@stockport.gov.uk",
-              "Content": "<h1>Thank you for contacting us</h1>",
-              "Subject": "Email subject"
-            }
-      }]
+"PageActions": [
+  {
+    "Type": "UserEmail",
+    "Properties": {
+      "To": "email.address@stockport.gov.uk, {{primaryEmailAddress}}, {{secondaryEmailAddress}}",
+      "From": "noreply@stockport.gov.uk",
+      "Content": "<h1>Thank you for contacting us</h1>",
+      "Subject": "Email subject"
+    }
+  }
+]
 ```
