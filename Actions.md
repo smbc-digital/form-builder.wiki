@@ -61,9 +61,9 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 # Email
 
-Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
+Email action type allows you to configured a basic email which can be sent to a specified email address
 
-Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
+To use an email address entered from a page, you can specify the questionId required and on execution of action the value collected will be used, this can be achieved by specifying the `questiondID` surround by {{
 
 ```
 {{questionId}}
@@ -75,20 +75,21 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
-|  URL     |    string     | ✔️  |  ❌ |  Url used to retrieve data from |
-|  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
-|  AuthToken     |    string | ❌  |  ❌ |  authtoken  |
+|  To     |    string     | ✔️  |  ❌ |  address email is being sent too |
+|  From     |    string     | ✔️  |  ❌ |  address email appears to be sent from |
+|  Content     |    string | ✔️  |  ❌ |  email content  |
+|  Subject     |    string | ✔️  |  ❌ |  email subject  |
 
 ## Example
 ```json
       "PageActions": [
-        {
-          "Type": "RetrieveExternalData",
+      {
+          "Type": "UserEmail",
           "Properties": {
-            "URL": "https://localhost:44359/api/v1/Home",
-            "AuthToken": "token",
-            "TargetQuestionId": "mapPost"
-          }
-        },
-      ]
+              "To": "email.address@stockport.gov.uk, {{primaryEmailAddress}}, {{secondaryEmailAddress}}",
+              "From": "noreply@stockport.gov.uk",
+              "Content": "<h1>Thank you for contacting us</h1>",
+              "Subject": "Email subject"
+            }
+      }]
 ```
