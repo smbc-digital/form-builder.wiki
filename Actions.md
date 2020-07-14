@@ -14,7 +14,7 @@ These are configured within `FormActions`, if to be executed on successful submi
 ```
 
 * [Retrieve External Data](https://github.com/smbc-digital/form-builder/wiki/Actions#retrieve-external-data)
-* [Email](https://github.com/smbc-digital/form-builder/wiki/Actions)
+* [Email](https://github.com/smbc-digital/form-builder/wiki/Actions#email)
 * [SMS](#) (coming soon...)
 
 # Retrieve External Data
@@ -63,7 +63,7 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 Email action type allows you to configured a basic email which can be sent to a specified email address
 
-To use an email address entered from a page, you can specify the questionId required and on execution of action the value collected will be used, this can be achieved by specifying the `questiondID` surround by {{
+To use an email address entered from a page, you can specify the questionId required and on execution of action the value collected will be used, this can be achieved by specifying the `questiondID` surrounded by {{
 
 ```
 {{questionId}}
@@ -75,8 +75,8 @@ To use an email address entered from a page, you can specify the questionId requ
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
-|  To     |    string     | ✔️  |  ❌ |  address email is being sent too |
-|  From     |    string     | ✔️  |  ❌ |  address email appears to be sent from |
+|  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
+|  From     |    string     | ✔️  |  ❌ |  email address to be sent from |
 |  Content     |    string | ✔️  |  ❌ |  email content  |
 |  Subject     |    string | ✔️  |  ❌ |  email subject  |
 
