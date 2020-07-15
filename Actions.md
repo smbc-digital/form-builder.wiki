@@ -33,29 +33,42 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
+|  PageActionSlugs  |  List<PageActionSlug>   | ✔️  | ❌ | One object per env containing URL, AuthToken, and Env name
 |  URL     |    string     | ✔️  |  ❌ |  Url used to retrieve data from |
+|  Env     |    string     | ✔️  |  ❌ |  Environment name
+|  AuthToken     |    string | ❌  |  ❌ |  Authtoken  |
 |  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
-|  AuthToken     |    string | ❌  |  ❌ |  authtoken  |
 
 ## Example
 ```json
 "PageActions": [
-  {
-    "Type": "RetrieveExternalData",
-    "Properties": {
-      "URL": "https://localhost:44359/api/v1/Home",
-      "AuthToken": "token",
-      "TargetQuestionId": "mapPost"
-    }
-  },
-  {
-    "Type": "RetrieveExternalData",
-    "Properties": {
-      "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
-      "TargetQuestionId": "mapGet"
-    }
-  }
-]
+        {
+          "Type": "RetrieveExternalData",
+          "Properties": {
+            "PageActionSlugs": [
+              {
+                "Environment": "local",
+                "URL": "https://localhost:44359/api/v1/Home",
+                "AuthToken": "authtoken"
+              }
+            ],
+            "TargetQuestionId": "mapPost"
+          }
+        },
+        {
+          "Type": "RetrieveExternalData",
+          "Properties": {
+            "PageActionSlugs": [
+              {
+                "Environment": "local",
+                "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
+                "AuthToken": "authtoken"
+              }
+            ],
+            "TargetQuestionId": "mapGet"
+          }
+        }
+      ]
 ```
 
 
