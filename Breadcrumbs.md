@@ -3,7 +3,9 @@
 Breadcrumbs are links for meaningful navigation. Typically a website has a hierarchical navigation structure.
 That show the use where they are in the website. However since the forms are not integrated into the CMS they have to be inserted manually.
 
-## Syntax 
+## Putting breadcrumbs in a form
+
+### Syntax 
 
 The Breadcrumbs are placed in the root node of the json
 ```json
@@ -52,7 +54,7 @@ The Breadcrumbs are placed in the root node of the json
 
 DisplayBreadcrumbs is a property of a page. if DisplayBreadbrumbs is set to **'true'** (json boolean) the breadcrumbs are displayed. If set to **'false'** or not set at all the breadcrumbs are hidden
 
-### examples
+### Display Breadcrumbs
 
 Here DisplayBreadbrumbs is set to **true** and displays  breadcrumbs 
 ```json
@@ -74,7 +76,9 @@ Here DisplayBreadbrumbs is set to **true** and displays  breadcrumbs
     },
 ```
 
+![page0](https://user-images.githubusercontent.com/19569720/87535245-18fbce80-c68f-11ea-8f1a-90c98f97a11a.png)
 
+### Hide Breadcrumbs
 
 Here DisplayBreadcrumbs is not set and hides breadcrumbs.
 
@@ -94,3 +98,5 @@ Here DisplayBreadcrumbs is not set and hides breadcrumbs.
       ]
     },
 ```
+
+![page1](https://user-images.githubusercontent.com/19569720/87535282-23b66380-c68f-11ea-98db-27e10c0079e6.png)
