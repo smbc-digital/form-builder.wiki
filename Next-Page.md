@@ -3,12 +3,12 @@
           "conditions": [
             {
               "questionId": "firstQuestion",
-              "equalTo": "cat",
+              "comparisonValue": "cat",
               "conditionType": "EqualTo"
             },
             {
               "questionId": "secondQuestion",
-              "equalTo": "no",
+              "comparisonValue": "no",
               "conditionType": "EqualTo"
             }
           ],
