@@ -1,9 +1,10 @@
 # Formbuilder wiki
 
+Formbuilder uses a json file to render and process pages for a form
+
 ## How to builder a form
 [Basic Guide](https://github.com/smbc-digital/form-builder/wiki/Building-a-form)
 
-## Formbuilder uses a json file to render and process pages for a form
 
 ### Contents
 * [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
