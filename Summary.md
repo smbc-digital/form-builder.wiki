@@ -23,6 +23,7 @@ Display summary of former answers with label
 
 Will show change for answer link
 
+![summary-apples](https://user-images.githubusercontent.com/19569720/87683197-ae26c200-c778-11ea-9108-b128842d2dd6.png)
 
 ### Example 2
 
@@ -39,6 +40,7 @@ The below will show not show form answer link
 },
 ```
 
+![summary-no-edit](https://user-images.githubusercontent.com/19569720/87683151-a109d300-c778-11ea-87ed-93bfa622e772.png)
 
 
 
