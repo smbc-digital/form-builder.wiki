@@ -35,7 +35,13 @@ Add basic availability to the form, by default forms are enabled, when developin
 [How to add Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
 
 # Breadcrumbs
+Add breadcrumbs for success page and endpoint pages which require them.
+
+[How to add Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 
 # Pages
 
 # Success page
+The success page is a required page which must be present within the `Pages`. It must also have the `PageSlug` of `success`
+
+[Add a success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
