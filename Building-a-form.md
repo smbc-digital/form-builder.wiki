@@ -53,7 +53,6 @@ You now need to define some pages for your form, Pages are placed within the `Pa
 
 [How to build a page](https://github.com/smbc-digital/form-builder/wiki/Page)
 
-```
 
 # Success page
 The success page is a required page which must be present within the `Pages`. It must also have the `PageSlug` of `success`
