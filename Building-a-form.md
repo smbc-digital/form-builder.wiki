@@ -40,6 +40,20 @@ Add breadcrumbs for success page and endpoint pages which require them.
 [How to add Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 
 # Pages
+You now need to define some pages for your form, Pages are placed within the `Pages` array.
+```
+{
+    "FormName": "Test form",
+    "BaseURL": "test-form",
+    "StartPageUrl": "https://www.stockport.gov.uk/start/iag",
+    "FirstPageSlug": "page-one",
+    "Pages": []
+}
+```
+
+[How to build a page](https://github.com/smbc-digital/form-builder/wiki/Page)
+
+```
 
 # Success page
 The success page is a required page which must be present within the `Pages`. It must also have the `PageSlug` of `success`
