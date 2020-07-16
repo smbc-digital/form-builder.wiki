@@ -3,6 +3,19 @@
 Breadcrumbs are links for meaningful navigation. Typically a website has a hierarchical navigation structure.
 That show the use where they are in the website. However since the forms are not integrated into the CMS they have to be inserted manually.
 
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  BreadCrumbs              |    array[object]  | ✔️  |  ❌ |  array of breadcrumbs to be displayed |
+
+## BreadCrumbs object
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Text              |    string  | ✔️  |  ❌ |  text to be used for breadcrumb link |
+|  Url              |   string  | ✔️  |  ❌ |  url being breadcrumb link |
+
 ## Putting breadcrumbs in a form
 
 ### Syntax 
