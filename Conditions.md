@@ -31,9 +31,12 @@ namespace form_builder.Enum
     - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
+    - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
   - Date Conditions
     - [Is Before](https://github.com/smbc-digital/form-builder/wiki/is-before)
     - [Is After](https://github.com/smbc-digital/form-builder/wiki/is-after)
   - Integer Conditions
     - [Greater Than](https://github.com/smbc-digital/form-builder/wiki/more-than)
     - [Less Than](https://github.com/smbc-digital/form-builder/wiki/less-than)
+    - [Greater Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/greater-than-equal-to)
+    - [Less Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/less-than-equal-to)
