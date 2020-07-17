@@ -8,4 +8,10 @@ A behaviour is a page which tells the form to do after the form data is submitte
 
 behaviours : List<Behaviour>
 
-A behaviour 
+A behaviour i structure in the following way
+
+ BehaviourType: Enumarator
+ Conditions: List<Condition>
+ BehaviourRealted info such as webservice url and gottoPage
+
+If all the conditions are True the behaviour is acted upon. If the conditions are not true. It goes to the next behaviour. There should be a default behaviour with no conditions whith not conditions at the end of the list which is called when non of the conditions of the previous beahviour are true.
