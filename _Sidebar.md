@@ -17,6 +17,8 @@
   - Integer Conditions
     - [Greater Than](https://github.com/smbc-digital/form-builder/wiki/greater-than)
     - [Less Than](https://github.com/smbc-digital/form-builder/wiki/less-than)
+    - [Greater Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/greater-than-equal-to)
+    - [Less Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/less-than-equal-to)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
