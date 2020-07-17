@@ -3,7 +3,29 @@
 
 ## Overview
 
-A condition is like equal to or greater than in normal programming languages. It compares a value of a form element to a value and returns true if a condition is met. If the condition or conditions defined in the behavior are true. The action defined in the behavior is carried out
+A condition is like equal to or greater than in normal programming languages. It compares a value of a form element to a value and returns true if a condition is met. If the condition or conditions defined in the behavior are true. The action defined in the behavior is carried out. The conditions are enumerated as follows
+
+```c#
+
+namespace form_builder.Enum
+{
+    public enum ECondition
+    {
+        Undefined = 0,
+        EqualTo,
+        CheckboxContains,
+        IsNullOrEmpty,
+        IsBefore,
+        IsAfter,
+        GreaterThan,
+        LessThan,
+        GreaterThanEqualTo,
+        LessThanEqualTo,
+        EndsWith 
+    }
+}
+
+```
 
  - String Conditions
     - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
