@@ -148,3 +148,19 @@ namespace form_builder.Conditions
 ```
 
 ### 4. Adding it to a form
+
+If you want to add a condition where if something goes a specific page depending on whether something costs more than £50 pounds. Create the following behaviour
+
+```json
+{
+    "behaviourType": "GoToPage",
+    "page-slug": "more-than-fifty"
+     "conditions":[
+      {
+            "conditionType": "CostsMoreThan",
+            "comparisonValue": 50.00,
+            "questionId": "cost"
+      }
+   ]
+}
+```
