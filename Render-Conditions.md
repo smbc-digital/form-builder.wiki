@@ -11,14 +11,14 @@ The base `condition` object is the same as [Conditions](https://github.com/smbc-
   "PageSlug": "success",
   "RenderConditions": [
     {
-      "questionId": "radButton",
+      "questionId": "doYouLikeFruit",
       "conditionType": "EqualTo",
       "comparisonValue": "yes"
     },
     {
-      "questionId": "CheckBoxList",
+      "questionId": "favouriteFruit",
       "conditionType": "EqualTo",
-      "comparisonValue": "Apples,Oranges,Bananas"
+      "comparisonValue": "Apples"
     }
   ],
   "Elements": [
