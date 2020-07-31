@@ -19,6 +19,7 @@ Formbuilder uses a json file to render and process pages for a form
 * [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues)
 * [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
 * [Payment calculations](https://github.com/smbc-digital/form-builder/wiki/Payment-calculations)
+* [Render conditions](https://github.com/smbc-digital/form-builder/wiki/Render-Conditions)
 * [Reusable elements](https://github.com/smbc-digital/form-builder/wiki/Reusable)
 * [Reusable lookups](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
 * [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
