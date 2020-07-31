@@ -7,6 +7,7 @@
       "HideTitle": true,
       "HideBackButton": true,
       "DisplayBreadcrumbs": true,
+      "RenderConditions": [],
       "Elements": [],
       "IncomingValues": [],
       "PageActions": [],
