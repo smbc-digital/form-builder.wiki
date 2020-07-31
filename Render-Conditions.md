@@ -43,3 +43,23 @@ The base `condition` object is the same as [Conditions](https://github.com/smbc-
 * The first page of a form shouldn't have any render conditions (as there is no data to check against yet)
 * You can't have more than 1 same-slug page with empty render conditions. An error will be thrown.
 * Conditions will be processed by highest number first eg. A page with 3 conditions will be checked before a page with 2 conditions, regardless of the order the pages are in the DSL.
+* You can check an optional question value, but you have to do a IsNullOrEmpty condition before the specific value condition eg. 
+```json
+  "RenderConditions": [
+    {
+      "questionId": "doYouLikeFruit",
+      "conditionType": "EqualTo",
+      "comparisonValue": "yes"
+    },
+    {
+      "questionId": "favouriteFruit",
+      "conditionType": "IsNullOrEmpty",
+      "comparisonValue": "false"
+    },
+    {
+      "questionId": "favouriteFruit",
+      "conditionType": "checkBoxContains",
+      "comparisonValue": "Apples"
+    }
+  ]
+```
