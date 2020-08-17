@@ -42,12 +42,13 @@ Add basic availability to the form, by default forms are enabled, when developin
 # DocumentDownload/DocumentType
 coming sooon......
 
+[How to add document download](#)
+
+
 # Breadcrumbs
 Add breadcrumbs for success page and endpoint pages which require them.
 
 [How to add Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
-
-[How to add document download](#)
 
 # Pages
 You will now need to define some pages for your form, Pages are placed within the `Pages` array.
