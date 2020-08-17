@@ -1,1 +1,64 @@
-## Base JSON Structure
+# Base JSON Structure
+
+```json
+    {
+        "FormName": "",
+        "BaseURL": "",
+        "StartPageUrl": "",
+        "FirstPageSlug": "",
+        "FeedbackForm": "https://stockportcouncil.typeform.com/to/yzIJEe",
+        "FeedbackPhase": "alpha",
+        "EnvironmentAvailabilities": [],
+        "DocumentDownload": true,
+        "DocumentType": [],
+        "BreadCrumbs": [],
+        "Pages": [],
+    }
+```
+
+# FormName
+The name of the form this will display in the browser tab/window title#
+
+
+# BaseURL
+The path of this form, this will come after the domain e.g. `test-form` would create `forms.yourdomain.gov.uk/test-form/`
+
+# StartPageUrl
+The IAG start page for the form
+
+# FirstPageSlug
+The first `PageSlug` the users will visit
+
+# FeedbackForm/FeedbackPhase
+`FeedbackForm` if present will be used at the top of the form to link users to, a feedback to capture feedback on the new form, if present the `FeedbackPhase` is also required, this will be used to communicate to the user this form is still in a testing phase(usually "alpha" or "beta")
+
+# EnvironmentAvailabilities
+Add basic availability to the form, by default forms are enabled, when developing forms it is recommended to disable the form within stage and production.
+
+[How to add Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
+
+
+
+# DocumentDownload/DocumentType
+coming sooon......
+
+# Breadcrumbs
+Add breadcrumbs for success page and endpoint pages which require them.
+
+[How to add Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
+
+[How to add document download](#)
+
+# Pages
+You will now need to define some pages for your form, Pages are placed within the `Pages` array.
+```
+{
+    "FormName": "Test form",
+    "BaseURL": "test-form",
+    "StartPageUrl": "https://www.stockport.gov.uk/start/iag",
+    "FirstPageSlug": "page-one",
+    "Pages": []
+}
+```
+
+[How to build a page](https://github.com/smbc-digital/form-builder/wiki/Page)
