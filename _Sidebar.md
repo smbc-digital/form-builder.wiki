@@ -1,4 +1,3 @@
-- Form
 - [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
 - [Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 - [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
