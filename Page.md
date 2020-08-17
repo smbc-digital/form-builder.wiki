@@ -19,7 +19,7 @@ This is a full page object, Page objects are used to define what to render to th
 
 To begin add the `PageSlug` and `Title` and `HideBackButton`
 
-`PageSlug` is the page url (do not use `spaces` use `-`, the page slug should be describe the page)
+`PageSlug` is the page url (do not use `spaces` use `-`, the page slug should describe the page)
 
 `Title` is the page title and appears in the tab of the browser
 
