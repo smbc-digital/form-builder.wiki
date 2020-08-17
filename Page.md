@@ -21,7 +21,7 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
 
 `Title` is the page title and appears in the tab of the browser
 
-`HideBackButton` by default the back button is display, but you can hide the button by passing `true` to this property. This is useful on the `First page` of the form or the `Sucess` page
+`HideBackButton` by default the back button is displayed, but you can hide the button by passing `true` to this property. This is useful on the `First page` of the form or the `Sucess` page
 
 ```json
     {
