@@ -33,12 +33,25 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
 
 `DisplayBreadcrumbs` detemins wether to render the breadrcumsb, By default this is disabled and is normally enabled on `Success` pages and `Endpoint` pages
 
-
 # Elements
 
-Add elements required for your page
+Add elements required for your page. 
 
-[Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
+Elements are the main objects in your page object these define what is rendered to the user, whether it be a `textbox`, `textarea` or `datepicker` to name a few element types. These are defined within the Elements array of the page object, all `elements` have a `properties` object within them where configuration is defined.
+
+[List of all elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
+
+```
+"Elements": [
+    {
+        "Type": "Textbox",
+            "Properties": {
+            "QuestionId": "textbox",
+            "Label": "Example textbox",
+        }
+    }
+],
+```
 
 
 # RenderConditions
