@@ -29,6 +29,8 @@ https://forms.stockport.gov.uk/BaseURL/
 https://forms.stockport.gov.uk/BaseURL/FirstPageSlug
 ```
 
+**NOTE:** It is recommended to use just the `BaseURL` when linking to the form as if the `firstpageslug` changes just /BaseURL/ will redirect the user to correct startpage.
+
 # Availability
 Add basic availability to the form, by default forms are enabled, when developing forms it is recommended to disable the form within stage and production.
 
