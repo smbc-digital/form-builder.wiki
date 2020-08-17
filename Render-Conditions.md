@@ -1,3 +1,7 @@
+## Related
+* [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
+
+
 Render conditions allow you to specify the conditions required for a page to render. As such, in your DSL you can have multiple pages with the same page-slug eg "success", but different conditions for each page. The most common use case for this will be multiple success pages for different journeys, however it can be applied to any page (although the first page of a form shouldn't have any conditions). 
 
 The base `condition` object is the same as [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions), with slightly different structure depending on what data type you're checking against.
