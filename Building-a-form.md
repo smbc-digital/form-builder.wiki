@@ -14,7 +14,7 @@ This will take you over the basic process of building a form within formbuilder,
 
 This is the start of your form, You are required to have a `FormName`, `BaseURL`, `StartPageUrl` and `FirstPageSlug`. 
 
-`ForName` and `FirstPageSlug` is used within the header section [Header info](https://github.com/smbc-digital/form-builder/wiki/Header)
+`ForName` and `StartPageUrl` is used within the header section [Header info](https://github.com/smbc-digital/form-builder/wiki/Header)
 
 
 `BaseURL` refers to the base url within the url example, which users will use to access the form.
