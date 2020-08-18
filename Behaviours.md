@@ -7,13 +7,13 @@
 
 # Overview 
 
-A behaviour is a page which tells the form what to do after the form data is submitted. In the page section of a form there is a page 
+A behaviour is what tells the form what to do after the form data is submitted. In the page section of a form you can specify none, one, or multiple behaviours. 
 
 # Structure
 
-behaviours : List<Behaviour>
+behaviours : []
 
-A behaviour is structured in the following way
+A behaviour is structured in the following way:
 
  BehaviourType: Enumerator
  Conditions: List<Condition>
