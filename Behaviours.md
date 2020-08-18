@@ -7,7 +7,7 @@
 
 # Overview 
 
-A behaviour is a page which tells the form to do after the form data is submitted. in the page section of a form there is a page 
+A behaviour is a page which tells the form to do after the form data is submitted. In the page section of a form there is a page 
 
 # Structure
 
