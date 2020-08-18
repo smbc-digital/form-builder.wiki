@@ -7,20 +7,20 @@
 
 # Overview 
 
-A behaviour is a page which tells the form to do after the form data is submitted. In the page section of a form there is a page 
+A behaviour is a page which tells the form what to do after the form data is submitted. In the page section of a form there is a page 
 
 # Structure
 
 behaviours : List<Behaviour>
 
-A behaviour i structure in the following way
+A behaviour is structured in the following way
 
- BehaviourType: Enumarator
+ BehaviourType: Enumerator
  Conditions: List<Condition>
- BehaviourRealted info such as webservice url and gottoPage
+ BehaviourRelated info such as webservice url and gottoPage
 
 
-BehaviourType is an enumaroto. The values are given below:
+BehaviourType is an enum. The values are given below:
 
 ```c#
 namespace form_builder.Enum
@@ -36,4 +36,4 @@ namespace form_builder.Enum
 }
 ```
 
-If all the conditions are True the behaviour is acted upon. If the conditions are not true. It goes to the next behaviour. There should be a default behaviour with no conditions whith not conditions at the end of the list which is called when non of the conditions of the previous beahviour are true.
+If all the conditions are true the behaviour is acted upon. If any conditions are not true, it goes to the next behaviour. There should be a default behaviour with no conditions at the end of the list which is called when none of the conditions of the previous behaviour are true.
