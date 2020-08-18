@@ -1,5 +1,10 @@
 # Behaviours
 
+- [GoToPage](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
+- [ExternalPage](https://github.com/smbc-digital/form-builder/wiki/external-page)
+- [SubmitAndPay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
+- [SubmitForm](https://github.com/smbc-digital/form-builder/wiki/submit-form)
+
 # Overview 
 
 A behaviour is a page which tells the form to do after the form data is submitted. in the page section of a form there is a page 
