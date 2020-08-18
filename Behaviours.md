@@ -1,7 +1,7 @@
 # Behaviours
 
 - [GoToPage](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
-- [ExternalPage](https://github.com/smbc-digital/form-builder/wiki/external-page)
+- [GoToExternalPage](https://github.com/smbc-digital/form-builder/wiki/external-page)
 - [SubmitAndPay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
 - [SubmitForm](https://github.com/smbc-digital/form-builder/wiki/submit-form)
 
