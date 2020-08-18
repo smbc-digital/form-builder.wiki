@@ -8,6 +8,8 @@ This behavior type allows you to navigate the user to another page of the form.
 
 `Conditions` are optional and are only required if this behavior requires specified conditions before it is used.
 
+**NOTE:** You can have multiple conditions of different types
+
 ## Example
 
 ```json
