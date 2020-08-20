@@ -7,6 +7,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the date picker input  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  AllowedFileTypes |  Array[string] | ❌ | [".png", ".jpg", ".jpeg", ".pdf", ".docx", ".doc", ".odt"] | Set the accepted file types |
 |  MaxFileSize |  string |  ❌ | 23.5Mb | The maximum file size in Mb (the default value is the maximum accepted value) |
