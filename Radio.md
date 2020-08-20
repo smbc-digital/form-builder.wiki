@@ -11,6 +11,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the options  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -80,6 +81,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "Label": "Do you like things?",
     "StrongLabel": true,
     "Hint": "Things like shoes, clothes, gardening tools, etc.",
+    "IAG": "some iag displayed in inset text",
     "LegendAsH1": true,
     "Optional": true,
     "TargetMapping": "customer.ThingsILike",
