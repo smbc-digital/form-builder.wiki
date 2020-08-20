@@ -27,7 +27,7 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
     {
       "Title": "Page Title",
       "PageSlug": "page-slug",
-      "HideTitle": true,
+      "HideTitle": true
     }
 ```
 
@@ -47,7 +47,7 @@ Elements are the main objects in your page object these define what is rendered 
         "Type": "Textbox",
             "Properties": {
             "QuestionId": "textbox",
-            "Label": "Example textbox",
+            "Label": "Example textbox"
         }
     }
 ],
