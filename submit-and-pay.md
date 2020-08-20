@@ -15,6 +15,11 @@ A SubmitSlug consists of
 - AuthToken : string
 - callbackUrl: string
 
+**callbackUrl**
+
+The callbackUrl property is used when third party systems are involved and logic has be performed on the receipt of a response from the third party system.
+In the current code base this is used when a call is made to invoke Civica Pay and the result outcome specifies whether the payment was successful or not. In this scenario we need the form to behave accordingly.
+
 ## Example
 
 ```json
