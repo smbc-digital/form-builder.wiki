@@ -46,3 +46,6 @@
 Most controls come with labels which can be configured in that controls properties.
 
 In some cases there maybe a need to emphasize a label (this is seen commonly on the address control), in the case the ```"StrongLabel": true``` property should be specified.
+
+
+**note**: This feature is new an may not work in some controls.
