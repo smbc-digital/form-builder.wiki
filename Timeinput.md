@@ -5,6 +5,7 @@
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the time input  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a time.|
 |  CustomValidationMessageAmPm |     bool    | ❌  | false |  Set a custom validation message for when user does not select am or pm. |
@@ -55,6 +56,7 @@
     "Label": "What time did it happen?",
     "StrongLabel": true,
     "Hint": "For example, 10:30 AM",
+    "IAG": "inset text example",
     "CustomValidationMessage": "This field is required",
     "ValidationMessageInvalidTime": "Enter a valid time",
     "CustomValidationMessageAmPm": "You must choose AM or PM",
