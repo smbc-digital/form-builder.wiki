@@ -10,6 +10,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  CustomValidationMessage |    string   | ❌  |  ❌ | Set a custom validation message for when user doesn't complete the input |
 |  Hint  |  string | ❌ | ❌ | Hint which appears above the input |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  MaxLength  |  int | ❌ | 200 | The maximum length of the input value |
 |  Optional  |  bool | ❌ | false |  |
 |  TargetMapping  |  string |  ❌ |  ❌ |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
