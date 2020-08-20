@@ -3,7 +3,7 @@
 - [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
 - [Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
-  - [Go to Page](https://github.com/smbc-digital/form-builder/wiki/next-page)
+  - [Go to Page](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
   - [Go to External Page](https://github.com/smbc-digital/form-builder/wiki/external-page)
   - [Submit and pay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
