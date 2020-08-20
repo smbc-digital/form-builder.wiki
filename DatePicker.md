@@ -7,6 +7,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the date picker input  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not pick a date. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -59,6 +60,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "Label": "When was your passport issued?",
     "StrongLabel": true,
     "Hint": "Date picker hint",
+    "IAG" : "text to appeared in the inset",
     "Optional": false,
     "CustomValidationMessage": "Check the date and try again",
     "TargeMapping": "customer.Passport",
