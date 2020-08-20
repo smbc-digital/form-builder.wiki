@@ -12,6 +12,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  true |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not select an option |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -68,6 +69,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "QuestionId": "selectone",
             "Label": "Favourite day of the week",
             "Hint":"select hint",
+            "IAG": "some IAG shown in the inset",
             "StrongLabel": true,
             "Optional": false,
             "CustomValidationMessage": "Select your favorite day",
