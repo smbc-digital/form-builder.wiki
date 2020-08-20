@@ -11,6 +11,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the options  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -82,6 +83,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
       "LegendAsH1": true,
       "Label": "What are your hobbies?",
       "Optional": true,
+      "IAG": "some additonal IAG text to appear in an inset",
       "TargetMapping": "customer.Hobbies",
       "CustomValidationMessage": "Select your favorite day",
       "Options": [
