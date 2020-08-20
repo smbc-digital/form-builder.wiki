@@ -9,6 +9,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  |  true | Display 'Day/Month/Year' labels strongly  |
 |  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
 |  RestrictPastDate        |     bool    | ❌  |  false | Prevents user from entering a date in the past  |
