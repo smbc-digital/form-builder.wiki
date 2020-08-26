@@ -21,6 +21,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+|  DisableManualAddress    |     bool    |  ❌  | false | Used to disable manual address input in favour of a Detail element with IAG |
+|  NoManualAddressDetailText |     string |  ❌  | ❌ | Content to be displayed in manual address Detail section |
 
 ## Address examples
 
@@ -77,7 +79,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "Hint": "Enter a postcode e.g. sk11aa",
             "SelectHint":"Select a address from the dropdown or use the manual entry",
             "AddressManualHint":"Enter your address line 1, line 2, and postcode",
-            "Optional": true
+            "Optional": true,
+            "DisableManualAddress": true,
+            "NoManualAddressDetailText": "If you cannot find your address in the list please call 0161 217 6111 to report the flood"
           }
         },
         {
