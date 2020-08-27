@@ -8,6 +8,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Text                  |     string  | ❌  |  Continue/ Submit - for SubmitForm behaviour | Text describing the action the button performs  |
 |  ClassName             |     string  | ❌  |  govuk-button | Adds class to the button, ie: govuk-button--secondary  |
 |  Disabled              |     bool  | ❌  |  false | Disables the button  |
+|  DisableOnClick        |     bool  | ❌  |  false | Disables the button after a user has clicked the button **NOTE: This is enabled on the initial lookup search pages and any page which has a SubmitForm or SubmitAndPay action type**  |
 
 ## Button examples
 ### DS Json for button:
