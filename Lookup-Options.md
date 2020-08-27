@@ -7,6 +7,7 @@ Options for checkbox, select or radio are defined as stated below.
 |  Text              |    ✔️  | ✔️  |  ✔️ |
 |  Value                   |    ✔️ | ✔️  |  ✔️ |
 |  Hint                   |     ✔️  | ❌  |  ✔️ |
+|  Divider                |     ❌  | ❌  |  ✔️ |
 
 ```json
 "Options": [
@@ -22,6 +23,15 @@ Options for checkbox, select or radio are defined as stated below.
     {
       "Text": "Take a photography course",
       "Value": "photography"
+    },
+    {
+      "Text": "Take a photography course",
+      "Value": "photography",
+      "Divider": "or"
     }
   ]
 ```
+
+## Example with divider
+![image](https://user-images.githubusercontent.com/35955528/91466574-3e334d80-e887-11ea-8154-01242c5b739a.png)
+
