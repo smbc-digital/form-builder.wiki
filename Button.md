@@ -35,7 +35,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "ButtonId": "nextStep",
     "Text": "Custom text",
     "ClassName": "govuk-button--warning",
-    "Disabled": false
+    "Disabled": false,
+    "DisableOnClick": true
   }
 }
 ```
