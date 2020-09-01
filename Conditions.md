@@ -21,14 +21,15 @@ namespace form_builder.Enum
         LessThan,
         GreaterThanEqualTo,
         LessThanEqualTo,
-        EndsWith 
+        EndsWith,
+        Any
     }
 }
 
 ```
 
  - String Conditions
-    - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
+    - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/contains)
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
     - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
@@ -40,6 +41,47 @@ namespace form_builder.Enum
     - [Less Than](https://github.com/smbc-digital/form-builder/wiki/less-than)
     - [Greater Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/greater-than-equal-to)
     - [Less Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/less-than-equal-to)
+
+# Any Condition
+
+Another condition type is `Any`, This can be used when you require any x number of conditions to be true, currently conditions are either valid or not, With `Any` you can supply x number of conditions and specify how many of those needs to be true for the condition as a whole to be true. This can be useful for pages which are displayed if a user has selected a number of possible options. This condition can be used in conjunction with any other conditions which are required to be true.
+
+The number of conditions required to be true are specified within comparisonValue
+```
+  "conditionType": "Any",
+  "comparisonValue": "1",
+  "Conditions": []
+```
+
+## Example of Any condition
+```
+"Behaviours": [
+    {
+        "conditions": [
+            {
+                "conditionType": "Any",
+                "comparisonValue": "1",
+                "Conditions": [
+                    {
+                        "questionId": "whatDoYouWantToReport",
+                        "conditionType": "Contains",
+                        "comparisonValue": "highWaterLevels"
+                    },
+                    {
+                        "questionId": "whatDoYouWantToReport",
+                        "conditionType": "Contains",
+                        "comparisonValue": "flood"
+                    }
+                ]
+            }
+        ],
+        "behaviourType": "GoToPage",
+        "pageSlug": "what-do-you-want-to-report"
+    }
+]
+}
+```
+
 
 ## Creating a new condition
 
