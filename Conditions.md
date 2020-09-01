@@ -46,7 +46,7 @@ namespace form_builder.Enum
 
 Another condition type is `Any`, This can be used when you require any x number of conditions to be true, currently conditions are either valid or not, With `Any` you can supply x number of conditions and specify how many of those needs to be true for the condition as a whole to be true. This can be useful for pages which are displayed if a user has selected a number of possible options. This condition can be used in conjunction with any other conditions which are required to be true.
 
-The number of conditions required to be true are specified within comparisonValue
+The number of conditions required to be true are specified within comparisonValue, and the conditions are specified within Conditions array.
 ```
   "conditionType": "Any",
   "comparisonValue": "1",
