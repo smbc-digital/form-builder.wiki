@@ -1,5 +1,7 @@
 The contains condition checks whether an answer to a question contains a specified value.
 
+This can be useful for checkbox but also other inputs where a contains is required.
+
 The condition syntax is:
 
 ### New Syntax
