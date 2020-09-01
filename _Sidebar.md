@@ -9,7 +9,7 @@
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
 - [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
   - String Conditions
-    - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/checkbox-contains)
+    - [Contains](https://github.com/smbc-digital/form-builder/wiki/contains)
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
     - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
