@@ -13,6 +13,7 @@
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
     - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
+    - [Is one of](https://github.com/smbc-digital/form-builder/wiki/is-one-of)
   - Date Conditions
     - [Is Before](https://github.com/smbc-digital/form-builder/wiki/is-before)
     - [Is After](https://github.com/smbc-digital/form-builder/wiki/is-after)
