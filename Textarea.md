@@ -15,6 +15,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Optional  |  bool | ❌ | false |  |
 |  TargetMapping  |  string |  ❌ |  ❌ |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  DisplayCharacterCount | bool | ❌ | false | Displays a countdown of the remaining characters available |
+| Spellcheck | bool | ❌ | true | Can be used to enable browser spellchecking (refer to [Govuk Design System](https://design-system.service.gov.uk/components/text-input/#how-and-when-to-spellcheck-a-user-s-input) for when to use this) |
 
 ## Textarea examples
 
