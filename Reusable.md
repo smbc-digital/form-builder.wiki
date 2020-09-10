@@ -21,11 +21,11 @@ It should be valid on all element types.
 
 ### Example form with reusable element
 ```json
-        {
-          "Type": "Reusable",
-          "Properties": {
-            "QuestionId": "firstName"
-          },
-          "ElementRef": "email"
-        },
+{
+   "ElementRef": "email",
+   "Type": "Reusable",
+   "Properties": {
+      "QuestionId": "firstName"
+   }
+}
 ```
