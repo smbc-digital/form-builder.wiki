@@ -7,17 +7,40 @@ Reusable elements can contain references to lookups, so for example you could cr
 
 It should be valid on all element types.
 
+**NOTE:** Not all Element properties can currently be overridden within the Reusable element.
+
+Current allowed values which can be overridden are:
+
+* Optional
+* TargetMapping
+* Hint
+* CustomValidationMessage
+* TargetMapping
+* MaxLength
+
+# Properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  ElementRef              |    string   | ✔️  |  ❌ | Reference to element |
+|  QuestionId                  |     string  | ✔️  | ❌ | Unique questionId |
+
+**NOTE:** When creating reusable Element do not specify a QuestionID or TargetMapping, this is done when consumed within the form schema using the reusable element.
+
+**NOTE:** Optional should always be false and not set to true. This is due to a limitation that currently you can not override an optional element to be not optional. But you can do the reverse so always make Reusable elements none optional and you can override to be optional if required.
+
 ### Reusable Element json example (email.json)
 ```json
 {
   "Type": "Textbox",
   "Properties": {
     "Label": "Email",
-    "Email": true,
-    "Optional": true
+    "Email": true
   }
 }
 ```
+
+To use a reusable element, within the form json you put a Reusable element type with any properties you wish to override.
 
 ### Example form with reusable element
 ```json
