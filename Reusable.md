@@ -12,7 +12,6 @@ It should be valid on all element types.
 Current allowed values which can be overridden are:
 
 * Optional
-* TargetMapping
 * Hint
 * CustomValidationMessage
 * TargetMapping
