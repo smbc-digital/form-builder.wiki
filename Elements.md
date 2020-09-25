@@ -15,6 +15,7 @@ Elements are the component parts of each form page. They are small sections of j
   - [Inline Alert](https://github.com/smbc-digital/form-builder/wiki/InlineAlert)
   - [Links](https://github.com/smbc-digital/form-builder/wiki/Links)
   - [Map](https://github.com/smbc-digital/form-builder/wiki/Map)
+  - [Multiple file upload](https://github.com/smbc-digital/form-builder/wiki/multiple-file-upload)
   - [Ordered List](https://github.com/smbc-digital/form-builder/wiki/OL)
   - [Organisation](https://github.com/smbc-digital/form-builder/wiki/Organisation)
   - [P](https://github.com/smbc-digital/form-builder/wiki/P)
