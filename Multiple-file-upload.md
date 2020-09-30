@@ -26,7 +26,6 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 ## File upload examples
 
 ###  DS Json for file upload:
-**IMPORTANT** - you do not need to add a button element, this is included by default. You just need to set a value if you want anything other than Continue or Submit
 ```json
         {
           "Type": "MultipleFileUpload",
