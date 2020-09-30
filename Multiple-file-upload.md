@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 **NOTE**: You do not need to add a button element to the pages Element array, this is included by default due to the button behavior on file-upload. You can override the default button text of `Continue` or `Submit` via `PageSubmitButtonLabel` if required.
 
-**NOTE**: You cannot have an optional file upload on the first page of a form
+**NOTE**: You cannot have an optional file upload element on the first page of a form
 
 
 ## DSL properties
