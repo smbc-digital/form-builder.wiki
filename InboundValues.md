@@ -50,11 +50,12 @@ Inbound values can be run on both GET to be retrieved from the `query string` or
                     "Name": "lat",
                     "HttpActionType": "Post"
                 },
-                {
-                    "QuestionId": "data",
-                    "Name": "info",
-                    "HttpActionType": "Post"
-                }
+	        {
+		    "QuestionId": "ref",
+                    "Name": "ref",
+                    "HttpActionType": "Get",
+                    "Base64Encoded": true
+	        }
             ]
         }
     ]
