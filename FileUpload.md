@@ -12,3 +12,8 @@ There are two options for File upload available in formbuilder these are Sinlge 
 - [Multiple file upload](https://github.com/smbc-digital/form-builder/wiki/multiple-file-upload)
 
 ![image](https://user-images.githubusercontent.com/35955528/94681415-53364d00-031b-11eb-98d4-fe6dede361f8.png)
+
+## Document Upload element
+- [Document Upload element](https://github.com/smbc-digital/form-builder/wiki/doucment-upload)
+
+![image](https://user-images.githubusercontent.com/35955528/94681415-53364d00-031b-11eb-98d4-fe6dede361f8.png)
