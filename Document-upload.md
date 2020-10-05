@@ -15,7 +15,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 ## File upload examples
 
-###  DS Json for file upload:
+###  DS Json for document upload:
 ```json
         {
           "Type": "FileUpload",
