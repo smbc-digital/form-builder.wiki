@@ -1,6 +1,4 @@
-Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/File-upload) for styling information and reference images
-
-## File upload examples
+## Document upload examples
 
 ###  DS Json for document upload:
 ```json
