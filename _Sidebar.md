@@ -1,5 +1,6 @@
 - [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
-- [Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)- [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
+- [Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)
+- [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
 - [Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
   - [Go to Page](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
