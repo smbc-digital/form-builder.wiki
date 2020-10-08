@@ -117,4 +117,4 @@ Example of DS success page with document upload
 ```
 
 
-![image](https://user-images.githubusercontent.com/35955528/94679196-9b537080-0317-11eb-80d4-59134d3a6e32.png)
+[[/images/DocumentUpload/document-upload.jpg|Example of success page with document upload link]]
