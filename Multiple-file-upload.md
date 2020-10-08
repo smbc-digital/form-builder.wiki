@@ -24,7 +24,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  MaxFileSize |  int |  ❌ | 23.5Mb | The maximum file size in Mb (the default value is the maximum accepted value) |
 |  MaxCombinedFileSize |  int |  ❌ | 23.5Mb | The maximum combined file size in Mb (the default value is the maximum accepted value) |
 |  PageSubmitButtonLabel |  string |  ❌ | Continue/Submit dependent on behaviour type | The label for the main action button) |
-|  DisplayReCaptcha|  bool |  ❌ | false | Displays reCaptcha once files have been uploaded. **NOTE** Only set this to true on out of form document uploads |
+|  DisplayReCaptcha|  bool |  ❌ | false | Displays reCaptcha once files have been uploaded. **NOTE Only set this to true on out of form document uploads** |
 
 ## File upload examples
 
