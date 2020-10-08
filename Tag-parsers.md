@@ -1,2 +1,47 @@
+**NOTE:** Currently only works with `Text` property
 
+**NOTE:** The displayed value **MUST** be required and cannot be optional
+
+**NOTE:** Currently will only work with `string` values
 ## Tag parsers
+
+Tag parsers allow us to show a collected form data value on a page. This allows us to display the users `firstname` and `lastname` if collected on a previous page or show some other form data which has been collected.
+
+
+The tag is broken down into two sections, the first part is the Tag type, the seconds is the related id.
+
+ `{{QUESTION:FirstName}}` 
+
+so the example above is using the `QUESTION` tag parser and will be replaced with the answer value from the question with id `FirstName`
+
+# Current Tag parsers
+
+|  Tag | Example |
+|--------------------------|-------|
+|  Question           |    {{QUESTION:FirstName}}  |
+|  Form data           |    {{FORMDATA:caseReference}}  |
+
+## Question
+Question allow you to display any answer to a question which has been asked within the form
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "thank you {{QUESTION:FirstName}} {{QUESTION:lastname}} for your application"
+    }
+},
+```
+
+## Formdata
+
+FormData allows you to display a collected value which has not come directly from a question within the form, This could have come from `IncomingValues` or `RetrieveExternalData`
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "your case reference is: {{FORMDATA:caseReference}}"
+    }
+},
+```
