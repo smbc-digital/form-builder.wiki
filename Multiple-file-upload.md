@@ -6,6 +6,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 **NOTE**: You cannot have an optional file upload element on the first page of a form
 
+**NOTE**: You must only set DisplayReCaptcha to true if you are using this element in an 'out of form' document upload. 
+
 
 ## DSL properties
 
@@ -22,10 +24,11 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  MaxFileSize |  int |  ❌ | 23.5Mb | The maximum file size in Mb (the default value is the maximum accepted value) |
 |  MaxCombinedFileSize |  int |  ❌ | 23.5Mb | The maximum combined file size in Mb (the default value is the maximum accepted value) |
 |  PageSubmitButtonLabel |  string |  ❌ | Continue/Submit dependent on behaviour type | The label for the main action button) |
+|  DisplayReCaptcha|  bool |  ❌ | false | Displays reCaptcha once files have been uploaded. **NOTE** Only set this to true on out of form document uploads |
 
 ## File upload examples
 
-###  DS Json for file upload:
+###  DS Json for multiple file upload:
 ```json
         {
           "Type": "MultipleFileUpload",
