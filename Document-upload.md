@@ -117,4 +117,4 @@ Example of DS success page with document upload
 ```
 
 
-[[/images/DocumentUpload/document-upload.jpg|Example of success page with document upload link]]
+[[/Images/DocumentUpload/document-upload.jpg|Example of success page with document upload link]]
