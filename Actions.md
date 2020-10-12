@@ -108,3 +108,56 @@ To use an email address entered from a page, you can specify the questionId requ
   }
 ]
 ```
+# Validate Case Reference
+
+Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
+
+Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
+
+```
+{{questionId}}
+```
+
+
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Type     |    enum     | ✔️  |  ❌ |  actions type |
+|  PageActionSlugs  |  List<PageActionSlug>   | ✔️  | ❌ | One object per env containing URL, AuthToken, and Env name
+|  URL     |    string     | ✔️  |  ❌ |  Url used to retrieve data from |
+|  Env     |    string     | ✔️  |  ❌ |  Environment name
+|  AuthToken     |    string | ❌  |  ❌ |  Authtoken  |
+|  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
+
+## Example
+```json
+"PageActions": [
+        {
+          "Type": "RetrieveExternalData",
+          "Properties": {
+            "PageActionSlugs": [
+              {
+                "Environment": "local",
+                "URL": "https://localhost:44359/api/v1/Home",
+                "AuthToken": "authtoken"
+              }
+            ],
+            "TargetQuestionId": "mapPost"
+          }
+        },
+        {
+          "Type": "RetrieveExternalData",
+          "Properties": {
+            "PageActionSlugs": [
+              {
+                "Environment": "local",
+                "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
+                "AuthToken": "authtoken"
+              }
+            ],
+            "TargetQuestionId": "mapGet"
+          }
+        }
+      ]
+```
