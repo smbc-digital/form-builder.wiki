@@ -128,7 +128,7 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  URL     |    string     | ✔️  |  ❌ |  Url used to retrieve data from |
 |  Env     |    string     | ✔️  |  ❌ |  Environment name
 |  AuthToken     |    string | ✔️  |  ❌ |  Authtoken  |
-|  HttpActionType|    string     | ✔️  |  ❌ |  Request type (GET/POST) to the Formbuilder service |
+|  HttpActionType|    enum     | ✔️  |  Unknown |  When the action is to be perform on GET or POST |
 
 ## Example
 ```json
