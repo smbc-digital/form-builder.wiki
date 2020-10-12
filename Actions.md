@@ -108,14 +108,14 @@ To use an email address entered from a page, you can specify the questionId requ
   }
 ]
 ```
-# Validate
+# Validate 
 
-Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
+Validate action type allows you to perform a request to an endpoint to valid a case reference.
 
-Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
+Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the caseReference surrounded by '{' within the URL
 
 ```
-{{questionId}}
+{{caseReference }}
 ```
 
 
@@ -127,36 +127,23 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  PageActionSlugs  |  List<PageActionSlug>   | ✔️  | ❌ | One object per env containing URL, AuthToken, and Env name
 |  URL     |    string     | ✔️  |  ❌ |  Url used to retrieve data from |
 |  Env     |    string     | ✔️  |  ❌ |  Environment name
-|  AuthToken     |    string | ❌  |  ❌ |  Authtoken  |
-|  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
+|  AuthToken     |    string | ✔️  |  ❌ |  Authtoken  |
+|  TargetQuestionId     |    string     | ❌  |  ❌ |  QuestionId the data will be mapped to |
 
 ## Example
 ```json
 "PageActions": [
         {
-          "Type": "RetrieveExternalData",
+          "Type": "Validate",
           "Properties": {
+            "HttpActionType": "Get",
             "PageActionSlugs": [
               {
                 "Environment": "local",
-                "URL": "https://localhost:44359/api/v1/Home",
-                "AuthToken": "authtoken"
+                "URL": "https://localhost:44359/api/v1/Home/validtrue?caseReference={{caseReference}}",
+                "AuthToken": "authToken"
               }
-            ],
-            "TargetQuestionId": "mapPost"
-          }
-        },
-        {
-          "Type": "RetrieveExternalData",
-          "Properties": {
-            "PageActionSlugs": [
-              {
-                "Environment": "local",
-                "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
-                "AuthToken": "authtoken"
-              }
-            ],
-            "TargetQuestionId": "mapGet"
+            ]
           }
         }
       ]
