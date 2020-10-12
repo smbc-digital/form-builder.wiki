@@ -108,7 +108,7 @@ To use an email address entered from a page, you can specify the questionId requ
   }
 ]
 ```
-# Validate Case Reference
+# Validate
 
 Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
 
