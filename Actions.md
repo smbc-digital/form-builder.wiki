@@ -39,6 +39,7 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  Env     |    string     | ✔️  |  ❌ |  Environment name
 |  AuthToken     |    string | ❌  |  ❌ |  Authtoken  |
 |  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
+|  HttpActionType|    enum     | ✔️  |  Unknown |  When the action is to be perform on GET or POST |
 
 ## Example
 ```json
@@ -46,27 +47,29 @@ Query strings can be specified within the URL and will be replaced at execution 
         {
           "Type": "RetrieveExternalData",
           "Properties": {
+            "TargetQuestionId": "mapPost",
+            "HttpActionType": "Post",
             "PageActionSlugs": [
               {
                 "Environment": "local",
                 "URL": "https://localhost:44359/api/v1/Home",
                 "AuthToken": "authtoken"
               }
-            ],
-            "TargetQuestionId": "mapPost"
+            ]
           }
         },
         {
           "Type": "RetrieveExternalData",
           "Properties": {
+            "TargetQuestionId": "mapGet",
+            "HttpActionType": "Get",
             "PageActionSlugs": [
               {
                 "Environment": "local",
                 "URL": "https://localhost:44359/api/v1/Home/{{firstQuestion}}",
                 "AuthToken": "authtoken"
               }
-            ],
-            "TargetQuestionId": "mapGet"
+            ]
           }
         }
       ]
@@ -93,6 +96,7 @@ To use an email address entered from a page, you can specify the questionId requ
 |  From     |    string     | ✔️  |  ❌ |  email address to be sent from |
 |  Content     |    string | ✔️  |  ❌ |  email content  |
 |  Subject     |    string | ✔️  |  ❌ |  email subject  |
+|  HttpActionType|    enum     | ✔️  |  Unknown |  When the action is to be perform on GET or POST |
 
 ## Example
 ```json
@@ -103,7 +107,8 @@ To use an email address entered from a page, you can specify the questionId requ
       "To": "email.address@stockport.gov.uk, {{primaryEmailAddress}}, {{secondaryEmailAddress}}",
       "From": "noreply@stockport.gov.uk",
       "Content": "<h1>Thank you for contacting us</h1>",
-      "Subject": "Email subject"
+      "Subject": "Email subject",
+      "HttpActionType": "Post"
     }
   }
 ]
