@@ -21,6 +21,8 @@
     - [Less Than](https://github.com/smbc-digital/form-builder/wiki/less-than)
     - [Greater Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/greater-than-equal-to)
     - [Less Than or Equal To](https://github.com/smbc-digital/form-builder/wiki/less-than-equal-to)
+  - File Upload Conditions
+    - [Is File Upload Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-file-upload-null-or-empty)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
