@@ -12,6 +12,7 @@
         "DocumentDownload": true,
         "DocumentType": [],
         "BreadCrumbs": [],
+        "FormActions": [],
         "Pages": [],
     }
 ```
@@ -49,6 +50,11 @@ coming sooon......
 Add breadcrumbs for success page and endpoint pages which require them.
 
 [How to add Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
+
+# Form Actions
+Add actions to be completed when the form is submitted eg. send an email.
+
+[How to add Form Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)
 
 # Pages
 You will now need to define some pages for your form, Pages are placed within the `Pages` array.
