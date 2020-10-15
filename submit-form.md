@@ -40,7 +40,7 @@ The below behaviour submits a form to the accidents and incident service
             {
               "Environment": "QA",
               "URL": "https://qa-submiturl/accidentsandincidentsservice/api/v1/Home",
-              "AuthToken": "qa-submiturl"
+              "AuthToken": "qa-authtoken"
             },
             {
               "Environment": "Stage",
