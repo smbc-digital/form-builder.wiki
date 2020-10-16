@@ -29,4 +29,5 @@ Elements are the component parts of each form page. They are small sections of j
   - [Textbox](https://github.com/smbc-digital/form-builder/wiki/TextBox)
   - [Time input](https://github.com/smbc-digital/form-builder/wiki/Timeinput)
   - [Unordered List](https://github.com/smbc-digital/form-builder/wiki/UL)
+  - [Uploaded files summary](https://github.com/smbc-digital/form-builder/wiki/Uploaded-files-summary)
   - [Warning](https://github.com/smbc-digital/form-builder/wiki/Warning)
