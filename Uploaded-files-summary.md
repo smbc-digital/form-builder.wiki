@@ -20,7 +20,7 @@ This element works by generating a list of files which have been uploaded. The L
               "Type": "UploadedFilesSummary",
               "Properties": {
                   "Text": "You've uploaded:",
-                  "DisplayQuestionIds": [ "file-question-id", "file-question-id-two" ]
+                  "FileUploadQuestionIds": [ "file-question-id", "file-question-id-two" ]
               }
          },
         {
