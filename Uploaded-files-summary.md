@@ -22,13 +22,7 @@ This element works by generating a list of files which have been uploaded. The L
                   "Text": "You've uploaded:",
                   "FileUploadQuestionIds": [ "file-question-id", "file-question-id-two" ]
               }
-         },
-        {
-          "Type": "Button",
-          "Properties": {
-            "ButtonId": "nextStep",
-            "Text": "Continue"
-          }
+         }
         }
       ]
 ```
