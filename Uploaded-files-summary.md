@@ -23,7 +23,6 @@ This element works by generating a list of files which have been uploaded. The L
                   "FileUploadQuestionIds": [ "file-question-id", "file-question-id-two" ]
               }
          }
-        }
       ]
 ```
 
