@@ -56,6 +56,7 @@
   - [Uploaded files summary](https://github.com/smbc-digital/form-builder/wiki/Uploaded-files-summary)
   - [Warning](https://github.com/smbc-digital/form-builder/wiki/Warning)
 - [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
+- [File uploads](https://github.com/smbc-digital/form-builder/wiki/File-uploads)
 - [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
 - [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues)
 - [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
