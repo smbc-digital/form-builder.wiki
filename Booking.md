@@ -32,7 +32,6 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
               "BookingProvider": "Fake",
               "AppointmentType": "000000000000-0000-0000-0000-000000000000",
               "CheckYourBooking": true,
-              "CustomerValidationMessage": "You must select a date",
               "SearchPeriod": 3
             }
        }
