@@ -20,13 +20,22 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 ## Booking examples
 
-###  DS Json for booking:
+###  Json for booking:
 ```json
-        {
-          "Type": "Booking",
-          "Properties": {
-            "QuestionId": "fileUpload"
-          }
-        }
+       {
+            "Type": "Booking",
+            "Properties": {
+              "QuestionId": "booking",
+              "Label": "Select a date and time",
+              "LabelAsH1": true,
+              "BookingProvider": "Fake",
+              "AppointmentType": "000000000000-0000-0000-0000-000000000000",
+              "CheckYourBooking": true,
+              "SearchPeriod": 3
+            }
+       }
 
 ```
+
+### Check your bookingpage (Displayed if CheckYourBooking is true)
+![image](https://user-images.githubusercontent.com/35955528/100618498-d40dc700-3313-11eb-9437-94da5fdfa335.png)
