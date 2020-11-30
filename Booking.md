@@ -18,9 +18,10 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the calendar |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
+|  CustomValidationMessage |     string  | ❌  |  ❌ | Custom validation message to override the default |
 ## Booking examples
 
-###  Json for booking:
+###  Json for booking (Date only):
 ```json
        {
             "Type": "Booking",
@@ -31,11 +32,12 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
               "BookingProvider": "Fake",
               "AppointmentType": "000000000000-0000-0000-0000-000000000000",
               "CheckYourBooking": true,
+              "CustomerValidationMessage": "You must select a date",
               "SearchPeriod": 3
             }
        }
-
 ```
+
 
 ### Check your bookingpage (Displayed if CheckYourBooking is true)
 ![image](https://user-images.githubusercontent.com/35955528/100618498-d40dc700-3313-11eb-9437-94da5fdfa335.png)
