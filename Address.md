@@ -11,7 +11,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
 |  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
-|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the defauly link text for navigating to the manual address view |
+|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the default link text for navigating to the manual address view |
 |  Optional                |     bool    | ❌  |  false |  |
 |  StockportPostcode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the addressIAG message if enabled |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
