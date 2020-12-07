@@ -2,6 +2,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 
 ## Warning
 
+
+**NOTE**: Booking element requires a page with a page-slug of `no-appointment-available`. This page must exisit with the Pages array for when a appointment type currently has no available appointments within the booking search period, this page is displayed.
+
 **NOTE**: Reservation endpoint requires customer contact details, this implies that there are elements within the forms json which map to customer.firstname, customer.lastname, customer.email additionally customer.address and customer.phone can be supplied but are optional ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)).
 
 ## DSL properties
