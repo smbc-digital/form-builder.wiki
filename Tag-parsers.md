@@ -28,7 +28,7 @@ You have the ability to specify a formatter for the value which is to be display
 |--------------------------|-------|
 |  Question           |    {{QUESTION:FirstName}}  |
 |  Form data           |    {{FORMDATA:caseReference}}  |
-|  Button          |    {{BUTTON:www.stockport.gov.uk:Go to homepage}}  |
+|  Link |    {{LINK:www.stockport.gov.uk:Visit}}  |
 
 
 ## Question
@@ -57,11 +57,11 @@ FormData allows you to display a collected value which has not come directly fro
 ```
 
 
-## Button
+## Link
 
 **NOTE:** the url provided must be in www.stockport.gov.uk, do not include the https:// this is added for you
 
-Button allows you to display a link styled as a button with the correct html properties for target `_blank` and `noreferrer`.
+Link allows you to display a link within a line or text with the correct html properties for target `_blank` and `noreferrer`.
 
 The first part is the url for the link. The second part is the text used
 
@@ -70,7 +70,7 @@ The first part is the url for the link. The second part is the text used
 {
     "Type": "p",
 	"Properties": {
-	"Text": "{{BUTTON:www.stockport.gov.uk:Go to the homepage}}"
+	"Text": "Visit our {{LINK:www.stockport.gov.uk:homepage}} for more information"
     }
 }
 ```
