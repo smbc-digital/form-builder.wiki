@@ -18,7 +18,7 @@ Displayed the question `dateValue` with the full-date formatter
 {
     "Type": "p",
     "Properties": {
-        "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
+        "Text": "The selected date is {{QUESTION:dateValue:full-date}}"
     }
 },
 ```
