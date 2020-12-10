@@ -1,8 +1,14 @@
 # Provides Formatting to [Tag Parsers](https://github.com/smbc-digital/form-builder/wiki/Tag-parsers)
 
 
-**NOTE : Three currently available. Two for formatting a DateTime, "full-date", and "time-only" and one for formatting a Button** 
+**NOTE : Two currently available. Two for formatting a DateTime, "full-date", and "time-only"** 
 
+# Current Formatters
+
+|  Formatter | Output |
+|--------------------------|-------|
+|  full-date |    Thursday 1 December 2020  |
+|  time-only |    7am or 12:30pm  |
 
 ## "full-date"
 
@@ -20,14 +26,6 @@ This will display in lowercase.
 
 eg. {{QUESTION:variable-key:time-only}}
 Outout => "7am", "12pm", "12:30pm", "5:45pm"
-
-
-## BUTTON:link
-
-eg: "Text": "BUTTON:go-to-the-homepage"
-
-This will Parse a standard button with a link
-
 
 
 ## Adding Formatters for TagParser
