@@ -1,3 +1,7 @@
+## Related
+* [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter)
+
+
 **NOTE:** Currently only works with `Text` property
 
 **NOTE:** The displayed value **MUST** be required and cannot be optional
