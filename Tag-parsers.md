@@ -51,7 +51,12 @@ FormData allows you to display a collected value which has not come directly fro
 
 ## Button
 
-Button allows you to display a link styled as a button with the correct html properties for target `_blank` and `noreferrer`
+**NOTE:** the url provided must be in www.stockport.gov.uk, do not include the https:// this is added for you
+
+Button allows you to display a link styled as a button with the correct html properties for target `_blank` and `noreferrer`.
+
+The first part is the url for the link. The second part is the text used
+
 
 ```json
 {
