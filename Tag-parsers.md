@@ -48,18 +48,6 @@ FormData allows you to display a collected value which has not come directly fro
 },
 ```
 
-## Question with Formatter
-
-Displayed the question `dateValue` with the full-date formatter
-
-```json
-{
-    "Type": "p",
-    "Properties": {
-        "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
-    }
-},
-```
 
 ## Button
 
@@ -72,4 +60,17 @@ Button allows you to display a link styled as a button with the correct html pro
 	"Text": "{{BUTTON:www.stockport.gov.uk:Go to the homepage}}"
     }
 }
+```
+
+## Question with Formatter
+
+Displayed the question `dateValue` with the full-date formatter
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
+    }
+},
 ```
