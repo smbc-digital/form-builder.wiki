@@ -67,5 +67,6 @@
 - [Reusable lookup](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup)
 - [Success page](https://github.com/smbc-digital/form-builder/wiki/Success-page)
 - [Tag parsers](https://github.com/smbc-digital/form-builder/wiki/Tag-parsers)
+   - [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter) 
 - [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
 - [Validators](https://github.com/smbc-digital/form-builder/wiki/Validators)
