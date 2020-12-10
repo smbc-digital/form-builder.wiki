@@ -18,6 +18,10 @@ The tag is broken down into two sections, the first part is the Tag type, the se
 
 so the example above is using the `QUESTION` tag parser and will be replaced with the answer value from the question with id `FirstName`
 
+# Formatters
+
+You have the ability to specify a formatter for the value which is to be displayed, this can be done by suppplying an additional value when adding a tag parser, refer to the [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter) entry 
+
 # Current Tag parsers
 
 |  Tag | Example |
