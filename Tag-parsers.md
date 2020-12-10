@@ -20,6 +20,8 @@ so the example above is using the `QUESTION` tag parser and will be replaced wit
 |--------------------------|-------|
 |  Question           |    {{QUESTION:FirstName}}  |
 |  Form data           |    {{FORMDATA:caseReference}}  |
+|  Button          |    {{BUTTON:www.stockport.gov.uk:Go to homepage}}  |
+
 
 ## Question
 Question allow you to display any answer to a question which has been asked within the form
@@ -57,4 +59,17 @@ Displayed the question `dateValue` with the full-date formatter
         "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
     }
 },
+```
+
+## Button
+
+Button allows you to display a link styled as a button with the correct html properties for target `_blank` and `noreferrer`
+
+```json
+{
+    "Type": "p",
+	"Properties": {
+	"Text": "{{BUTTON:www.stockport.gov.uk:Go to the homepage}}"
+    }
+}
 ```
