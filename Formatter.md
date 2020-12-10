@@ -10,6 +10,19 @@
 |  full-date |    Thursday 1 December 2020  |
 |  time-only |    7am or 12:30pm  |
 
+# Example
+
+Displayed the question `dateValue` with the full-date formatter
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
+    }
+},
+```
+
 ## "full-date"
 
 This is the same as writing dateTimeObject.ToString("dddd d MMMM yyyy")
