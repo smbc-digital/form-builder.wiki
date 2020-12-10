@@ -28,7 +28,7 @@ Question allow you to display any answer to a question which has been asked with
 {
     "Type": "p",
     "Properties": {
-        "Text": "thank you {{QUESTION:FirstName}} {{QUESTION:lastname}} for your application"
+        "Text": "thank you {{QUESTION:firstName}} {{QUESTION:lastname}} for your application"
     }
 },
 ```
@@ -42,6 +42,19 @@ FormData allows you to display a collected value which has not come directly fro
     "Type": "p",
     "Properties": {
         "Text": "your case reference is: {{FORMDATA:caseReference}}"
+    }
+},
+```
+
+## Question with Formatter
+
+Displayed the question `dateValue` with the full-date formatter
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
     }
 },
 ```
