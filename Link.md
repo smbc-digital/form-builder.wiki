@@ -1,6 +1,6 @@
 # Link
 
-## This allows the user to create a link button..
+## This allows the user to create a link button.
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Text     | string| ✔️   |  ❌  |           |
