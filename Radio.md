@@ -18,7 +18,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
-|  ConditionalElement     |     object  | ❌  |  ❌   | Display an element only when option is checked |
+|  ConditionalElementId     |     object  | ❌  |  ❌   | Display the element with this id only when option is checked |
 
 
 ## Radio examples
@@ -85,19 +85,21 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
       {
         "Text": "Yes",
         "Value": "yes",
-        "ConditionalElement": {
-          "Type": "TextBox",
-          "Properties": {
-            "QuestionId": "yesOptionConditional",
-            "Label": "Tell us why"
-          }
-        }
+        "ConditionalElementId": "yesOptionConditional"
       },
       {
         "Text": "No",
         "Value": "no"
       }
     ]
+  }
+},
+{
+  "Type": "TextBox",
+  "Properties": {
+    "QuestionId": "yesOptionConditional",
+    "Label": "Tell us why",
+    "IsConditionalElement": true
   }
 }
 ```
@@ -121,13 +123,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
         "Text": "Yes",
         "Value": "yes",
         "Hint": "Yes, very much!",
-        "ConditionalElement": {
-          "Type": "TextBox",
-          "Properties": {
-            "QuestionId": "yesOptionConditional",
-            "Label": "Tell us why"
-          }
-        }
+        "ConditionalElementId": "yesOptionConditional"
       },
       {
         "Text": "No",
