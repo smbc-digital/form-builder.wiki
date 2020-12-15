@@ -1,8 +1,5 @@
 # Provides Formatting to [Tag Parsers](https://github.com/smbc-digital/form-builder/wiki/Tag-parsers)
 
-
-**NOTE : Two currently available. Two for formatting a DateTime, "full-date", and "time-only"** 
-
 # Current Formatters
 
 |  Formatter | Output |
