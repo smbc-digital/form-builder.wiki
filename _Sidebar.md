@@ -38,7 +38,7 @@
   - [HR](https://github.com/smbc-digital/form-builder/wiki/HR)
   - [Image](https://github.com/smbc-digital/form-builder/wiki/Image)
   - [Inline Alert](https://github.com/smbc-digital/form-builder/wiki/InlineAlert)
-  - [Links](https://github.com/smbc-digital/form-builder/wiki/Links)
+  - [Link](https://github.com/smbc-digital/form-builder/wiki/Link)
   - [Map](https://github.com/smbc-digital/form-builder/wiki/Map)
   - [Multiple File Upload](https://github.com/smbc-digital/form-builder/wiki/multiple-file-upload)
   - [OrderedList](https://github.com/smbc-digital/form-builder/wiki/OL)
