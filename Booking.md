@@ -41,6 +41,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
        }
 ```
 
+### Calendar page (Full day appointment example)
+![image](https://user-images.githubusercontent.com/35955528/102780809-7f97bd80-438e-11eb-9f99-82ccdb95efea.png)
+
 
 ### Check your bookingpage (Displayed if CheckYourBooking is true)
 ![image](https://user-images.githubusercontent.com/35955528/100618498-d40dc700-3313-11eb-9437-94da5fdfa335.png)
