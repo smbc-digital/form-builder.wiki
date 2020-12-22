@@ -5,6 +5,50 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 
 **NOTE**: Booking element requires a page with a page-slug of `no-appointment-available`. This page must exisit with the Pages array for when a appointment type currently has no available appointments within the booking search period, this page is displayed.
 
+Example no-appointment-available json
+```json
+{
+    "Title": "We're sorry, there are no available appointments",
+    "PageSlug": "no-appointment-available",
+    "DisplayBreadcrumbs": true,
+    "HideBackButton": true,
+    "Elements": [
+        {
+            "Type": "H2",
+            "Properties": {
+                "Text": "Why not?"
+            }
+        },
+        {
+            "Type": "p",
+            "Properties": {
+                "Text": "There are currently no online appointments available."
+            }
+        },
+        {
+            "Type": "H2",
+            "Properties": {
+                "Text": "What you can do next"
+            }
+        },
+        {
+            "Type": "p",
+            "Properties": {
+                "Text": "Please email ##### to book your ####."
+            }
+        },
+        {
+            "Type": "link",
+            "Properties": {
+                "Text": "Go to the homepage",
+                "Url": "https://www.stockport.gov.uk",
+                "ClassName": "govuk-button"
+            }
+        }
+    ]
+}
+```
+
 **NOTE**: Reservation endpoint requires customer contact details, this implies that there are elements within the forms json which map to customer.firstname, customer.lastname, customer.email additionally customer.address and customer.phone can be supplied but are optional ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)).
 
 ## DSL properties
