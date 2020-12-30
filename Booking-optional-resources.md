@@ -7,7 +7,7 @@ Optional Resources property expects an array of BookingResource object which req
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  ResourceId |   Guid |  ✔️ |  ❌ |  Id for Resource |
-|  Quantity |   int |  ✔️ |  ❌ |  Quanity |
+|  Quantity |   int |  ✔️ |  ❌ |  Quantity |
 
 
 ```json
