@@ -62,6 +62,7 @@ Example no-appointment-available json
 |  CheckYourBooking| bool | ❌ | false | Displays check your booking page  after booking date/time selection if enabled |
 |  NextAvailableIAG | string | ❌ | This is the next available appointment | IAG which is displayed when the next available appointment is not within the current month |
 |  SearchPeriod | int | ❌ | 12| Specified the Time in months into the future an appointment can be booked. i.e. 3 will allow a search period of this month plus 3 additional months. 0 would allow booking only for this month. The default is 12 months in advance |
+|  OptionalResources | object[] | ❌ | false | Additional resources for the appointment |
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the calendar |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
