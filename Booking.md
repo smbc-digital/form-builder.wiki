@@ -72,6 +72,7 @@ Example no-appointment-available json
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  CustomValidationMessage |     string  | ❌  |  ❌ | Custom validation message to override the default |
+|  NoAvailableTimeForBookingType|     string  | ❌  |  ❌ | Custom warning message to override the default 'appointment' text |
 ## Booking examples
 
 ###  Json for booking (Date only):
