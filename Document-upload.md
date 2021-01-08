@@ -1,6 +1,6 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Buttons) for styling information and reference images
 
-Document Upload is a link (styled as a Primary button) that can be used on Success pages. It will automatically generate a url consisting of the host, form name, "document-upload" and with the Base64 encoded Case Reference as a parameter eg. http://int-formbuilder-origin.smbcdigital.net/v2/file-upload/document-upload?caseReference=encodedReference
+Document Upload is a link (styled as a Primary button) that can be used on Success pages. It will automatically generate a url consisting of the host, form name, "document-upload" and with the Base64 encoded Case Reference as a parameter eg. http://forms.stockport.gov.uk/v2/file-upload/document-upload?caseReference=encodedReference
 
 ## Warning
 
