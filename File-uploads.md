@@ -12,5 +12,5 @@ For information about the design patterns used for out-of-form file upload refer
 
 Because this pattern requires reCaptcha to be present to stop bot spamming, we need to cater for non-javascript users as the reCaptcha will not render for them. In addition to the implementation of [Multiple file upload](https://github.com/smbc-digital/form-builder/wiki/multiple-file-upload), the 1st element in the Elements list should be a [Warning element](https://github.com/smbc-digital/form-builder/wiki/Warning) with the property 'NoScript' set to true. This will display the warning if a user has JavaScript disabled; the warning text will be defined by content on a form by form basis.
 
-Out of form Document upload uses a reserved page slug of `document-upload` and consists on only two pages. These are `document-upload` and a related `success` page.
+Out of form Document upload uses a reserved page slug of `document-upload` and consists on only two pages. These are `document-upload` and a related `success` page with a render condition using the `IsFileUploadNullOrEmpty` condition type
 
