@@ -7,7 +7,7 @@
 |  Url      | string| ✔️   |  ❌  |  the url for the link         |
 |  OpenInTab| bool  | ❌   |  true  | if the link should open in a new tab when clicked, this defaults to true but can be disabled          |
 |  ClassName| string| ❌   |  ❌  |   Classes to apply if any to the link        |
-|  DisplayRightChevron | bool| ❌   |  false  |   If the right chevron should be displayed **correct classnames must be proviced if enabled**       |
+|  DisplayRightChevron | bool| ❌   |  false  |   If the right chevron should be displayed **correct classnames must be proviced if enabled, check govuk design-system for classes**       |
 
 ### Link Json example:
 ```json
