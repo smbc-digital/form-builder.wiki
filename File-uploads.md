@@ -14,7 +14,6 @@ Because this pattern requires reCaptcha to be present to stop bot spamming, we n
 
 Out of form Document upload uses a reserved page slug of `document-upload` and consists of only two pages. These are `document-upload` and a related `success` page with a render condition using the `IsFileUploadNullOrEmpty` condition type. The out of form document upload lives within the main forms json and it **not** a seperate form. A user can then access the form via the `startpageurl` or the `document-upload` url.
 
-
 ## Example Document upload page:
 ```json
     {
