@@ -62,7 +62,7 @@ Example no-appointment-available json
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
 |  BookingProvider | enum   | ✔️ | ❌ | Booking provider used for booking data ([Current List of Providers](https://github.com/smbc-digital/form-builder/wiki/Booking-providers)) |
-|  AppointmentType | Guid | ✔️ | ❌ | UniqueId for Appointment type ([Current List of Fake Ids to test on local](https://github.com/smbc-digital/form-builder/wiki/Booking-fakeproviders))|
+|  AppointmentType | Guid | ✔️ | ❌ | UniqueId for Appointment type ([Current list of fake ids to test on local](https://github.com/smbc-digital/form-builder/wiki/Booking-fake-providers))|
 |  CheckYourBooking| bool | ❌ | false | Displays check your booking page  after booking date/time selection if enabled |
 |  NextAvailableIAG | string | ❌ | This is the next available appointment | IAG which is displayed when the next available appointment is not within the current month |
 |  SearchPeriod | int | ❌ | 12| Specified the Time in months into the future an appointment can be booked. i.e. 3 will allow a search period of this month plus 3 additional months. 0 would allow booking only for this month. The default is 12 months in advance |
@@ -90,13 +90,6 @@ Example no-appointment-available json
             }
        }
 ```
-
-###  Fake Appointment Type To Test On Local:
-DAY AND TIME: "00000000-0000-0000-0000-000000000002"
-
-NO AVAILABILITY: "00000000-0000-0000-0000-000000000001"
-
-FULL DAY APPOINTMENT: "00000000-0000-0000-0000-000000000003"
 
 ### Calendar page (Full day appointment example)
 ![image](https://user-images.githubusercontent.com/35955528/102780809-7f97bd80-438e-11eb-9f99-82ccdb95efea.png)
