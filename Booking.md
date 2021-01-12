@@ -61,7 +61,7 @@ Example no-appointment-available json
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
-|  BookingProvider | enum   | ✔️ | ❌ | Booking provider used for booking data |
+|  BookingProvider | enum   | ✔️ | ❌ | Booking provider used for booking data ([Current List of Providers](https://github.com/smbc-digital/form-builder/wiki/Booking-providers)) |
 |  AppointmentType | Guid | ✔️ | ❌ | UniqueId for Appointment type |
 |  CheckYourBooking| bool | ❌ | false | Displays check your booking page  after booking date/time selection if enabled |
 |  NextAvailableIAG | string | ❌ | This is the next available appointment | IAG which is displayed when the next available appointment is not within the current month |
