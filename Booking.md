@@ -91,6 +91,11 @@ Example no-appointment-available json
        }
 ```
 
+###  Fake AppointmentType To Test On Local:
+DAY AND TIME: "00000000-0000-0000-0000-000000000002"
+NO AVAILABILITY: "00000000-0000-0000-0000-000000000001"
+FULL DAY APPOINTMENT: "00000000-0000-0000-0000-000000000003"
+
 ### Calendar page (Full day appointment example)
 ![image](https://user-images.githubusercontent.com/35955528/102780809-7f97bd80-438e-11eb-9f99-82ccdb95efea.png)
 
