@@ -18,8 +18,10 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  RestrictCurrentDate     |     bool    | ❌  | false | Prevents users from entering today's date |
 |  IsDateBefore            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be BEFORE the date in the referenced element, the specified field must be of type DatePicker or DateInput |
 |  IsDateBeforeAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be BEFORE the specified date |
+|  IsDateBeforeValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateBefore and IsDateBeforeAbsolute validations |
 |  IsDateAfter            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be AFTER the date in the referenced element, the specified field must be of type DatePicker or DateInput |
 |  IsDateAfterAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be AFTER the specified date |
+|  IsDateAfterValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateAfter and IsDateAfterAbsolute validations |
 |  Max                     |     int     | ❌  | ❌    | The maximum year the user can enter |
 |  UpperLimitValidationMessage  |  string  | ❌  | ❌    | Set a custom validation message for when a user enters a date greater than today's date 100 years from now or if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value |
 
@@ -73,7 +75,13 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "RestrictPastDate": false,
     "RestrictCurrentDate": false,
     "Max": 2100,
-    "UpperLimitValidationMessage": "Check the year and try again"
+    "UpperLimitValidationMessage": "Check the year and try again",
+    "IsDateBefore": "anOtherQuestion",
+    "IsDateBeforeAbsolute": "01/01/2020",
+    "IsDateBeforeValidationMessage": "Please make sure that the provided date is before the date passport was issued",
+    "IsDateAfter": "anOtherQuestion",
+    "IsDateBeforeAbsolute": "01/01/2020",
+    "IsDateAfterValidationMessage": "Please make sure that the provided date is before the date passport was issued",
   }
 }
 ```
