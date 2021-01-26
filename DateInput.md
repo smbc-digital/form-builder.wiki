@@ -14,6 +14,12 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
 |  RestrictPastDate        |     bool    | ❌  |  false | Prevents user from entering a date in the past  |
 |  RestrictCurrentDate     |     bool    | ❌  |  false | Prevents user from entering todays date  |
+|  IsDateBefore            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be BEFORE the date in the referenced element, the specified field must be of type DatePicker or DateInput |
+|  IsDateBeforeAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be BEFORE the specified date |
+|  IsDateBeforeValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateBefore and IsDateBeforeAbsolute validations |
+|  IsDateAfter            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be AFTER the date in the referenced element, the specified field must be of type DatePicker or DateInput |
+|  IsDateAfterAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be AFTER the specified date |
+|  IsDateAfterValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateAfter and IsDateAfterAbsolute validations |
 |  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
 |  ValidationMessageInvalidDate | string | ❌ | ❌ | Set a custom validation message for when a user enters an invalid date |
 |  ValidationMessageRestrictFutureDate | string | ❌ | ❌ | Set a custom validation message for when a user enters a date in the future |
@@ -37,7 +43,13 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "CustomValidationMessage": "A date is required, please enter a date",
             "ValidationMessageRestrictFutureDate": "Date in the future not allowed, please enter a date in the past",
             "ValidationMessageRestrictCurrentDate": "Today's date not allowed, please enter a date in the past",
-            "UpperLimitValidationMessage": "Year upper limit set to 2120"
+            "UpperLimitValidationMessage": "Year upper limit set to 2120",
+            "IsDateBefore": "anOtherQuestion",
+            "IsDateBeforeAbsolute": "01/01/2020",
+            "IsDateBeforeValidationMessage": "Please make sure that the provided date is before the date passport was issued",
+            "IsDateAfter": "anOtherQuestion",
+            "IsDateBeforeAbsolute": "01/01/2020",
+            "IsDateAfterValidationMessage": "Please make sure that the provided date is before the date passport was issued",
         }
     }
 ```
