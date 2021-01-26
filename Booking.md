@@ -73,6 +73,7 @@ Example no-appointment-available json
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  CustomValidationMessage |     string  | ❌  |  ❌ | Custom validation message to override the default |
 |  NoAvailableTimeForBookingType|     string  | ❌  |  appointments | Custom warning message to override the default 'appointment' text |
+|  CustomerAddressId|     string  | ❌  |  ❌ | The QuestionId of the element capturing the customer address to be used for the booking. If not provided, no address will be populated in the booking |
 ## Booking examples
 
 ###  Json for booking (Date only):
@@ -86,7 +87,8 @@ Example no-appointment-available json
               "BookingProvider": "Fake",
               "AppointmentType": "000000000000-0000-0000-0000-000000000000",
               "CheckYourBooking": true,
-              "SearchPeriod": 3
+              "SearchPeriod": 3,
+              "CustomerAddressId": "address"
             }
        }
 ```
