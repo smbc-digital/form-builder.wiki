@@ -18,11 +18,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  RestrictCurrentDate     |     bool    | ❌  | false | Prevents users from entering today's date |
 |  IsDateBefore            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided 
 in the current element must be BEFORE the date in the referenced element, the specified field must be of type DatePicker or DateInput |
-|  IsDateBeforeAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided 
-in the current element must be BEFORE the specified date |
+|  IsDateBeforeAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be BEFORE the specified date |
 |  IsDateAfter            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be AFTER the date in the referenced element, the specified field must be of type DatePicker or DateInput |
-|  IsDateAfterAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided 
-in the current element must be AFTER the specified date |
+|  IsDateAfterAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be AFTER the specified date |
 |  Max                     |     int     | ❌  | ❌    | The maximum year the user can enter |
 |  UpperLimitValidationMessage  |  string  | ❌  | ❌    | Set a custom validation message for when a user enters a date greater than today's date 100 years from now or if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value |
 
