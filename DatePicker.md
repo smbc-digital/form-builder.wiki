@@ -16,6 +16,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  RestrictFutureDate      |     bool    | ❌  | false | Prevents users from entering a date in the future |
 |  RestrictPastDate        |     bool    | ❌  | false | Prevents users from entering a date in the past |
 |  RestrictCurrentDate     |     bool    | ❌  | false | Prevents users from entering today's date |
+|  IsDateBefore            |     string  | ❌  | ❌    | Allows user the specify the question id on another field to validate, the date in this field must be before the date in the specified field, the specified field must be of type DatePicker or DateInput |
 |  Max                     |     int     | ❌  | ❌    | The maximum year the user can enter |
 |  UpperLimitValidationMessage  |  string  | ❌  | ❌    | Set a custom validation message for when a user enters a date greater than today's date 100 years from now or if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value |
 
