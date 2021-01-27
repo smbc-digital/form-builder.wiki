@@ -2,6 +2,7 @@
 
 Breadcrumbs are links for meaningful navigation. Typically a website has a hierarchical navigation structure.
 That show the use where they are in the website. However since the forms are not integrated into the CMS they have to be inserted manually.
+If you don't add a Url it will treat it as a simple string.
 
 ## DSL properties
 
@@ -14,7 +15,7 @@ That show the use where they are in the website. However since the forms are not
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Text              |    string  | ✔️  |  ❌ |  text to be used for breadcrumb link |
-|  Url              |   string  | ✔️  |  ❌ |  url being breadcrumb link |
+|  Url              |   string  | ❌   |  ❌ |  url being breadcrumb link |
 
 ## Putting breadcrumbs in a form
 
@@ -58,6 +59,24 @@ The Breadcrumbs are placed in the root node of the json
     {
       "Text": "Bins and recycling",
       "Url": "https://www.stockport.gov.uk/topic/bins-and-recycling"
+    }
+  ],
+}
+```
+
+### Example
+
+```json
+{
+"FormName": "UI Breadcrumbs",
+  "StartPageSlug": "page0",
+  "BreadCrumbs": [
+    {
+      "Text": "Home",
+      "Url": "https://www.stockport.gov.uk"
+    },
+    {
+      "Text": "Bins and recycling form"
     }
   ],
 }
