@@ -10,7 +10,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
-|  StreetIAG               |     string  | ❌  | It must be a Stockport street name. For example, Stockport Road. | Inline altert which appears on the street search page |
+|  StreetIAG               |     string  | ❌  | You must enter a Stockport street name and it must only include letters a to z and space. For example, Stockport Road. | Inline altert which appears on the street search page |
 |  Optional                |     bool    | ❌  |  false|  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a street) |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an street from the dropdown |
@@ -18,6 +18,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+
+## Validation
+The street search query must only contain characters a to z and spaces to be valid.
 
 ## Street examples
 
