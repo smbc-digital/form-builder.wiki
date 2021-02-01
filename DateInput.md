@@ -18,6 +18,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  IsDateBeforeAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be BEFORE the specified date |
 |  IsDateBeforeValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateBefore and IsDateBeforeAbsolute validations |
 |  IsDateAfter            |     string  | ❌  | ❌    | Allows user the specify the question id of another field to validate against, the date provided in the current element must be AFTER the date in the referenced element, the specified field must be of type DatePicker or DateInput |
+|  IsDateEqualityAllowed  |     boolean | ❌  | false | Allows the user to enable dates to be equal for IsDateBefore and IsDateAfter validations |  
 |  IsDateAfterAbsolute    |     string  | ❌  | ❌    | Allows user the specify a date (_dd/mm/yyyy_) to validate against, the date provided in the current element must be AFTER the specified date |
 |  IsDateAfterValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateAfter and IsDateAfterAbsolute validations |
 |  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
@@ -50,6 +51,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "IsDateAfter": "anOtherQuestion",
             "IsDateBeforeAbsolute": "01/01/2020",
             "IsDateAfterValidationMessage": "Please make sure that the provided date is before the date passport was issued",
+            "IsDateEqualityAllowed": true 
         }
     }
 ```
