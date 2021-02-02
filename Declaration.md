@@ -12,6 +12,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not check the declaration checkbox |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+| HideLabel                |     bool    | ❌ | false | Hide the label above the checkbox |
 
 ## Declaration examples
 ### DS Json for declaration
@@ -45,7 +46,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
       "Hint": "This is a required declaration",
       "CustomValidationMessage": "You must agree to the terms and conditions",
       "Optional": false,
-      "TargetMapping": "customer.Declaration"
+      "TargetMapping": "customer.Declaration",
+      "HideLabel": true
    }
 }
 ```
