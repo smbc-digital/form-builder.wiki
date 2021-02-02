@@ -49,7 +49,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
       "CustomValidationMessage": "You must agree to the terms and conditions",
       "Optional": false,
       "TargetMapping": "customer.Declaration",
-      "HideLabel": true
+      "HideLabel": true,
+      "StrongLabel": false
    }
 }
 ```
