@@ -28,7 +28,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
          "Properties": {
             "Label": "Declaration",
             "QuestionId": "Declaration",
-            "Text": "I agree to the terms and conditions"
+            "Text": "I agree to the terms and conditions",
+            "StrongLabel":  false
          }
       }
    ]
