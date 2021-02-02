@@ -13,6 +13,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 | HideLabel                |     bool    | ❌ | false | Hide the label above the checkbox |
+| StrongLabel                |     bool    | ❌ | teue | Specifies if the label associated with the declarion is strong(fieldset-heading--m) |
 
 ## Declaration examples
 ### DS Json for declaration
