@@ -53,7 +53,7 @@ Specify that the form should attempt to create a unique reference number and add
 
 [How to add reference numbers](https://github.com/smbc-digital/form-builder/wiki/add-reference-numbers)
 
-[Creating a new reference number provider](https://github.com/smbc-digital/form-builder/wiki/create-reference-number-provider)
+[Creating a new reference number provider](https://github.com/smbc-digital/form-builder/wiki/Base-implementation-setup-&-creating-new-reference-number-providers)
 
 
 # Breadcrumbs
