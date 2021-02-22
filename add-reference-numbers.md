@@ -21,7 +21,7 @@ Reference number will be generated and added to form and pre-submit, this will u
 
 ```json
 {
-  "CaseReference": "TEST-A1b2C3"
+  "CaseReference": "TEST-A1b2C3",
   ... other form answers
 }
 ```
