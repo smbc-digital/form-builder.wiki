@@ -13,7 +13,7 @@ Assuming 8 random characters, this gives 218,340,105584896 (over 218 trillion) p
 
 ## Implementing a new reference number provider ##
 
-A new implementation which used other more complex or database driven reference number generation can be created by implementing the `IReferenceNumberProvider` implementation, this only has a single method `string GetReference(string prefix, int length)`.
+A new implementation which could use for example other more complex algothims, external providers or database driven reference numbers can be created by implementing the `IReferenceNumberProvider` interface, this only has a single method `string GetReference(string prefix, int length)`.
 
 Register this in the application startup.
 
