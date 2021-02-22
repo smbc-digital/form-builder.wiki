@@ -10,6 +10,9 @@
         "FeedbackPhase": "alpha",
         "EnvironmentAvailabilities": [],
         "DocumentDownload": true,
+        "GenerateReferenceNumber": true,
+        "GeneratedReferenceNumberMapping": "CaseReference",
+        "ReferencePrefix": "TEST-",
         "DocumentType": [],
         "BreadCrumbs": [],
         "FormActions": [],
@@ -44,6 +47,12 @@ Add basic availability to the form, by default forms are enabled, when developin
 coming sooon......
 
 [How to add document download](#)
+
+# Reference Numbers
+Specify that the form should attempt to create a unique reference number and add this to the list of answers submitted. If reference numbers are required, the prefix and mapping fields are mandatory.
+
+[How to add reference numbers](https://github.com/smbc-digital/form-builder/wiki/add-reference-numbers)
+[Creating a new reference number provider](https://github.com/smbc-digital/form-builder/wiki/create-reference-number-provider)
 
 
 # Breadcrumbs
