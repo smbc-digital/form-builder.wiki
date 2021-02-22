@@ -52,6 +52,7 @@ coming sooon......
 Specify that the form should attempt to create a unique reference number and add this to the list of answers submitted. If reference numbers are required, the prefix and mapping fields are mandatory.
 
 [How to add reference numbers](https://github.com/smbc-digital/form-builder/wiki/add-reference-numbers)
+
 [Creating a new reference number provider](https://github.com/smbc-digital/form-builder/wiki/create-reference-number-provider)
 
 
