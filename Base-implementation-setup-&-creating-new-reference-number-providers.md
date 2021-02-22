@@ -1,5 +1,5 @@
 ## Basic Reference Number Provider Implementation Setup ##
-Formbuilder comes with a basic reference number generator `form_builder.Providers.ReferenceNumbers.ReferenceNumberProvider. It's based roughly on the code in the accepted answer on this [stackoverflow post](https://stackoverflow.com/questions/9543715/generating-human-readable-usable-short-but-unique-ids).
+Formbuilder comes with a basic reference number generator `form_builder.Providers.ReferenceNumbers.ReferenceNumberProvider`. It's based roughly on the code in the accepted answer on this [stackoverflow post](https://stackoverflow.com/questions/9543715/generating-human-readable-usable-short-but-unique-ids).
 
 The intention is to keep the chances of potential reference duplication high while maintain ease of reading and reasonable length.
 
