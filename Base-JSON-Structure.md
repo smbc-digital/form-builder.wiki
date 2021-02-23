@@ -49,7 +49,7 @@ coming sooon......
 [How to add document download](#)
 
 # Reference Numbers
-Specify that the form should attempt to create a unique reference number and add this to the list of answers submitted. If reference numbers are required, the prefix and mapping fields are mandatory.
+Specify that the form should attempt to create a unique reference number and add this to the list of answers submitted. If reference numbers are required, `GenerateReferenceNumber` should be set to true and the `ReferencePrefix` and `GeneratedReferenceNumberMapping` fields are mandatory.
 
 [How to add reference numbers](https://github.com/smbc-digital/form-builder/wiki/add-reference-numbers)
 
