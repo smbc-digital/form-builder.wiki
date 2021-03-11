@@ -1,6 +1,9 @@
 ## Lookup
 Lookup allows the reuse of Options for certain element types list below. If a lookup and options are declared the lookup properties will be appended after the options declared within properties.
 
+## Note
+Please do not use 'dynamic as your lookup string. For info see [dynamic lookup](https://github.com/smbc-digital/form-builder/wiki/Dynamic-Lookup)
+
 ## Valid on Element types
 * [Checkbox](https://github.com/smbc-digital/form-builder/wiki/Checkbox/)
 * [Radio](https://github.com/smbc-digital/form-builder/wiki/Radio/)
