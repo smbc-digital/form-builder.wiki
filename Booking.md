@@ -1,7 +1,7 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki/Book) for book pattern styling information and reference images
 
 ## Related
-* [Optional resources](https://github.com/smbc-digital/form-builder/wiki/Booking-optional-resources)
+* [Appointment Types and Optional resources](https://github.com/smbc-digital/form-builder/wiki/Booking-Appointment-Type-and-optional-resources)
 
 
 ## Warning
