@@ -62,11 +62,10 @@ Example no-appointment-available json
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
 |  BookingProvider | enum   | ✔️ | ❌ | Booking provider used for booking data ([Current List of Providers](https://github.com/smbc-digital/form-builder/wiki/Booking-providers)) |
-|  AppointmentType | Guid | ✔️ | ❌ | UniqueId for Appointment type. The appointment response the BookingProvider recieves determins if the appointment is a fullday appointment or requies the time selection to be shown. ([Current list of fake ids to test on local](https://github.com/smbc-digital/form-builder/wiki/Booking-fake-providers))|
+|  AppointmentTypes | List<AppointmentType>| ✔️ | ❌ | Contains the UniqueId for Appointment type, the Env and any optional resources.[Appointment Types and optional resources info](https://github.com/smbc-digital/form-builder/wiki/Booking-Appointment-Type-and-optional-resources) The response the BookingProvider recieves determins if the appointment is a fullday appointment or requies the time selection to be shown. ([Current list of fake ids to test on local](https://github.com/smbc-digital/form-builder/wiki/Booking-fake-providers)) |
 |  CheckYourBooking| bool | ❌ | false | Displays check your booking page  after booking date/time selection if enabled |
 |  NextAvailableIAG | string | ❌ | This is the next available appointment | IAG which is displayed when the next available appointment is not within the current month |
 |  SearchPeriod | int | ❌ | 12| Specified the Time in months into the future an appointment can be booked. i.e. 3 will allow a search period of this month plus 3 additional months. 0 would allow booking only for this month. The default is 12 months in advance |
-|  OptionalResources | object[] | ❌ | false | Additional resources for the appointment [Optional resources](https://github.com/smbc-digital/form-builder/wiki/Booking-optional-resources) |
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the calendar |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
