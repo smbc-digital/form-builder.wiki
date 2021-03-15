@@ -7,7 +7,7 @@ This object contains the AppointmentId any Optional resources and the Env it is 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Environment |   string |  ✔️ |  ❌ |  Environment |
-|  AppointmentId |   int |  ✔️ |  ❌ |  UniqueId for Appointment type |
+|  AppointmentId |   string  |  ✔️ |  ❌ |  UniqueId for Appointment type |
 |  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
 
 ---
