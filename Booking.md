@@ -85,7 +85,17 @@ Example no-appointment-available json
               "Label": "Select a date and time",
               "LabelAsH1": true,
               "BookingProvider": "Fake",
-              "AppointmentType": "000000000000-0000-0000-0000-000000000000",
+              "AppointmentTypes": [
+               {
+                   "Environment": "env",
+                   "AppointmentId":"000000000000-0000-0000-0000-000000000000",
+                   "OptionalResources": [ 
+                   {
+                       "ResourceId": "000000000000-0000-0000-0000-000000000000",
+                        "Quantity": 1
+                   }]
+               }
+              ]
               "CheckYourBooking": true,
               "SearchPeriod": 3,
               "CustomerAddressId": "address"
