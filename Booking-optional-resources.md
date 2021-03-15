@@ -1,4 +1,16 @@
-## Optional resources
+## Appointment Type
+
+This object contains the AppointmentId any Optional resources and the Env it is associated with.
+
+## Appointment Type object
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Environment |   string |  ✔️ |  ❌ |  Environment |
+|  AppointmentId |   int |  ✔️ |  ❌ |  UniqueId for Appointment type |
+|  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
+
+---
 
 Optional Resources property expects an array of BookingResource object which requires a ResourceId and Quanity supplied
 
