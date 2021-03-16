@@ -74,6 +74,37 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
   }
 ```
 
+
+### DS Json for checkbox with conditonal element:
+```json
+{
+   "Type": "Checkbox",
+    "Properties": {
+      "QuestionId": "whatHobbies",
+      "Label": "What are your hobbies?",
+    "Options": [
+      {
+          "Text": "Start writing a book",
+          "Value": "book"
+        },
+        {
+          "Text": "Take a photography course",
+          "Value": "photography",
+          "ConditionalElementId": "tellUsMore"
+        }
+    ]
+  }
+},
+{
+  "Type": "TextBox",
+  "Properties": {
+    "QuestionId": "tellUsMore",
+    "Label": "Tell us more",
+    "IsConditionalElement": true
+  }
+}
+```
+
 ### All possible properties example:
 ```json
   {
