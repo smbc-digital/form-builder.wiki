@@ -5,6 +5,9 @@ Conditionally revealing content is currently supported on
 
 This allows you to conditionally reveal content when a user has ticked a specified option.
 
+![image](https://user-images.githubusercontent.com/35955528/111290544-2a421400-863e-11eb-803e-dc2692a5683a.png)
+
+
 Radio example which will display different elements based on the radio option selected
 ```json
 "Elements": [
@@ -77,6 +80,9 @@ Radio example which will display different elements based on the radio option se
 ```
 
 Checkbox example this will reveal a textbox whe the user selected email/phone/text
+
+![image](https://user-images.githubusercontent.com/35955528/111290484-1c8c8e80-863e-11eb-955d-6cd3046bf6e0.png)
+
 
 ```json
 "Elements": [
