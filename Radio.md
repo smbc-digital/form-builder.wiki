@@ -3,6 +3,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 ## Related
 * [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
 * [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+* [Conditionally revealing content](https://github.com/smbc-digital/form-builder/wiki/Conditional-Elements)
 
 ## DSL properties
 
