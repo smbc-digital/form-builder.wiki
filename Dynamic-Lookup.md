@@ -4,11 +4,12 @@ Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external 
 
 ## Step by step
 
-1. LookupQuestionIdQueryKey needs to match the QuestionId on the previous page .
+1. "Lookup" value needs to be 'dynamic' on the Element Object, below "Type". Valid for Checkbox / Radio / Select element types.
 
-2. The lookup value needs to be 'dynamic'. Valid for Checkbox / Radio / Select.
+2. The "Lookup" object needs to be set to include EnvironmentName, Provider, URL, and AuthToken object for each valid environment. ( Environments set through the [EnvironmentAvailabilities](/wiki/Availability) options )
 
-3. The lookup object needs to be set to include EnvironmentName, Provider, URL, and AuthToken.
+3. The URL property in the environment based Lookup object, contains a parameter of your choosing, taking the value from a previous QuestionId
+    see example below.
 
 ### Lookup json example
 ```json
@@ -16,14 +17,13 @@ Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external 
           "Type": "Checkbox / Radio / Select",
           "Lookup": "dynamic",
           "Properties": {
-            "QuestionId": "QuestionId",
-            "LookupQuestionIdQueryKey": "dynamicLookupQuery",
+            "QuestionId": "ListOfDynamicOptions",
             "Lookup": [
               {
                 "EnvironmentName": "local / Int / QA / Prod",
-                "Provider": "Fake / FakeWaste",
-                "URL": "",
-                "AuthToken": ""
+                "Provider": "Fake / Json / Soap / Xml / etc.",
+                "URL": "https://myservice/api/v1/Lookup?query={{dynamicLookupQuery}}",
+                "AuthToken": "efelnlknlklili2878oijlkjlklk"
               }
             ]
           }
