@@ -3,7 +3,7 @@ Conditionally revealing content is currently supported on
 * Radio
 * Checkbox
 
-This allows you to conditionally reveal content when a user has ticked a specified option.
+This allows you to conditionally reveal content when a user has ticked a specific option.
 
 To use Conditionally revealing content within an element, When building the elements json you simply specify the element is conditional by setting `IsConditionalElement` to true and referencing its questionID within the options `ConditionalElementId` for the element.
 
