@@ -13,7 +13,19 @@ Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external 
 
 ### Lookup json example
 ```json
-   {
+  "Pages": [
+    {
+      "Title": "Page One",
+      "PageSlug": "page-one",
+      "Elements": [
+        {
+          "Type": "Select / TextBox / etc.",
+          "Properties": {
+            "QuestionId": "dynamicLookupQuery"
+
+
+    },
+    {
           "Type": "Checkbox / Radio / Select",
           "Lookup": "dynamic",
           "Properties": {
@@ -21,7 +33,7 @@ Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external 
             "Lookup": [
               {
                 "EnvironmentName": "local / Int / QA / Prod",
-                "Provider": "Fake / Json / Soap / Xml / etc.",
+                "Provider": "Fake / Json / etc.",
                 "URL": "https://myservice/api/v1/Lookup?query={{dynamicLookupQuery}}",
                 "AuthToken": "efelnlknlklili2878oijlkjlklk"
               }
