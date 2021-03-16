@@ -19,7 +19,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
-|  ConditionalElementId     |     object  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
+|  ConditionalElementId     |     string  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
 
 
 ## Radio examples
