@@ -5,6 +5,40 @@ Conditionally revealing content is currently supported on
 
 This allows you to conditionally reveal content when a user has ticked a specified option.
 
+To use Conditionally revealing content within an element, When building the elements json you simply specify the element is conditional by setting `IsConditionalElement` to true and referencing its questionID within the options `ConditionalElementId` for the element.
+
+```json
+Elements": [
+          {
+            "Type": "Radio",
+            "Properties": {
+              "QuestionId": "radButton",
+              "Label": "Do you like things?",
+              "Options": [
+                {
+                  "Text": "Yes",
+                  "Value": "yes",
+                  "ConditionalElementId": "firstQuestion"
+                }
+              ]
+            }
+          },
+          {
+            "Type": "TextBox",
+            "Properties": {
+              "QuestionId": "firstQuestion",
+              "Label": "Tell us why",
+              "IsConditionalElement": true
+            }
+          }
+       ]
+```
+
+```
+
+```
+
+
 ![image](https://user-images.githubusercontent.com/35955528/111290544-2a421400-863e-11eb-803e-dc2692a5683a.png)
 
 
