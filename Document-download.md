@@ -2,7 +2,7 @@
 
 Document download allows the user of the form to download a document containing their answers. A button is created on the success page for this.
 
-*Important* - Document download will not work unless you define a success page in the form json, and have a document type set.
+***Important*** - Document download will not work unless you define a success page in the form json, and have a document type set.
 
 ## DSL properties
 
