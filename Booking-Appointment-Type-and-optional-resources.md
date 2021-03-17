@@ -10,6 +10,25 @@ This object contains the AppointmentId any Optional resources and the Env it is 
 |  AppointmentId |   string  |  ✔️ |  ❌ |  UniqueId for Appointment type |
 |  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
 
+###  AppointmentTypes example
+```json
+{
+    "Type": "Booking",
+    "Properties": {
+        "AppointmentTypes": [
+            {
+                "Environment": "int",
+                "AppointmentId": "000000000000-0000-0000-0000-000000000000"
+            },
+            {
+                "Environment": "qa",
+                "AppointmentId": "000000000000-0000-0000-0000-000000000000"
+            }
+        ]
+    }
+}
+```
+
 ---
 
 Optional Resources property expects an array of BookingResource object which requires a ResourceId and Quanity supplied
