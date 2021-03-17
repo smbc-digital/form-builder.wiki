@@ -44,9 +44,9 @@ Add basic availability to the form, by default forms are enabled, when developin
 
 
 # DocumentDownload/DocumentType
-coming sooon......
+Add a downloadable document to the success page.
 
-[How to add document download](#)
+[How to add document download](https://github.com/smbc-digital/form-builder/wiki/Document-download)
 
 # Reference Numbers
 Specify that the form should attempt to create a unique reference number and add this to the list of answers submitted. If reference numbers are required, `GenerateReferenceNumber` should be set to true and the `ReferencePrefix` and `GeneratedReferenceNumberMapping` fields are mandatory.
