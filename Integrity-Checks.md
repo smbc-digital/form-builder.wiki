@@ -8,7 +8,8 @@ If a new component or element is being added to the DSL that contains rules cust
 
 To create a new Integrity check you must implement the `IFormSchemaIntegrityCheck.Validate` methods. 
 
-```    public interface IFormSchemaIntegrityCheck
+```    
+    public interface IFormSchemaIntegrityCheck
     {
         IntegrityCheckResult Validate(FormSchema schema);
         Task<IntegrityCheckResult> ValidateAsync(FormSchema schema);
