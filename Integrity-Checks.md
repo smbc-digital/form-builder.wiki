@@ -1,10 +1,18 @@
-Integrity checks are small units of code related to features or components that can be defined in the JSON DSL.
+Integrity checks are small units of code that validate features or components defined in the JSON DSL.
 
-When a form is loaded, before it's cached (if caching is turned on), the integrity of the form is checked to ensure it's in a valid state. This happens in `FormSchemaFactory`
+When a form is loaded, before it's cached (if caching is turned on), the integrity of the form is checked to ensure it's in a valid state. 
 
-If a new component or element is being added to the DSL that contains rules custom logic an integrity check should be created to check these rules.
+## Form Schema Integrity Validator
+
+Validation happens in a `IFormSchemaIntegrityValidator.Validate` this should be called from `FormSchemaFactory`.
+
+A list of `IFormSchemaIntegrityCheck` is injected into the `IFormSchemaIntegrityValidator`. 
+
+The default implementation of `IFormSchemaIntegrityValidator` simply aggregates any failure messages and throws a new `ApplicationException` containing all recorded failures.
 
 ## Creating an Integrity Check
+
+If a new component or element is being added to the DSL that contains rules custom logic an integrity check should be created to check these rules.
 
 To create a new Integrity check you must implement the `IFormSchemaIntegrityCheck.Validate` methods. 
 
