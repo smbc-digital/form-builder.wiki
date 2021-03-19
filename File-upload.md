@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
+|  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the date picker input  |
