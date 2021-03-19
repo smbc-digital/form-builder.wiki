@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Text                    |     string  | ✔️  |  ❌ | Describes what the reason of the checkbox is  |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the declaration checkbox  |
