@@ -10,7 +10,7 @@ Refer to [UX Patterns](https://github.com/smbc-digital/Patterns/wiki/Pay) for in
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  CalculationSlugs        |    Array[object]  | ✔️  |  ❌ | The environment, URL, and AuthToken used to get the payment amount from the Service |
 
 ## Payment summary examples
