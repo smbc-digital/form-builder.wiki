@@ -59,7 +59,7 @@ Example no-appointment-available json
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id |
+|  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
 |  BookingProvider | enum   | ✔️ | ❌ | Booking provider used for booking data ([Current List of Providers](https://github.com/smbc-digital/form-builder/wiki/Booking-providers)) |
 |  AppointmentTypes | Array[AppointmentType]| ✔️ | ❌ | Contains a list of objects for each env which contains the UniqueId for Appointment type, the Env and any optional resources.[Appointment Types and optional resources info](https://github.com/smbc-digital/form-builder/wiki/Booking-Appointment-Type-and-optional-resources). The response the BookingProvider recieves determins if the appointment is a fullday appointment or requies the time selection to be shown. ([Current list of fake ids to test on local](https://github.com/smbc-digital/form-builder/wiki/Booking-fake-providers)) |
