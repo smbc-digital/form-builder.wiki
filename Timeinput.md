@@ -2,7 +2,7 @@
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the time input  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
