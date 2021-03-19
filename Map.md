@@ -7,7 +7,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Question id for the map element |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Optional              |    bool |  ❌  |  false |  Sets if the map is optional |
 |  Source                   |     string  | ✔️  |  ❌ | Source url to map js files  |
 |  NoMapContent                    |     string  | ✔️  |  ❌ | Content to be shown if user does not have js enabled within their browser   |
