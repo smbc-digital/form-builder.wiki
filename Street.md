@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  StreetProvider    |    enum     | ✔️  |  ❌ |  Street provider used for street data lookup |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
