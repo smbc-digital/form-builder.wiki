@@ -14,8 +14,15 @@ The default implementation of `IFormSchemaIntegrityValidator` simply aggregates 
 
 If a new component or element is being added to the DSL that contains rules custom logic an integrity check should be created to check these rules.
 
-To create a new Integrity check you must implement the `IFormSchemaIntegrityCheck.Validate` methods. 
+You can create an Integrity Check for the whole form if required, perhaps when corresponding/dependent elements are on different pages. Or if it's just a specific behaviour, or just need to validate a stand-a-lone element.
 
+1) IFormSchemaIntegrityCheck -> Form wide validation
+2) IBehaviourSchemaIntegrityCheck -> For validating a new beahviour of a page
+3) IElementSchemaIntegrityCheck -> For validating just the element
+
+To create a new Integrity check you must implement the `I{Form/Behaviour/Element}SchemaIntegrityCheck.Validate` methods. 
+
+eg.
 ```    
     public interface IFormSchemaIntegrityCheck
     {
@@ -32,5 +39,9 @@ Registering an integrity check using dependency injects as below.
 
 `services.AddSingleton<IFormSchemaIntegrityCheck, MyCustomIntegrityCheck>();`
 
-This can be done either directly in `startup.cs` or preferrably in the convenience method `AddSchemaIntegrityValidation` in `ServiceCollectionsExtensions.cs`
+`services.AddSingleton<IBehaviourSchemaIntegrityCheck, MyBehaviourCheck>();`
+
+`services.AddSingleton<IElementSchemaIntegrityCheck, MyElementCheck>();`
+
+This can be done either directly in `startup.cs` or preferrably in the convenience method `AddSchemaIntegrityValidation` in /Utils/Startup/ `ServiceCollectionsExtensions.cs`
 
