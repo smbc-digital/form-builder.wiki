@@ -14,7 +14,6 @@ Display summary of former answers with label
 
  {
           "Type": "Summary",
-          "QuestionId": "yourAnswers",
           "Properties": {
             "AllowEditing" :  true
           }
@@ -33,7 +32,6 @@ The below will show not show form answer link
 
  {
           "Type": "Summary",
-          "QuestionId": "yourAnswers",
           "Properties": {
             "AllowEditing" :  false
           }
