@@ -13,7 +13,8 @@ Submit Slug has the following properties:
 
 -  Environment: string,
 - URL: string (absolute URL of service)
-- AuthToken: string (authorization token
+- AuthToken: string (authorization token)
+- Type(optional): string (type of authorization)
 
 
 
