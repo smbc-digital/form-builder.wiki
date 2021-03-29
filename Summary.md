@@ -1,7 +1,5 @@
 # Summary 
 
-## Overview
-
 This element displays a summary of the answers given. It displays a table of answers mapped to the element label
 
 ## DSL properties
@@ -10,11 +8,9 @@ This element displays a summary of the answers given. It displays a table of ans
 |--------------------------|-------|-----------|----------------|--------------|
 |  AllowEditing     |    bool     | ❌  |  false |  Determines whether to show the link to the form page for each question |
 
-## Examples
+## Summary examples
 
-### Example 1
-
-Display summary of former answers with label
+### DS Json for summary with editing:
 
 ```json
 
@@ -26,13 +22,10 @@ Display summary of former answers with label
 },
 ```
 
-Will show change for answer link
 
 ![summary-apples](https://user-images.githubusercontent.com/19569720/87683197-ae26c200-c778-11ea-9108-b128842d2dd6.png)
 
-### Example 2
-
-The below will show not show form answer link
+### DS Json for summary without editing:
 
 ```json
 
