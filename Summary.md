@@ -4,6 +4,12 @@
 
 This element displays a summary of the answers given. It displays a table of answers mapped to the element label
 
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  AllowEditing     |    bool     | ❌  |  false |  Determines whether to show the link to the form page for each question |
+
 ## Examples
 
 ### Example 1
