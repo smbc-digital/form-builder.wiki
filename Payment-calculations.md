@@ -1,5 +1,5 @@
 ## Payment configuration
-Any form that processes a payment must have a payment configuration set up.
+Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3.
 
 ### Simple payment calculations
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the simple calculation that uses the config only. An example of this would be additional black bin.
