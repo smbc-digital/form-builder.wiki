@@ -20,7 +20,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  LegendAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 |  ConditionalElementId     |     string  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
-|  OrderAlphabetically  |     Boolean| ❌  |  true     | Default ordering as alphabetical unless set to false (false will display options as input order)|
+|  OrderOptionsAlphabetically  |     Boolean| ❌  |  true     | Default ordering as alphabetical unless set to false (false will display options as input order)|
 
 ## Checkbox examples
 ### DS Json for single checkbox on a page:
