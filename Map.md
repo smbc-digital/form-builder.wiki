@@ -11,6 +11,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Optional              |    bool |  ❌  |  false |  Sets if the map is optional |
 |  Source                   |     string  | ✔️  |  ❌ | Source url to map js files  |
 |  NoMapContent                    |     string  | ✔️  |  ❌ | Content to be shown if user does not have js enabled within their browser   |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Map examples
 
