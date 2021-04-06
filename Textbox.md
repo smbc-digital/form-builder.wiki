@@ -24,6 +24,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StockportPostcode | bool | ❌ | false | Used to validate input as a Stockport postcode (you don't need a separate Regex for Stockport postcode if this is true) |
 | Purpose | string | ❓ | ❌ | Required for autocomplete fields (refer to [w3 for guidance] on which field types require this (https://www.w3.org/TR/html52/sec-forms.html#autofilling-form-controls-the-autocomplete-attribute)) |
 | Spellcheck | bool | ❌ | true | Can be used to enable browser spellchecking (refer to [Govuk Design System](https://design-system.service.gov.uk/components/text-input/#how-and-when-to-spellcheck-a-user-s-input) for when to use this) |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Textbox examples
 
