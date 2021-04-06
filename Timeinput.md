@@ -14,6 +14,7 @@
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  MaxLength               |     int  | ❌  |  2   | Set max length for the input field |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Time input examples
 ### DS Json for single time input on a page
