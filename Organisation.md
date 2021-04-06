@@ -17,6 +17,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | false | Labels associated to inputs are strong |
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Organisation examples
 
