@@ -14,6 +14,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  LegendAsH1              |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 | HideLabel                |     bool    | ❌ | false | Hide the label above the checkbox |
 | StrongLabel                |     bool    | ❌ | true | Specifies if the label associated with the declaration is strong(fieldset-heading--m) |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Declaration examples
 ### DS Json for declaration
