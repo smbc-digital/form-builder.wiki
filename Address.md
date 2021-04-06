@@ -23,6 +23,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  DisableManualAddress    |     bool    |  ❌  | false | Used to disable manual address input in favour of a Detail element with IAG |
 |  NoManualAddressDetailText |     string |  ❌  | ❌ | Content to be displayed in manual address Detail section |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Address examples
 
