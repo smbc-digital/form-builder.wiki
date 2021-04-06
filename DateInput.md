@@ -28,6 +28,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  ValidationMessageRestrictCurrentDate | string | ❌ | ❌ | Set a custom validation message for when a user enters todays date |
 |  UpperLimitValidationMessage | string | ❌ | ❌ | Set a custom validation message for when a user enters a year greater than the set upper limit |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Date input examples
 
