@@ -25,6 +25,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  IsDateAfterValidationMessage    |     string  | ❌  | ✔️    | Allows user the specify a custom message for IsDateAfter and IsDateAfterAbsolute validations |
 |  Max                     |     int     | ❌  | ❌    | The maximum year the user can enter |
 |  UpperLimitValidationMessage  |  string  | ❌  | ❌    | Set a custom validation message for when a user enters a date greater than today's date 100 years from now or if a max value has been specified, the validation message when a user enters a date greater than today's date in the year stated by the max value |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Date picker examples
 ### DS Json for a single date picker on a page:
