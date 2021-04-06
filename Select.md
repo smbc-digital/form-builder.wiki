@@ -19,6 +19,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Select examples
 ### DS Json for single select on a page:
