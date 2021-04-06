@@ -21,6 +21,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
 |  ConditionalElementId     |     string  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
 |  OrderOptionsAlphabetically  |     Boolean| ❌  |  true     | Default ordering as alphabetical unless set to false (false will display options as input order)|
+|  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 
 ## Radio examples
