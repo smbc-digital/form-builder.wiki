@@ -167,7 +167,7 @@ To use an email address entered from a page, you can specify the `questiondID` s
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
 |  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
 |  TemplateId |    string     | ✔️  |  ❌ |  Notify Template Id |
-|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Provider: `Notify` or `Fake`  |
+|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Only one provider per form: `Notify` or `Fake`  |
 
 
 ## Example
