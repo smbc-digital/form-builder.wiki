@@ -167,7 +167,7 @@ To use an email address entered from a page, you can specify the `questiondID` s
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
 |  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
 |  TemplateId |    string     | ✔️  |  ❌ |  Notify Template Id |
-|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Provider: `SMBC` or `Fake`  |
+|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Provider: `Notify` or `Fake`  |
 
 
 ## Example
@@ -176,7 +176,7 @@ To use an email address entered from a page, you can specify the `questiondID` s
     {
       "Type": "TemplatedEmail",
       "Properties": {
-        "EmailTemplateProvider": "SMBC",
+        "EmailTemplateProvider": "Notify",
         "To": "{{email}}",
         "TemplateId": "00000000-0000-0000-0000-0000000000"
       }
