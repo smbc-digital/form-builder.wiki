@@ -153,3 +153,32 @@ Query strings can be specified within the URL and will be replaced at execution 
         }
       ]
 ```
+# Templated Email
+
+'Templated Email' action type allows you to send a specified email address based on Notify email template.
+
+To use an email address entered from a page, you can specify the `questiondID` surrounded by {{ `questiondID` }} See json example
+
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Type     |    enum     | ✔️  |  ❌ |  actions type |
+|  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
+|  TemplateId |    string     | ✔️  |  ❌ |  Notify Template Id |
+|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Provider: `SMBC` or `Fake`  |
+
+
+## Example
+```json
+  "FormActions": [
+    {
+      "Type": "TemplatedEmail",
+      "Properties": {
+        "EmailTemplateProvider": "SMBC",
+        "To": "{{email}}",
+        "TemplateId": "00000000-0000-0000-0000-0000000000"
+      }
+    }
+  ],
+```
