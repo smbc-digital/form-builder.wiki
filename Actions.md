@@ -160,6 +160,8 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 To use an email address entered from a page, you can specify the `questiondID` surrounded by {{ `questiondID` }}. See json for example
 
+To add case reference to Notify email template, you can specify the parameter name on Notify as `reference` and set json field to true for 'IncludeCaseReference'. See json for example
+
 *NOTE: When mapping question id to personalisation field, these specific data types need to append prefixes for it to work. Date ('-day', '-month', '-year'), time ('-hours', '-minutes', '-ampm'), and address ('-address', '-address-description', '-postcode'). See json for example
 
 ## DSL properties
@@ -181,6 +183,7 @@ To use an email address entered from a page, you can specify the `questiondID` s
         "EmailTemplateProvider": "Notify",
         "To": "{{email}}",
         "TemplateId": "00000000-0000-0000-0000-0000000000",
+        "IncludeCaseReference": true,
         "Personlisation": [
           "firstName",
           "lastName",
