@@ -158,7 +158,7 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 'Templated Email' action type allows you to send a specified email address based on Notify email template.
 
-To use an email address entered from a page, you can specify the `questiondID` surrounded by {{ `questiondID` }} See json example
+To use an email address entered from a page, you can specify the `questiondID` surrounded by {{ `questiondID` }}. See json for example
 
 ## DSL properties
 
@@ -167,8 +167,8 @@ To use an email address entered from a page, you can specify the `questiondID` s
 |  Type     |    enum     | ✔️  |  ❌ |  actions type |
 |  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
 |  TemplateId |    string     | ✔️  |  ❌ |  Notify Template Id |
-|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Only one provider per form: `Notify` or `Fake`  |
-
+|  EmailTemplateProvider |    string | ✔️  |  ❌ |  Only one provider allow per a form: `Notify` or `Fake`  |
+|  Personlisation|    string | ✔️  |  ❌ |  Add question id to map to notify parameters for email template  |
 
 ## Example
 ```json
@@ -178,7 +178,22 @@ To use an email address entered from a page, you can specify the `questiondID` s
       "Properties": {
         "EmailTemplateProvider": "Notify",
         "To": "{{email}}",
-        "TemplateId": "00000000-0000-0000-0000-0000000000"
+        "TemplateId": "00000000-0000-0000-0000-0000000000",
+        "Personlisation": [
+          "firstName",
+          "lastName",
+          "dobone-day",
+          "dobone-month",
+          "dobone-year",
+          "timeoptional-hours",
+          "timeoptional-minutes",
+          "timeoptional-ampm",
+          "email",
+          "phoneNumber",
+          "address-address",
+          "address-address-description",
+          "address-postcode"
+        ]
       }
     }
   ],
