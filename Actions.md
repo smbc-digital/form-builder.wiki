@@ -160,6 +160,8 @@ Query strings can be specified within the URL and will be replaced at execution 
 
 To use an email address entered from a page, you can specify the `questiondID` surrounded by {{ `questiondID` }}. See json for example
 
+*NOTE: When mapping question id to personalisation field, these specific data types need to append thesevprefixes for it to work. Date ('-day', '-month', '-year'), time ('-hours', '-minutes', '-ampm'), and address ('-address', '-address-description', '-postcode'). See json for example
+
 ## DSL properties
 
 |  Property | Type  | Required  | Default Value  | Description  |
