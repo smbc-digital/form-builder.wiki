@@ -65,5 +65,32 @@ The example below would group `page-one`, `page-two` in one section and `page-th
 ![summary-no-edit](https://user-images.githubusercontent.com/19569720/87683151-a109d300-c778-11ea-87ed-93bfa622e772.png)
 
 
+## Json for summary with sections
+
+```json
+
+ {
+          "Type": "Summary",
+          "Properties": {
+            "AllowEditing" :  true,
+            "Sections": [
+                 {
+                       "Title": "Personal details",
+                       "Pages": [
+                             "name",
+                             "dob"
+                        ]
+                 },
+                 {
+                       "Title": "Application details",
+                       "Pages": [
+                              "previous-application"
+                        ]
+                 }
+             ]
+          }
+}
+```
 
 
+![Screen Shot 2021-04-15 at 13 37 59-fullpage](https://user-images.githubusercontent.com/35955528/114711270-abb4c100-9d26-11eb-8fd4-dfbde14983ff.png)
