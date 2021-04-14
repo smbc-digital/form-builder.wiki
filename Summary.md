@@ -7,7 +7,32 @@ This element displays a summary of the answers given. It displays a table of ans
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  AllowEditing     |    bool     | ❌  |  false |  Determines whether to show the link to the form page for each question |
+|  Sections     |    Array[Section]    | ❌  |  [] |  Allow you to split up the summary into sections |
 
+## Section object
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Title        |    string | ✔️  |  '' |  The title for the summary section |
+|  Pages        |    Array[string]    | ✔️  |  [] |  The page slugs which you want to be grouped under the section title. |
+
+The example below would group `page-one`, `page-two` in one section and `page-three` in a serperate section.
+
+```json
+{
+    "Title": "Section one",
+    "Pages": [
+        "page-one",
+        "page-two"
+    ]
+},
+{
+    "Title": "Section two",
+    "Pages": [
+        "page-three"
+    ]
+}
+```
 ## Summary examples
 
 ### DS Json for summary with editing:
