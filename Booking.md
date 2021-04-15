@@ -111,3 +111,25 @@ Example no-appointment-available json
 
 ### Check your bookingpage (Displayed if CheckYourBooking is true)
 ![image](https://user-images.githubusercontent.com/35955528/100618498-d40dc700-3313-11eb-9437-94da5fdfa335.png)
+
+## Booking Id Sourced from the previous answer
+
+The AppointmentTypes array will need to include 'AppointmentIdKey' field to match the question id to retrieve the element appointment id value.
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  AppointmentIdKey|   string |  ❌ |  ❌ | Id to match to Question Id |
+
+
+```json
+{
+    "Type": "Booking",
+    "Properties": {
+        "AppointmentTypes": [
+            {
+                "Environment": "int",
+                "AppointmentIdKey": "{questionid}"
+            }
+        ]
+    }
+}
