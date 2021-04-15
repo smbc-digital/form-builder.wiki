@@ -58,3 +58,27 @@ Optional Resources property expects an array of BookingResource object which req
         ]
     }
 }
+
+```
+
+---
+
+## Booking Id Sourced from the previous answer
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  AppointmentIdKey|   string |  ❌ |  ❌ | Id to match to Question Id |
+
+
+```json
+{
+    "Type": "Booking",
+    "Properties": {
+        "AppointmentTypes": [
+            {
+                "Environment": "int",
+                "AppointmentIdKey": "{questionid}"
+            }
+        ]
+    }
+}
