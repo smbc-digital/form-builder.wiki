@@ -172,7 +172,7 @@ To add case reference to Notify email template, you can specify the parameter na
 |  To     |    string     | ✔️  |  ❌ |  email address is being sent to |
 |  TemplateId |    string     | ✔️  |  ❌ |  Notify Template Id |
 |  EmailTemplateProvider |    string | ✔️  |  ❌ |  Only one provider allow per a form: `Notify` or `Fake`  |
-|  Personlisation|    string | ❌  |  ❌ |  Add question id to map to notify parameters for email template  |
+|  Personalisation|    string | ❌  |  ❌ |  Add question id to map to notify parameters for email template  |
 
 ## Example
 ```json
