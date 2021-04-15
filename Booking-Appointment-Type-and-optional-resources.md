@@ -7,8 +7,9 @@ This object contains the AppointmentId any Optional resources and the Env it is 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Environment |   string |  ✔️ |  ❌ |  Environment |
-|  AppointmentId |   string  |  ✔️ |  ❌ |  UniqueId for Appointment type |
+|  AppointmentId |   string  |  ❌ |  ❌ |  UniqueId for Appointment type - Can be provided here or sourced from a question via AppointmentIdKey |
 |  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
+|  AppointmentIdKey |   string |  ❌ |  ❌ | If the appointmentId is sourced from a previous question use this to provide the questionId the value is sourced from |
 
 ###  AppointmentTypes example
 ```json
@@ -61,4 +62,19 @@ Optional Resources property expects an array of BookingResource object which req
 
 ```
 
----
+## Booking Id Sourced from the previous answer
+
+The AppointmentTypes array will need to include 'AppointmentIdKey' field to match the question id to retrieve the element appointment id value.
+
+```json
+{
+    "Type": "Booking",
+    "Properties": {
+        "AppointmentTypes": [
+            {
+                "Environment": "int",
+                "AppointmentIdKey": "{questionid}"
+            }
+        ]
+    }
+}
