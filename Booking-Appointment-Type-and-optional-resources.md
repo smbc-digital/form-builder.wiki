@@ -62,7 +62,7 @@ Optional Resources property expects an array of BookingResource object which req
 
 ```
 
-## Booking Id Sourced from the previous answer
+## Appointment Id Sourced from the previous answer
 
 The AppointmentTypes array will need to include 'AppointmentIdKey' field to match the question id to retrieve the element appointment id value.
 
