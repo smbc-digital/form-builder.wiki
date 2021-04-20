@@ -7,8 +7,8 @@ This object contains the AppointmentId or AppointmentIdKey, and any Optional res
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Environment |   string |  ✔️ |  ❌ |  Environment |
-|  AppointmentId |   string  |  ✔️ unless AppointmentIdKey set |  ❌ |  Unique Id for Appointment type - Must be provided here if not being sourced from a question via AppointmentIdKey |
 |  AppointmentIdKey |   string |  ✔️ unless AppointmentId set |  ❌ | QuestionId of the previous question the AppointmentId is being sourced from - Must be provided if not using a previous question answer |
+|  AppointmentId |   string  |  ✔️ unless AppointmentIdKey set |  ❌ |  Unique Id for Appointment type - Must be provided here if not being sourced from a question via AppointmentIdKey |
 |  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
 
 
