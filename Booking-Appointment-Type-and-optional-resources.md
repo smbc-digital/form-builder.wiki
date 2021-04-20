@@ -1,15 +1,16 @@
 ## Appointment Type
 
-This object contains the AppointmentId any Optional resources and the Env it is associated with.
+This object contains the AppointmentId or AppointmentIdKey, and any Optional resources and the Env it is associated with.
 
 ## Appointment Type object
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Environment |   string |  ✔️ |  ❌ |  Environment |
-|  AppointmentId |   string  |  ❌ |  ❌ |  UniqueId for Appointment type - Can be provided here or sourced from a question via AppointmentIdKey |
+|  AppointmentId |   string  |  ❌ |  ❌ |  Unique Id for Appointment type - Must be provided here if not being sourced from a question via AppointmentIdKey |
+|  AppointmentIdKey |   string |  ❌ |  ❌ | QuestionId of the previous question the AppointmentId is being sourced from - Must be provided if not using a previous question answer |
 |  OptionalResources | Array[OptionalResources] |  ❌ |  ❌ |  Optional list of resources for appointment |
-|  AppointmentIdKey |   string |  ❌ |  ❌ | If the appointmentId is sourced from a previous question use this to provide the questionId the value is sourced from |
+
 
 ###  AppointmentTypes example
 ```json
