@@ -74,7 +74,7 @@ The AppointmentTypes array will need to include 'AppointmentIdKey' field to matc
         "AppointmentTypes": [
             {
                 "Environment": "int",
-                "AppointmentIdKey": "{questionid}"
+                "AppointmentIdKey": "questionid"
             }
         ]
     }
