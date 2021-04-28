@@ -3,6 +3,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 ## Related
 * [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues/)
 
+When a map contains some data which formbuilder needs to consume the Inbound Values property can be used to pass data on POST. This works by the map popup content being a form and any values specified in the inbound values are hidden fields within that form. This will cause when submitting the form that the hidden fields are now accessible within the POST action. These values will be mapped according to the mapping specified in the Inbound values array.
+
 ## DSL properties
 
 |  Property | Type  | Required  | Default Value  | Description  |
