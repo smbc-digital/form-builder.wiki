@@ -1,7 +1,7 @@
 ## Default Map configuration values
 
 |  Property | Type  | Default Value  | Description  |
-|--------------------------|-------|-----------|----------------|--------------|
+|--------------------------|-------|----------------|--------------|
 |  StartingLatLng |    int[]   | [53.3915, -2.125143] |  The co-ordinates the map is centred on for first load |
 |  StartingZoom |    int     | 12 |  The zoom level of the map on first load |
 |  EnableLocateControl |    bool     | true |  Allow the user to find their current location on the map |
