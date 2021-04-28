@@ -12,4 +12,4 @@
 |  LayerMaxZoom |    int     | 2 |  Sets the maximum zoom level for a dynamic or static layer |
 |  LayerDisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
 |  LayerVisibleByDefault|    bool     | true |  Displays the layer on first load |
-|  LayerBaseUrl|    string     | "https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326" |  The base URL for fetching the data |
+|  LayerBaseUrl|    string     | `https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326` |  The base URL for fetching the data |
