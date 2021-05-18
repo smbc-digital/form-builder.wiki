@@ -6,6 +6,7 @@ This is a full page object, Page objects are used to define what to render to th
       "PageSlug": "page-slug",
       "HideTitle": true,
       "HideBackButton": true,
+      "DisplayOptionalInTitle": true,
       "DisplayBreadcrumbs": true,
       "Elements": [],
       "RenderConditions": [],
@@ -22,6 +23,8 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
 `Title` is the page title and appears in the tab of the browser
 
 `HideBackButton` by default the back button is displayed, but you can hide the button by passing `true` to this property. This is useful on the `First page` of the form or the `Sucess` page
+
+`DisplayOptionalInTitle` defaults to false. For certain elements (eg. MultipleFileUpload) if the element is optional and it displays the Title and a label, setting this to true will display '(optional)' after the H1 Title rather than the label.
 
 ```json
     {
