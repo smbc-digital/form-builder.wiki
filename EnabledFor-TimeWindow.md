@@ -1,5 +1,3 @@
-# EnabledFor
-
 The EnabledFor TimeWindow feature gives the developer the ability to release a form at a specific date and time or remove a form at a specific date and time.
 
 ## DSL properties
