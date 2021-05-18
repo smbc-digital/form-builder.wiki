@@ -1,6 +1,19 @@
-Example Json
+# EnabledFor
 
-"EnvironmentAvailabilities": [
+...
+
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  Type|    enum     | ✔️  |  ❌ |  EnabledFor type |
+|  Start|    DateTime | ✔️  |  ❌ |  Date and time to release the form. |
+|  End|    DateTime | ✔️  |  ❌ |  Date and time to disable the form  |
+
+
+## Example
+```json
+ "EnvironmentAvailabilities": [
     {
       "Environment": "local",
       "IsAvailable": true,
@@ -15,3 +28,4 @@ Example Json
       ]
     }
   ]
+```
