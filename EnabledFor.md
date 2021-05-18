@@ -6,7 +6,7 @@
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  Type|    enum     | ✔️  |  ❌ |  EnabledFor type |
+|  Type|    enum     | ✔️  |  ❌ | [Current List of EnabledFor types](https://github.com/smbc-digital/form-builder/wiki/EnabledFor-Types) |
 |  Start|    DateTime | ✔️  |  ❌ |  Date and time to release the form. |
 |  End|    DateTime | ✔️  |  ❌ |  Date and time to disable the form  |
 
