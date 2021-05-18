@@ -15,9 +15,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId |   string   |  ✔️ |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label |   string  |  ✔️ |  ❌ |  Label associated with the question |
-|  Optional |   bool  |  ❌ |  false |  Defines whether the element is optional or mandatory **NOTE** If you want '(optional)' displayed after the H1 Title, you should also set `DisplayOptionalInTitle` to true for the Page (refer to the [Page](https://github.com/smbc-digital/form-builder/wiki/Page) Wiki for further information) |
+|  Optional |   bool  |  ❌ |  false |  Defines whether the element is optional or mandatory. **NOTE** If you want '(optional)' displayed after the H1 Title, you should also set `DisplayOptionalInTitle` to true for the Page (refer to the [Page](https://github.com/smbc-digital/form-builder/wiki/Page) Wiki for further information) |
 |  LabelAsH1 |   bool  |  ❌ |  false |  Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
-|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the file input **NOTE: There is some static text that is displayed by default which includes the accepted file types, the max file size and the total max file size**  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the file input. **NOTE: There is some static text that is displayed by default which includes the accepted file types, the max file size and the total max file size**  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  AllowedFileTypes |  Array[string] | ❌ | [".png", ".jpg", ".jpeg", ".pdf", ".docx", ".doc", ".odt"] | Set the accepted file types |
