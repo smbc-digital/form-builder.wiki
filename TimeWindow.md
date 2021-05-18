@@ -1,8 +1,8 @@
 The TimeWindow feature gives the developer the ability to release a form at a specific date and time or remove a form at a specific date and time.
 
 *NOTE - You can supply 'Start' and 'End' values or just one of the two values.
-- 'Start' is provided, the form will be available after that date.
-- 'End' date is provided, the form will be available before that date.
+- Only 'Start' date is provided, the form will only be available after that date.
+- Only 'End' date is provided, the form will only be available before that date.
 - Both values are provided, the form will be available only between the Start and End date.
 
 ## DSL properties
