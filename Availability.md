@@ -28,6 +28,8 @@ If the availabilities block is not present or the availability for the requested
 
 ---
 
+## Additional Configuration
+
 You can control the form availiabilty more with the **EnabledFor** options. See the related link above for more info.
 
 ```json
