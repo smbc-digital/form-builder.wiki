@@ -60,6 +60,7 @@
   - [Unordered List](https://github.com/smbc-digital/form-builder/wiki/UL)
   - [Uploaded files summary](https://github.com/smbc-digital/form-builder/wiki/Uploaded-files-summary)
   - [Warning](https://github.com/smbc-digital/form-builder/wiki/Warning)
+- [EnabledFor](https://github.com/smbc-digital/form-builder/wiki/EnabledFor)
 - [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
 - [File uploads](https://github.com/smbc-digital/form-builder/wiki/File-uploads)
 - [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
