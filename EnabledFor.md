@@ -7,7 +7,7 @@ The EnabledFor feature gives the developer the ability to release a form at a sp
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Type|    enum     | ✔️  |  ❌ | [Current List of EnabledFor types](https://github.com/smbc-digital/form-builder/wiki/EnabledFor-Types) |
-|  Start|    DateTime | ❌  |  0001-01-01T12:00:00 |  Date and time to release the form. |
+|  Start|    DateTime | ✔️  |  0001-01-01T12:00:00 |  Date and time to release the form. |
 |  End|    DateTime | ❌  |  9999-12-31T11:59:59 |  Date and time to disable the form  |
 
 
