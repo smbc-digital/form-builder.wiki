@@ -24,7 +24,7 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
 
 `HideBackButton` by default the back button is displayed, but you can hide the button by passing `true` to this property. This is useful on the `First page` of the form or the `Sucess` page
 
-`DisplayOptionalInTitle` defaults to false. For certain elements (eg. MultipleFileUpload) if the element is optional and it displays the Title and a label, setting this to true will display '(optional)' after the H1 Title rather than the label.
+`DisplayOptionalInTitle` defaults to false. For certain elements (eg. MultipleFileUpload) if the element is optional and it displays the Title and a label, setting this to true will display '(optional)' after the H1 Title.
 
 ```json
     {
