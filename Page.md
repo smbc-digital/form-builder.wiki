@@ -32,7 +32,7 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
     }
 ```
 
-`DisplayOptionalInTitle`. This property will add 'optional' text next to the heading of the page. This is only required for MultipleFileUpload due to how the element is created it is not possible to add optional next to the heading and this is a work around for now to allow optional to be placed next to the heading when required.
+`DisplayOptionalInTitle`. This property will add 'optional' text next to the heading of the page. This is only required for **MultipleFileUpload** due to how the element is created it is not possible to add optional next to the heading and this is a work around for now to allow optional to be placed next to the heading when required.
 
 `DisplayBreadcrumbs` detemins wether to render the breadrcumsb, By default this is disabled and is normally enabled on `Success` pages and `Endpoint` pages
 
