@@ -24,8 +24,6 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
 
 `HideBackButton` by default the back button is displayed, but you can hide the button by passing `true` to this property. This is useful on the `First page` of the form or the `Sucess` page
 
-`DisplayOptionalInTitle` defaults to false. For certain elements (eg. MultipleFileUpload) if the element is optional and it displays the Title and a label, setting this to true will display '(optional)' after the H1 Title.
-
 ```json
     {
       "Title": "Page Title",
@@ -33,6 +31,8 @@ To begin add the `PageSlug` and `Title` and `HideBackButton`
       "HideTitle": true
     }
 ```
+
+`DisplayOptionalInTitle`. This property will add 'optional' text next to the heading of the page. This is only required for MultipleFileUpload due to how the element is created it is not possible to add optional next to the heading and this is a work around for now to allow optional to be placed next to the heading when required.
 
 `DisplayBreadcrumbs` detemins wether to render the breadrcumsb, By default this is disabled and is normally enabled on `Success` pages and `Endpoint` pages
 
