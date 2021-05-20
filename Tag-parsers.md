@@ -81,7 +81,9 @@ The first part is the url for the link. The second part is the text used
 Allows you to display the total payment amount on a page
 
 ** NOTE: ** this can ONLY be used on forms that require a payment and there must be a [payment-configuration](https://github.com/smbc-digital/form-builder/wiki/Payment-calculations) set up
+
 ** NOTE: ** this cannot be used on the first page of a form
+
 ** NOTE: ** if the for has items of different prices/quantities, this can ONLY be used on pages after the user has selected what they are paying for eg. after choosing a type of bin or a quantity of copy certificates
 
 ```json
