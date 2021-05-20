@@ -30,13 +30,10 @@ Where a form allows 1 or more items to be ordered at a time, or where the cost i
     "accountReference": "123456",
     "catalogueId": "F0",
     "description": "Pay using the service",
-    "CalculationSlugs": [
-        {
-          "Environment": "local",
-          "URL": "https://localhost:44399/api/v1/Pay/fake-cost",
-          "AuthToken": "the auth token"
-        }
-      ]
-   }
+    "CalculationSlug": {
+      "URL": "https://localhost:44399/api/v1/Pay/fake-cost",
+      "AuthToken": "the auth token"
+    }
+  }
 }
 ```
