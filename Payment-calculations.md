@@ -1,17 +1,16 @@
 ## Payment configuration
-Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3.
+Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3. You can only use one of the payment types, you cannot use set in the same configuration.
 
-### Simple payment calculations
-Where a form only allows 1 item at a set cost to be ordered at a time, you can use the simple calculation that uses the config only. An example of this would be additional black bin.
+### Static payment amount
+Where a form only allows 1 item at a set cost to be ordered at a time, you can use the static amount in the payment-configuration. An example of this would be additional black bin.
 
-### Example simple calculation payment configuration:
+### Example static payment configuration:
 ```json
 {
   "formName": "pay-using-config",
   "PaymentProvider": "CivicaPay",
   "settings": {
     "accountReference": "123456",
-    "complexCalculationRequired": false,
     "amount": "1.20",
     "catalogueId": "F0",
     "description": "Pay using the config"
@@ -30,9 +29,15 @@ Where a form allows 1 or more items to be ordered at a time, or where the cost i
   "settings": {
     "accountReference": "123456",
     "amount": "",
-    "complexCalculationRequired": true,
     "catalogueId": "F0",
-    "description": "Pay using the service"
-  }
+    "description": "Pay using the service",
+    "CalculationSlugs": [
+        {
+          "Environment": "local",
+          "URL": "https://localhost:44399/api/v1/Pay/fake-cost",
+          "AuthToken": "the auth token"
+        }
+      ]
+   }
 }
 ```
