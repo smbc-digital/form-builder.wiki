@@ -28,7 +28,6 @@ Where a form allows 1 or more items to be ordered at a time, or where the cost i
   "PaymentProvider": "CivicaPay",
   "settings": {
     "accountReference": "123456",
-    "amount": "",
     "catalogueId": "F0",
     "description": "Pay using the service",
     "CalculationSlugs": [
