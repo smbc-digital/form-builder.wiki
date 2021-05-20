@@ -84,6 +84,15 @@ Allows you to display the total payment amount on a page
 ** NOTE: ** this cannot be used on the first page of a form
 ** NOTE: ** if the for has items of different prices/quantities, this can ONLY be used on pages after the user has selected what they are paying for eg. after choosing a type of bin or a quantity of copy certificates
 
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "The total amount you need to pay is £{{PAYMENTAMOUNT}}."
+    }
+},
+```
+
 ## Question with Formatter
 
 Displayed the question `dateValue` with the full-date formatter
