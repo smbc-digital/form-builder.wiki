@@ -18,6 +18,7 @@ The TimeWindow feature gives the developer the ability to release a form at a sp
 |  End|    DateTime | ✔️❌  |  9999-12-31T11:59:59|  Date and time to disable the form in **UTC** format  |
 
 **NOTE:** DateFormat is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+**NOTE:** Dates are in UTC
 
 ## Example
 ```json
