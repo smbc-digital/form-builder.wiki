@@ -1,5 +1,7 @@
 The TimeWindow feature gives the developer the ability to release a form at a specific date and time or remove a form at a specific date and time.
 
+**Note**: DateTime supplied are always **UTC**.
+
 **Note**: when EnabledFor is supplied the **IsAvailable** flag is obsolete
 
 *NOTE - You can supply 'Start' and 'End' values or just one of the two values.
@@ -12,8 +14,8 @@ The TimeWindow feature gives the developer the ability to release a form at a sp
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  Type|    enum     | ✔️  |  Unknown | [Current List of EnabledFor types](https://github.com/smbc-digital/form-builder/wiki/EnabledFor-Types) |
-|  Start|    DateTime | ✔️❌  |  0001-01-01T12:00:00 |  Date and time to release the form. |
-|  End|    DateTime | ✔️❌  |  9999-12-31T11:59:59|  Date and time to disable the form  |
+|  Start|    DateTime | ✔️❌  |  0001-01-01T12:00:00 |  Date and time to release the form in **UTC** format |
+|  End|    DateTime | ✔️❌  |  9999-12-31T11:59:59|  Date and time to disable the form in **UTC** format  |
 
 **NOTE:** DateFormat is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
 
