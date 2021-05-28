@@ -1,6 +1,6 @@
 The TimeWindow feature gives the developer the ability to release a form at a specific date and time or remove a form at a specific date and time.
 
-**Note**: DateTime supplied are always **UTC**.
+**Note**: DateTime supplied must be in **UTC**.
 
 **Note**: when EnabledFor is supplied the **IsAvailable** flag is obsolete
 
