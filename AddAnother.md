@@ -1,0 +1,53 @@
+## DSL properties
+
+|  Property | Type  | Required  | Default Value  | Description  |
+|--------------------------|-------|-----------|----------------|--------------|
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the elements captured in Add Another  |
+|  Elements             |     Array[elements]    | ✔️  |  ❌ | The elements to be used for the Add Another fieldset. **NOTE: Not all elements will work with Add Another. The list of compatible elements is below**  |
+
+## Compatible elements
+* Textbox
+* Textarea
+* DateInput
+* DatePicker
+* TimeInput
+* Radio
+* Checkbox
+* Reusable
+
+## Add Another example
+
+```json
+  {
+          "Type": "AddAnother",
+          "Properties": {
+            "Label": "Person",
+            "Elements": [
+              {
+                "ElementRef": "firstname",
+                "Type": "Reusable",
+                "Properties": {
+                  "QuestionId": "firstName"
+                }
+              },
+              {
+                "ElementRef": "lastname",
+                "Type": "Reusable",
+                "Properties": {
+                  "QuestionId": "lastName"
+                }
+              },
+              {
+                "Type": "DateInput",
+                "Properties": {
+                  "QuestionId": "dateOfBirth",
+                  "Label": "Date of birth",
+                  "Hint": "For example, 21 07 1998",
+                  "Numeric": true
+                }
+              }
+            ]
+          }
+        }
+```
