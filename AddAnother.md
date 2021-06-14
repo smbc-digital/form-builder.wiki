@@ -25,6 +25,7 @@ Use the add another component to let users add multiple items of the same thing.
           "Type": "AddAnother",
           "Properties": {
             "Label": "Person",
+            "QuestionId": "person",
             "Elements": [
               {
                 "ElementRef": "firstname",
