@@ -2,6 +2,7 @@
 
 Elements are the component parts of each form page. They are small sections of json that determine the element type and properties.
 
+  - [AddAnother](https://github.com/smbc-digital/form-builder/wiki/AddAnother)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
   - [Button](https://github.com/smbc-digital/form-builder/wiki/Button)  
   - [Booking](https://github.com/smbc-digital/form-builder/wiki/Booking)
