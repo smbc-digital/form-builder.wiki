@@ -29,6 +29,7 @@
     - [Is File Upload Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-file-upload-null-or-empty)
 - [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
 - [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
+  - [AddAnother](https://github.com/smbc-digital/form-builder/wiki/AddAnother)
   - [Address](https://github.com/smbc-digital/form-builder/wiki/Address)
   - [Button](https://github.com/smbc-digital/form-builder/wiki/Button)
   - [Booking](https://github.com/smbc-digital/form-builder/wiki/Booking)
