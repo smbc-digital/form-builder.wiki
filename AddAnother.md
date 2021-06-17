@@ -6,7 +6,7 @@ Use the add another component to let users add multiple items of the same thing.
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the elements captured in Add Another  |
-|  AppendText              |     string  | ❌  |  ❌ | Text that will be appended to the default button to 'Add another' eg. value of 'person' would render button text 'Add another person'  |
+|  AppendText              |     string  | ❌  |  ❌ | Text that will be appended to the default button to 'Add another' eg. value of 'person' would render button text 'Add another person' **NOTE: Only applies to the Add another button  |
 |  MaximumFieldsets        |     int  | ❌  |  10 | The maximum number of fieldsets that can be added  |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
 |  Elements             |     Array[elements]    | ✔️  |  ❌ | The elements to be used for the Add Another fieldset. **NOTE: Not all elements will work with Add Another. The list of compatible elements is below**  |
