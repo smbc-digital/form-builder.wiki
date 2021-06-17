@@ -19,6 +19,7 @@ Use the add another component to let users add multiple items of the same thing.
 * Radio
 * Checkbox
 * Reusable
+* Conditional elements
 
 ## Add Another example
 
