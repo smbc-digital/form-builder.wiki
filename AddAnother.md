@@ -31,6 +31,7 @@ Use the add another component to let users add multiple items of the same thing.
             "Label": "Person",
             "QuestionId": "person",
             "MaximumFieldsets": 3,
+            "AppendText": "person",
             "Elements": [
               {
                 "ElementRef": "firstname",
