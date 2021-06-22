@@ -4,7 +4,7 @@ Use the add another component to let users add multiple items of the same thing.
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed characters are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the elements captured in Add Another  |
 |  AppendText              |     string  | ❌  |  ❌ | Text that will be appended to the default button text of 'Add another' eg. value of 'person' would render button text 'Add another person' **NOTE: Only applies to the Add another button**  |
 |  MaximumFieldsets        |     int  | ❌  |  10 | The maximum number of fieldsets that can be added  |
