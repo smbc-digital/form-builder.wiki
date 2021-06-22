@@ -1,4 +1,4 @@
-Use the add another component to let users add multiple items of the same thing. Fore example adding first name and last name of multiple people.
+Use the add another component to let users add multiple items of the same thing. For example adding first name and last name of multiple people.
 
 ## DSL properties
 
