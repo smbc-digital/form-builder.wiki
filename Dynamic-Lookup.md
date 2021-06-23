@@ -30,7 +30,7 @@ Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external 
           "Lookup": "dynamic",
           "Properties": {
             "QuestionId": "ListOfDynamicOptions",
-            "Lookup": [
+            "LookupSource": [
               {
                 "EnvironmentName": "local / Int / QA / Prod",
                 "Provider": "Fake / Json / etc.",
