@@ -21,7 +21,9 @@ These are configured within `FormActions`, if to be executed on successful submi
 
 # Retrieve External Data
 
-Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours. 
+Retrieve external data action type allows you to perform a request to an endpoint to retrieve some additional data. The data returned is stored within the formanswers in the key specified in `TargetQuestionId`. It allows you to use the data within behaviours.
+
+If you require the external data to also be added in the form submission, you can set a flag on the properties ( see below ) to allow this functionality. With the "IncludeInFormSubmission": true property. False by default.
 
 Query strings can be specified within the URL and will be replaced at execution with the matching answer value, this can be done by specifying the questionId surrounded by '{' within the url
 
@@ -40,6 +42,7 @@ Query strings can be specified within the URL and will be replaced at execution 
 |  Env     |    string     | ✔️  |  ❌ |  Environment name
 |  AuthToken     |    string | ❌  |  ❌ |  Authtoken  |
 |  TargetQuestionId     |    string     | ✔️  |  ❌ |  QuestionId the data will be mapped to |
+| IncludeInFormSubmission | bool | ❌ | false | Include this data in the form submission |
 |  HttpActionType|    enum     | ✔️  |  Unknown |  When the action is to be perform on GET or POST |
 
 ## Example
@@ -63,6 +66,7 @@ Query strings can be specified within the URL and will be replaced at execution 
           "Type": "RetrieveExternalData",
           "Properties": {
             "TargetQuestionId": "mapGet",
+            "IncludeInFormSubmission": true,
             "HttpActionType": "Get",
             "PageActionSlugs": [
               {
