@@ -1,6 +1,6 @@
 ## Dynamic Lookup
 
-Dynamic Lookup allows you to fetch options (Value, Text, Hint) from an external service / API. 
+Dynamic Lookup allows you to fetch options (Value, Text, Hint, ConditionalElementId) from an external service / API. 
 
 ## Step by step
 
