@@ -15,14 +15,17 @@ The form builder json needs a specific submit slug as shown here.
               `"AuthToken": "TestToken"`
 `}`
 
-
+The main difference is the addition of the "Type": "flowtoken" 
+The URL is set to the url provided in the **When a HTTP request is received** part of the flow. 
+There will be a dev and live flow. This will be reflected in the json. LOCAL INT and QA go to the Dev url and Stage and Prod had the live url.
 
 ## Power Automate Setup
-
-The basic set up for a PowerAutomate flow to receive a http request is as follows...
+The flow will receive json object from the form builder. In the headers will the be authtoken. Within the first step it needs to know the format of the json. There is a bash script to help create that json. This is written in the first step.
+Power Automate/flow are found here. https://emea.flow.microsoft.com/en-us/
+Click on **My Flows** to see the flows. **Share with me** is ones others have created or you've shared.
 
 ## Common PowerAutomate actions and connectors
-* Adding to a Sharepoint data list
+* Adding to a Sharepoint data list (Microsoft lists). Spreadsheets in the cloud. 
 * Creating or uploading a file
 * Sending email
 * Creating teams notifications
