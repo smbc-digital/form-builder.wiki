@@ -34,3 +34,4 @@ Formbuilder uses a json file to render and process pages for a form
 * [Tag parsers](https://github.com/smbc-digital/form-builder/wiki/Tag-parsers)
 * [Target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)
 * [Validators](https://github.com/smbc-digital/form-builder/wiki/Validators)
+* [Integrating with with PowerAutomate/0365](https://github.com/smbc-digital/form-builder/wiki/power-automate-0365)
