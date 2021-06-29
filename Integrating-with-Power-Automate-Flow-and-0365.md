@@ -11,7 +11,7 @@ The form builder json needs a specific submit slug as shown here.
 `{`
               `"Environment": "Int",`
               `"URL": "https://prod-244.westeurope.logic.azure.com:443/workflows/45cc0c6dd30d4ebda679d81f55a1c850/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=io_gVeLWk4Q6rbp3hkqcWPyPEm4p8sIa15PiGH3vY7o",`
-              `**"Type": "flowtoken"**,`
+              `"Type": "flowtoken",`
               `"AuthToken": "TestToken"`
 `}`
 
