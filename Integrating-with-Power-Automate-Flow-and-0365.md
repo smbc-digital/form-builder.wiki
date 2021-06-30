@@ -30,6 +30,22 @@ Click on **My Flows** to see the flows. **Share with me** is ones others have cr
 * Adding to a Sharepoint data list (Microsoft lists). Spreadsheets in the cloud. 
 * Creating or uploading a file to a sharepoint folder(s). HTML files with easy reading coloured rows.
 * Sending email internal and external (based on form data)
-* Creating teams notifications
+* Creating teams notifications. 
 * Checking security based on auth token.
-* Decision trees based on an answer.
+* Decision trees based on an answer. (Do a different file/email/message based on how a form was filled in)
+
+## Issues of note
+The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
+
+Changes to the json form will likely cause a problem with the flow as it's expecting certain json formats.
+
+Keeping a dev version and a live version is necassary to make changes and check they work but they must always be made the same.
+
+## Hints and tips
+You can build a new flow based on the base template. You can then Save As to the new name.
+
+If you're building a datalist you can export the layout as an excel spreadsheet. A useful thing to do is ensure that all the fields are filled in as you'd expect them, else the import makes some odd assumptions and you have to change them back.
+
+You can then import from an excel spreadsheet to create a new datalist. You will/may have to re connect these individual cells in the flow step.
+
+You can reorder the datalist columns by dragging and dropping. Sometimes it doesn't like this and to have to right click and "move left" etc  
