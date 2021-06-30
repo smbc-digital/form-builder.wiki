@@ -28,6 +28,8 @@ Click on **My Flows** to see the flows. **Share with me** is ones others have cr
 
 ## Common PowerAutomate actions and connectors
 * Adding to a Sharepoint data list (Microsoft lists). Spreadsheets in the cloud. 
-* Creating or uploading a file
-* Sending email
+* Creating or uploading a file to a sharepoint folder(s). HTML files with easy reading coloured rows.
+* Sending email internal and external (based on form data)
 * Creating teams notifications
+* Checking security based on auth token.
+* Decision trees based on an answer.
