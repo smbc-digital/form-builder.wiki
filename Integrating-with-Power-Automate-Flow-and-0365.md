@@ -21,7 +21,9 @@ There will be a dev and live flow. This will be reflected in the json. LOCAL INT
 
 ## Power Automate Setup
 The flow will receive json object from the form builder. In the headers will the be authtoken. Within the first step it needs to know the format of the json. There is a bash script to help create that json. This is written in the first step.
-Power Automate/flow are found here. https://emea.flow.microsoft.com/en-us/
+
+Power Automate/flow are found here. **https://emea.flow.microsoft.com/en-us/**
+
 Click on **My Flows** to see the flows. **Share with me** is ones others have created or you've shared.
 
 ## Common PowerAutomate actions and connectors
