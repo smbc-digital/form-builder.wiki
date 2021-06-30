@@ -33,6 +33,7 @@ Click on **My Flows** to see the flows. **Share with me** is ones others have cr
 * Creating teams notifications. 
 * Checking security based on auth token.
 * Decision trees based on an answer. (Do a different file/email/message based on how a form was filled in)
+* Adjustments [not sure what this is but i might remember]
 
 ## Issues of note
 The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
@@ -47,5 +48,16 @@ You can build a new flow based on the base template. You can then Save As to the
 If you're building a datalist you can export the layout as an excel spreadsheet. A useful thing to do is ensure that all the fields are filled in as you'd expect them, else the import makes some odd assumptions and you have to change them back.
 
 You can then import from an excel spreadsheet to create a new datalist. You will/may have to re connect these individual cells in the flow step.
+[There is an email with more details about this... I'll dig it out.]
 
 You can reorder the datalist columns by dragging and dropping. Sometimes it doesn't like this and to have to right click and "move left" etc  
+
+## Current developments
+Empty Properties - Form - Flow - Data List - Emails
+
+MAARS - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (In early dev)
+
+Report and issue - Form - Flow - Data List - Email (In ready for playback)
+
+Add an other (Stockport Groups) - Form - Flow - Data List (In ready for playback)
+
