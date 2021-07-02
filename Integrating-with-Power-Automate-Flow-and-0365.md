@@ -33,14 +33,15 @@ Click on **My Flows** to see the flows. **Share with me** is ones others have cr
 * Creating teams notifications. 
 * Checking security based on auth token.
 * Decision trees based on an answer. (Do a different file/email/message based on how a form was filled in)
-* Adjustments [not sure what this is but i might remember]
+* Adjustments [not sure what this is but I might remember]
+* Ref numbers (guids)
 
 ## Issues of note
 The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
 
 Changes to the json form will likely cause a problem with the flow as it's expecting certain json formats.
 
-Keeping a dev version and a live version is necassary to make changes and check they work but they must always be made the same.
+Keeping a dev version and a live version is necessary to make changes and check they work but they must always be made the same.
 
 ## Hints and tips
 You can build a new flow based on the base template. You can then Save As to the new name.
