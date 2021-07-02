@@ -82,7 +82,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "AddressManualHint":"Enter your address line 1, line 2, and postcode",
             "Optional": true,
             "DisableManualAddress": true,
-            "NoManualAddressDetailText": "If you cannot find your address in the list please call 0161 217 6111 to report the flood"
+            "NoManualAddressDetailText": "If you cannot find your address in the list please call <b>0161 217 6111</b> to report the flood"
           }
         },
         {
