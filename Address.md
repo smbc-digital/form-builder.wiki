@@ -7,13 +7,13 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only |
 |  AddressProvider         |    enum     | ✔️  |  ❌ |  Address provider used for address data lookup |
 |  AddressLabel            |     string  | ✔️  |  ❌ | Label associated with the search term  |
-|  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
+|  SelectLabel             |     string  | ✔️  |  Select the address from the list | Label associated with the select dropdown  |
 |  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
 |  AddressManualHint       |     string  | ❌  |  ❌ | hint which appears above the manual address inputs |
-|  AddressManualLinkText   |     string  | ❌  |  I cannot find my address in the list | Ability to change the default link text for navigating to the manual address view |
+|  AddressManualLinkText   |     string  | ❌  |  I cannot find the address in the list | Ability to change the default link text for navigating to the manual address view |
 |  Optional                |     bool    | ❌  |  false |  |
-|  StockportPostcode        |     bool    | ❌  |  false | Allow only stockport postcodes, This will add the addressIAG message if enabled |
+|  StockportPostcode        |     bool    | ❌  |  false | Allow only Stockport postcodes, This will add the addressIAG message if enabled |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a postode) There is automatic validation there is not a valid postcode |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an address from the dropdown |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -22,7 +22,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  DisableManualAddress    |     bool    |  ❌  | false | Used to disable manual address input in favour of a Detail element with IAG |
-|  NoManualAddressDetailText |     string |  ❌  | ❌ | Content to be displayed in manual address Detail section |
+|  NoManualAddressDetailText |     string (Html.Raw) |  ❌  | ❌ | Content to be displayed in manual address Detail section **NOTE: This is handled as raw html** |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Address examples
