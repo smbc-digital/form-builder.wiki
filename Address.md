@@ -22,7 +22,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  DisableManualAddress    |     bool    |  ❌  | false | Used to disable manual address input in favour of a Detail element with IAG |
-|  NoManualAddressDetailText |     string (Html.Raw) |  ❌  | ❌ | Content to be displayed in manual address Detail section **NOTE: This is handled as raw html** |
+|  NoManualAddressDetailText |     string (Html.Raw) |  ❌  | ❌ | Content to be displayed in manual address Detail section. Telephone numbers should be in bold. **NOTE: This is handled as raw html** |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Address examples
