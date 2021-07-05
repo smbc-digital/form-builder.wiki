@@ -6,11 +6,11 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  StreetProvider    |    enum     | ✔️  |  ❌ |  Street provider used for street data lookup |
-|  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
-|  SelectLabel             |     string  | ✔️  |  ❌ | Label associated with the select dropdown  |
-|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the postcode input  |
+|  Label                   |     string  | ✔️  |  Street name | Label associated with the search term  |
+|  SelectLabel             |     string  | ✔️  |  Select the street from the list | Label associated with the select dropdown  |
+|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the street input  |
 |  SelectHint              |     string  | ❌  |  ❌ | hint which appears above the select input  |
-|  StreetIAG               |     string  | ❌  | You must enter a Stockport street name and it must only include letters a to z and space. For example, Stockport Road. | Inline altert which appears on the street search page |
+|  StreetIAG               |     string  | ❌  | The street must be in Stockport. You can only enter letters A to Z and spaces, for example, Stockport Road. | Inline altert which appears on the street search page |
 |  Optional                |     bool    | ❌  |  false|  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a street) |
 |  SelectCustomValidationMessage        |     string | ❌  |❌  | Set a custom validation message for when user does not select an street from the dropdown |
@@ -30,14 +30,12 @@ The street search query must only contain characters a to z and spaces to be val
  {
       "Title": "Enter your street",
       "PageSlug": "street-search",
-      "HideTitle": true,
       "Elements": [
         {
           "Type": "Street",
           "Properties": {
             "QuestionId": "customersstreet",
             "Label": "What street are you asking about?",
-            "LabelAsH1": true,
             "StrongLabel": true,
             "SelectLabel": "Select your street",
             "StreetProvider": "Fake"
@@ -60,12 +58,10 @@ The street search query must only contain characters a to z and spaces to be val
  {
       "Title": "Enter your street",
       "PageSlug": "street-search",
-      "HideTitle": true,
       "Elements": [
         {
           "Type": "Street",
           "Properties": {
-            "LabelAsH1": true,
             "StrongLabel": true,
             "QuestionId": "street",
             "Label": "What street are you asking about?",
