@@ -102,15 +102,3 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     }
   }
 ```
-
-### Textbox Phone Number example:
-```json
-  {
-    "Type": "Textbox",
-    "Properties": {
-      "QuestionId": "phoneNumber",
-      "Label": "Phone Number",
-      "Purpose": "tel"
-    }
-  }
-```
