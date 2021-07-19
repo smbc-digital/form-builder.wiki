@@ -1,7 +1,7 @@
 ## Payment configuration
 Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3. You can only use one of the payment types, you cannot use set in the same configuration.
 
-If CivicaServicePay is required, you must set a value for Settings.ServicePayReference and Settings.ServicePayNarrative. You can use TagParsers here, see the examples below.
+If CivicaServicePay is required, you must set a value for Settings.ServicePayReference **AND** Settings.ServicePayNarrative. You can use TagParsers for these, see the examples below.
 
 ### Static payment amount
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the static amount in the payment-configuration. An example of this would be additional black bin.
