@@ -2,7 +2,12 @@
 * [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter)
 
 
-**NOTE:** Currently only works with `Text` property
+**NOTE:** 
+### Parse
+Currently works with `Text` property for all TagParsers and `Text` property and `LeadingParagraph` for {{PAYMENTAMOUNT}} and {{CASEREFERENCE}}
+
+### ParseString
+Works for any `String` value
 
 **NOTE:** The displayed value **MUST** be required and cannot be optional
 
@@ -30,6 +35,7 @@ You have the ability to specify a formatter for the value which is to be display
 |  Form data           |    {{FORMDATA:caseReference}}  |
 |  Link |    {{LINK:www.stockport.gov.uk:Visit}}  |
 |  PaymentAmount |    {{PAYMENTAMOUNT}}  |
+|  CaseReference|    {{CASEREFERENCE}}  |
 
 
 ## Question
@@ -91,6 +97,21 @@ Allows you to display the total payment amount on a page
     "Type": "p",
     "Properties": {
         "Text": "The total amount you need to pay is £{{PAYMENTAMOUNT}}."
+    }
+},
+```
+
+## CaseReference
+
+Allows you to display the Case Reference on a post-submission page
+
+**NOTE:** this can ONLY be used on pages that occur after successful submissions
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "Your case reference is {{CASEREFERENCE}}"
     }
 },
 ```
