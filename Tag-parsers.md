@@ -2,7 +2,15 @@
 * [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter)
 
 
-**NOTE:** 
+**NOTE:** The displayed value **MUST** be required and cannot be optional
+
+**NOTE:** Currently will work with string, DateTime [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter)
+## Tag parsers
+
+Tag parsers allow us to show a collected form data value on a page. This allows us to display the users `firstname` and `lastname` if collected on a previous page or show some other form data which has been collected.
+
+## TagParser Methods
+
 ### Parse
 Currently works with `Text` property for all TagParsers 
 
@@ -12,14 +20,6 @@ and
 
 ### ParseString
 Works for any `String` value
-
-**NOTE:** The displayed value **MUST** be required and cannot be optional
-
-**NOTE:** Currently will work with string, DateTime [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter)
-## Tag parsers
-
-Tag parsers allow us to show a collected form data value on a page. This allows us to display the users `firstname` and `lastname` if collected on a previous page or show some other form data which has been collected.
-
 
 The tag is broken down into two sections, the first part is the Tag type, the seconds is the related id.
 
