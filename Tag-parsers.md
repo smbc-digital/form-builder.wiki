@@ -5,7 +5,9 @@
 **NOTE:** 
 ### Parse
 Currently works with `Text` property for all TagParsers 
+
 and
+
 `Text` property and `LeadingParagraph` for {{PAYMENTAMOUNT}} and {{CASEREFERENCE}}
 
 ### ParseString
