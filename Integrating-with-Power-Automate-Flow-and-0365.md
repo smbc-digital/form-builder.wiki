@@ -2,6 +2,8 @@ Instead of connecting a restful service in the backoffice, FormBuilder is able t
 (Using the step "**When a HTTP request is received**")
 There is a Template of the flow with the main steps called **Base flow template**. 
 
+https://emea.flow.microsoft.com/manage/environments/Default-a05ef69e-6149-4fba-a40c-df338810f644/flows/shared/4fe133cd-acda-4a48-aa2d-ad6823c24451
+
 ## Use Case
 TBC - Need to provide an overview of appropriate use cases for O365/Sharepoint over other corporate capabilities.
 
@@ -54,11 +56,13 @@ You can then import from an excel spreadsheet to create a new datalist. You will
 You can reorder the datalist columns by dragging and dropping. Sometimes it doesn't like this and to have to right click and "move left" etc  
 
 ## Current developments
-Empty Properties - Form - Flow - Data List - Emails
+* Empty Properties - Form - Flow - Data List - Emails (LIVE and actively used)
 
-MAARS - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (In early dev)
+* MAARS - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (developed in the back office) - Lee Woolfe
 
-Report and issue - Form - Flow - Data List - Email (In ready for playback)
+* Report a serious incident - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (developed in the back office) - Julia/Sarah B
 
-Add an other (Stockport Groups) - Form - Flow - Data List (In ready for playback)
+* Report and issue - Form - Flow - Data List - Email (In ready for playback)
+
+* Add an other (Stockport Groups) - Form - Flow - Data List (In ready for playback)
 
