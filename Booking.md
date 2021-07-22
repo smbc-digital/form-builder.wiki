@@ -76,7 +76,7 @@ Example no-appointment-available json
 |  NoAvailableTimeForBookingType|     string  | ❌  |  appointments | Custom warning message to override the default 'appointment' text |
 |  CustomerAddressId|     string  | ❌  |  ❌ | The QuestionId of the element capturing the customer address to be used for the booking. If not provided, no address will be populated in the booking |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
-
+|  AutoConfirm| bool | ❌ | false | Enable form builder to confirm a booking |
 ## Booking examples
 
 ###  Json for booking (Date only):
