@@ -3,7 +3,6 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 ## Related
 * [Appointment Types and Optional resources](https://github.com/smbc-digital/form-builder/wiki/Booking-Appointment-Type-and-optional-resources)
 * [Cancel Appointment](https://github.com/smbc-digital/form-builder/wiki/Cancel-booking)
-* [Confirm Booking](https://github.com/smbc-digital/form-builder/wiki/Confirm-booking)
 
 
 ## Warning
