@@ -12,4 +12,5 @@ The condition syntax is:
 ```
 
 for "0" this gives true
+
 for "10.00" this gives false
