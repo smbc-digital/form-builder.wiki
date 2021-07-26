@@ -13,6 +13,7 @@ namespace form_builder.Enum
     {
         Undefined = 0,
         EqualTo,
+        PaymentAmountEqualTo,
         Contains,
         IsNullOrEmpty,
         IsFileUploadNullOrEmpty,
@@ -32,6 +33,7 @@ namespace form_builder.Enum
 
  - String Conditions
     - [Checkbox Contains](https://github.com/smbc-digital/form-builder/wiki/contains)
+    - [Payment Amount Equal to](https://github.com/smbc-digital/form-builder/wiki/payment-amount-equal-to)
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
     - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
