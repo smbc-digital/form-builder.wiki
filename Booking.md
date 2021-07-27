@@ -97,7 +97,7 @@ Example no-appointment-available json
                         "Quantity": 1
                    }]
                }
-              ]
+              ],
               "CheckYourBooking": true,
               "SearchPeriod": 3,
               "CustomerAddressId": "address"
