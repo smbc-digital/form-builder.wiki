@@ -1,5 +1,5 @@
 ## Payment configuration
-Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3. You can only use one of the payment types, you cannot use set in the same configuration.
+Any form that processes a payment must have a payment configuration set up for each environment in the payment-config folder in S3. You can only use one of the payment types, you cannot use set in the same configuration. You can use that same configuration for multiple forms by adding the `baseUrl` of the form to the `formName` array.
 
 If CivicaServicePay is required, you must set a value for Settings.ServicePayReference **AND** Settings.ServicePayNarrative. You can use TagParsers for these, see the examples below.
 
@@ -9,7 +9,7 @@ Where a form only allows 1 item at a set cost to be ordered at a time, you can u
 ### Example static payment configuration:
 ```json
 {
-  "formName": "pay-using-config",
+  "formName": [ "pay-using-config" ],
   "PaymentProvider": "CivicaPay",
   "settings": {
     "accountReference": "123456",
@@ -28,7 +28,7 @@ Where a form allows 1 or more items to be ordered at a time, or where the cost i
 ### Example complex calculation payment configuration:
 ```json
 {
-  "formName": "pay-using-service",
+  "formName": [ "pay-using-service" ],
   "PaymentProvider": "CivicaPay",
   "settings": {
     "accountReference": "123456",
