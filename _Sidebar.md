@@ -15,6 +15,7 @@
   - String Conditions
     - [Contains](https://github.com/smbc-digital/form-builder/wiki/contains)
     - [Equal to](https://github.com/smbc-digital/form-builder/wiki/equal-to)
+    - [Payment Amount Equal to](https://github.com/smbc-digital/form-builder/wiki/payment-amount-equal-to)
     - [Is Null or Empty](https://github.com/smbc-digital/form-builder/wiki/is-null-or-empty)
     - [Ends with](https://github.com/smbc-digital/form-builder/wiki/ends-with)
   - Date Conditions
