@@ -7,7 +7,7 @@ Options for checkbox, select or radio are defined as stated below.
 |  Text              |    ✔️  | ✔️  |  ✔️ |
 |  Value                   |    ✔️ | ✔️  |  ✔️ |
 |  Hint                   |     ✔️  | ❌  |  ✔️ |
-|  Divider                |     ❌  | ❌  |  ✔️ |
+|  Divider                |     ✔️  | ❌  |  ✔️ |
 
 ```json
 "Options": [
