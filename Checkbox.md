@@ -15,6 +15,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
+| ExclusiveCheckboxValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when javascript in not enabled while using an  exclusive option. This is required when an option provided is exclusive |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true  | Labels associated to inputs are strong |
 |  LegendAsH1               |     bool    | ❌  | false | Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
@@ -121,6 +122,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
       "IAG": "some additonal IAG text to appear in an inset",
       "TargetMapping": "customer.Hobbies",
       "CustomValidationMessage": "Select your favorite day",
+      "ExclusiveCheckboxValidationMessage": "Error message for exclusive checkbox option",
       "Options": [
         {
           "Text": "Start writing a book",
@@ -129,7 +131,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
         {
           "Text": "Take a photography course",
           "Value": "photography",
-          "Hint": "You just need a phone or camera and passion for photography"
+          "Hint": "You just need a phone or camera and passion for photography",
+          "Divider": "or",
+          "Exclusive": true
         }
       ]
     }
