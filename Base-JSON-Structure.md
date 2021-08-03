@@ -58,7 +58,7 @@ Specify that the form should attempt to create a unique reference number and add
 [Creating a new reference number provider](https://github.com/smbc-digital/form-builder/wiki/Base-implementation-setup-&-creating-new-reference-number-providers)
 
 # Payment Amount
-Setting `SavePaymentAmount` specifies that the payment amount should included in the list of answers submitted. **NOTE: If a form has a SubmitAndPay behaviour this will happen by default, the purpose of this is for internal forms used by staff where a payment amount is calculated but the payment itself is not handled by the form.** The default answer key for the payment amount is `PaymentAmount` but you can use `PaymentAmountTargetMapping` to override this to your own preferred key. 
+Setting `SavePaymentAmount` to `true` specifies that the payment amount should included in the list of answers submitted. **NOTE: If a form has a SubmitAndPay behaviour this will happen by default, the purpose of this is for internal forms used by staff where a payment amount is calculated but the payment itself is not handled by the form.** The default answer key for the payment amount is `PaymentAmount` but you can use `PaymentAmountTargetMapping` to override this to your own preferred key. 
 
 # Breadcrumbs
 Add breadcrumbs for success page and endpoint pages which require them.
