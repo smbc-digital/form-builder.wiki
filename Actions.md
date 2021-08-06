@@ -1,4 +1,4 @@
-Actions allow you to specify actions which are performed on a page or form bases. These actions run on the `POST` action if attached to a page, or on successful submission of the form if attached to the form.
+Actions allow you to specify actions which are performed on a page or form bases. Page actions can be run on either the `POST` or `GET` action and on form action they are ran on successful submission of the form(`POST`)
 
 These are configured within `FormActions`, if to be executed on successful submission or within `PageActions` if for a page
 ```json
