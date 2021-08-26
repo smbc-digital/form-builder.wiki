@@ -29,6 +29,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  UpperLimitValidationMessage | string | ❌ | ❌ | Set a custom validation message for when a user enters a year greater than the set upper limit |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
+|  OutsideRange|     string |  ❌  | ❌ | Set x days/ months / years to allow user to input date after that date range |
+|  WithinRange|     string |  ❌  | ❌ | Set x days/ months / years to allow user to input date within that date range|
 
 ## Date input examples
 
