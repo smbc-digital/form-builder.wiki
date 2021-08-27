@@ -29,7 +29,7 @@ Formbuilder uses a json file to render and process pages for a form
 * [File uploads](https://github.com/smbc-digital/form-builder/wiki/File-uploads)
 * [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
 * [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues)
-* [Integrating with with PowerAutomate/0365](https://github.com/smbc-digital/form-builder/wiki/power-automate-0365)
+* [Integrating with PowerAutomate/0365](https://github.com/smbc-digital/form-builder/wiki/Integrating-with-Power-Automate-Flow-and-0365)
 * [Form Links](https://github.com/smbc-digital/form-builder/wiki/FormLinks)
 * [Page](https://github.com/smbc-digital/form-builder/wiki/Page)
 * [Payment calculations](https://github.com/smbc-digital/form-builder/wiki/Payment-calculations)
