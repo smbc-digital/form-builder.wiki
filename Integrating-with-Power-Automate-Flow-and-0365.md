@@ -64,17 +64,15 @@ You can reorder the datalist columns by dragging and dropping. Sometimes it does
 
 * IAP (Stockport independent appeals panel) - (Ready for playback)
 
-
-
 * Report an issue - Form - Flow - Data List - Email (In ready for playback to Kay/Laura) On hold until it's needed.
 
 * Add a group (Stockport Groups) - Form - Flow - Data List (In ready for playback) on hold until it's needed.
 
-* Request alley gate key - Form - Flow - Datalist/ Fileupload / HTML (in dev)
+* Request a replacement alley gate key(s) - Form - Flow - Datalist/ Fileupload / HTML (in dev)
 
 * Alleged Dog Attack - Form - Flow - Datalist (in dev)
 
-* Blue badge misuse - Form - flow - datalist (in dev)
+* Reporting blue badge misused - Form - flow - datalist (in dev)
 
 * Replace lost stolen taxi plate - form -flow -datalist (in dev)
 
@@ -83,3 +81,9 @@ You can reorder the datalist columns by dragging and dropping. Sometimes it does
 * Dog fouling - form flow upload html (in dev)
 
 * taxi accident report - form flow upload and html (in dev)
+
+* Taxi change of address
+
+* Returning taxi plates
+
+* Request a replacement for a lost taxi badge
