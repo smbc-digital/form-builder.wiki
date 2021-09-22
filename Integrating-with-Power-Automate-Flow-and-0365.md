@@ -71,6 +71,18 @@ So we create a form as per normal and use the same json. The file uploads will c
 
 We then need to initialize a few things before we deal with the actual files.
 
+1) Initialize file index - currentIndex Integer 0
+2) Initialize file content - fileContent String ""
+3) Initialize file length - fileLength Integer 0
+
+Under the Authentication check and inside the if Yes branch.
+We add an : Apply to each which goes through the files attached.
+1) FileUpload (comes from the questionId)
+2) Get content length - fileLength - length(triggerBody()['FileUpload'][variables('currentIndex')]['Content'])
+3) Get trimmed content - fileContent - substring(triggerBody()['FileUpload'][variables('currentIndex')]['Content'], 1, add(variables('fileLength'), -2))
+4) Create file - Folder path links to the document library created for these. Filename - TrustedOriginalFileName - base64ToBinary(variables('fileContent'))
+5) Increment variable - 1
+
 
 
 ## Issues of note
