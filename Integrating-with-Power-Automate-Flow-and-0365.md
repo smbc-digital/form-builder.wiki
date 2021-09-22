@@ -37,6 +37,41 @@ Click on **My Flows** to see the flows. **Share with me** is ones others have cr
 * Decision trees based on an answer. (Do a different file/email/message based on how a form was filled in)
 * Adjustments [not sure what this is but I might remember]
 * Ref numbers (guids)
+* Upload attachments to the document library (store in the same place as the html). Can't yet attach an uploaded file to a datalist. (Additional set up instructions below)
+
+## Adding file uploads to a form and handling them in a flow.
+So we create a form as per normal and use the same json. The file uploads will come across like this.
+
+`"FileUpload": {`
+            `"type": "array",`
+            `"items": {`
+                `"type": "object",`
+                `"properties": {`
+                    `"TrustedOriginalFileName": {`
+                        `"type": "string"`
+                    `},`
+                    `"Content": {`
+                        `"type": "string"`
+                    `},`
+                    `"UntrustedOriginalFileName": {`
+                        `"type": "string"`
+                    `},`
+                    `"KeyName": {`
+                        `"type": "string"`
+                    `}`
+                `},`
+                `"required": [`
+                    `"TrustedOriginalFileName",`
+                    `"Content",`
+                    `"UntrustedOriginalFileName",`
+                    `"KeyName"`
+                `]`
+            `}`
+        `}`
+
+We then need to initialize a few things before we deal with the actual files.
+
+
 
 ## Issues of note
 The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
