@@ -58,15 +58,19 @@ You can reorder the datalist columns by dragging and dropping. Sometimes it does
 ## Current developments
 * Empty Properties - Form - Flow - Data List - Emails (LIVE and actively used)
 
-* MAARS - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (developed in the back office) - Lee Woolfe
+* MAARS - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (LIVE and actively used) - Lee Woolfe/Someone else
 
-* Report a serious incident - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (developed in the back office) - Julia/Sarah B
+* Report a serious accident - Form - Flow - Data List - Teams Message - Emails - HTML to Folder (LIVE and actively used) - Julia/Sarah B
 
-* Report and issue - Form - Flow - Data List - Email (In ready for playback)
+* IAP (Stockport independent appeals panel) - (Ready for playback)
 
-* Add an other (Stockport Groups) - Form - Flow - Data List (In ready for playback)
 
-* IAP
+
+* Report an issue - Form - Flow - Data List - Email (In ready for playback to Kay/Laura) On hold until it's needed.
+
+* Add a group (Stockport Groups) - Form - Flow - Data List (In ready for playback) on hold until it's needed.
+
+*
 
 * Alleged Dog Attack
 
