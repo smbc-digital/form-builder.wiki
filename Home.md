@@ -11,6 +11,8 @@ Formbuilder uses a json file to render and process pages for a form
 * [Preview mode](https://github.com/smbc-digital/form-builder/wiki/Preview-Mode)
 * [Data structure](https://github.com/smbc-digital/form-builder/wiki/Preview-data-structure)
 
+### Tests
+* [Structure tests](https://github.com/smbc-digital/form-builder/wiki/Structure-tests)
 
 ### Contents
 * [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
