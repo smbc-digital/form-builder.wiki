@@ -6,7 +6,7 @@
 - In a separate terminal, run formbuilder with `dotnet run`
   - You can run formbuilder in IIS through Visual Studio, if you do you need to change the `baseUrl` value in `cypress.json`
 - Run `npm run start`. This should open a browser with the list of Cypress tests
-![test image size]<img src="./Cypress-structure-test-runner.jpg" width="50%" height="50%">
+![test image size]<img src="./Cypress-structure-test-runner.jpg" width="40%" height="40%">
 
 ## Adding a new structure test
 
