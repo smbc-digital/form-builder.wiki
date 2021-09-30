@@ -8,6 +8,7 @@
 - Run `npm run start`. This should open a browser with the list of Cypress tests
 
 <img src="./Cypress-structure-test-runner.jpg" width="40%" height="40%">
+
 - To run all the tests, click on `Run ** integration specs` in the upper right hand corner
 - Each test will run and show you pass/fail information
 
@@ -17,6 +18,7 @@
 - If your test returns a 500 when navigating to the form page, it's likely there is a Property missing from the form json or your BaseUrl Property does not match your test url
 
 <img src="./Cypress-structure-test-page-not-found.jpg" width="40%" height="40%">
+
 - The snapshot is different
   - Before you generate a new snapshot, make sure that the DOM structure change is expected behaviour
 
