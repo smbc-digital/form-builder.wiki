@@ -1,5 +1,10 @@
 # Structure tests
 
+## Table of contents
+- [How to run structure tests locally](#How-to-run-structure-tests-locally)
+- [Adding a new structure test](#Adding-a-new-structure-test)
+- [Updating a snapshot](#Updating-a-snapshot)
+
 ## How to run structure tests locally
 - `cd` into `tests/structure-tests`
 - Run `npm i` or `npm install`
