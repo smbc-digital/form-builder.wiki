@@ -136,7 +136,7 @@ Displayed the question `dateValue` with the full-date formatter
 
 ## MailTo
 
-**NOTE:** the email provided must include an @ sign. 
+**NOTE:** the email provided must include an @ sign. It does not validate the email in anyway. 
 
 MailTo allows you to display a mailto within a line or text with the correct html properties for target `_blank` and `noreferrer`.
 
