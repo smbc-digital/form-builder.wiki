@@ -40,6 +40,7 @@ You have the ability to specify a formatter for the value which is to be display
 |  Link |    {{LINK:www.stockport.gov.uk:Visit}}  |
 |  PaymentAmount |    {{PAYMENTAMOUNT}}  |
 |  CaseReference|    {{CASEREFERENCE}}  |
+|  MailTo|    {{MAILTO:john.smith@stockport.gov.uk}}  |
 
 
 ## Question
@@ -131,4 +132,20 @@ Displayed the question `dateValue` with the full-date formatter
         "Text": "your case reference is: {{QUESTION:dateValue:full-date}}"
     }
 },
+```
+
+## MailTo
+
+**NOTE:** the email provided must include an @ sign. 
+
+MailTo allows you to display a mailto within a line or text with the correct html properties for target `_blank` and `noreferrer`.
+
+
+```json
+{
+    "Type": "p",
+	"Properties": {
+	"Text": "Contact {{MAILTO:john.smith@stockport.gov.uk:homepage}} for more information"
+    }
+}
 ```
