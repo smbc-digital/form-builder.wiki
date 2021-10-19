@@ -145,7 +145,7 @@ MailTo allows you to display a mailto within a line or text with the correct htm
 {
     "Type": "p",
 	"Properties": {
-	"Text": "Contact {{MAILTO:john.smith@stockport.gov.uk:homepage}} for more information"
+	"Text": "Contact {{MAILTO:john.smith@stockport.gov.uk}} for more information"
     }
 }
 ```
