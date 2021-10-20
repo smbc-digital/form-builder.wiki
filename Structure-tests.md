@@ -31,8 +31,7 @@
 
 ## Adding a new structure test
 - Add your test json to the main `dsl` folder in formbuilder, and make sure it's prefixed with `ui-` so it doesn't get included in the git ignore
-- Create a new folder in the `integration` folder, and inside that create an `index.js` file and a `snapshot.js` file
-- In the `snapshot.js` file, add an empty object `{ }`
+- Create a new folder in the `integration` folder, and inside that create an `index.js` file
 - In the `index.js` file you write your tests
   - `describe` is the name of the group of tests, this should be the name of the Component being tested and the same as the name of the folder
   - `it` is the name of the test, this should be descriptive of the configuration or page of the Component being tested
@@ -42,5 +41,5 @@
 - Run the test and this should update the `snapshot.js` file with the current DOM
 
 ## Updating a snapshot
-- Once you are sure that a `snapshot.js` should be updated, remove the contents of the file and replace with an empty object `{ }`
+- Once you are sure that a `snapshot.js` should be updated, remove the corresponding snapshot test DOM from the base `snapshot.js`
 - Run the test and this should update the `snapshot.js` file with the new DOM
