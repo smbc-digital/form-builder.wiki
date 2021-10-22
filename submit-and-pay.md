@@ -22,6 +22,15 @@ In the current code base this is used when a call is made to invoke Civica Pay a
 
 The model passed to the callbackUrl provided is [PostPaymentUpdateRequest](https://github.com/smbc-digital/StockportGovUk.NetStandard.Models/blob/master/Models/FormBuilder/PostPaymentUpdateRequest.cs). Which contains the Reference passed into the payment provider and the status of the payment.
 
+```c#
+    public class PostPaymentUpdateRequest
+    {
+        public string Reference { get; set; }
+
+        public EPaymentStatus PaymentStatus { get; set; }
+    }
+```
+
 ## Example
 
 ```json
