@@ -20,6 +20,8 @@ A SubmitSlug consists of
 The callbackUrl property is used when third party systems are involved and logic has be performed on the receipt of a response from the third party system.
 In the current code base this is used when a call is made to invoke Civica Pay and the result outcome specifies whether the payment was successful or not. In this scenario we need the form to behave accordingly.
 
+The model passed to the callbackUrl provided is [PostPaymentUpdateRequest](https://github.com/smbc-digital/StockportGovUk.NetStandard.Models/blob/master/Models/FormBuilder/PostPaymentUpdateRequest.cs). Which contains the Reference passed into the payment provider and the status of the payment.
+
 ## Example
 
 ```json
