@@ -8,7 +8,7 @@ Document download allows the user of the form to download a document containing 
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId|    string |  ✔️ |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
+|  QuestionId|    string |  ✔️ |  ❌ |  Unique question id allowed characters are [a-zA-Z] only  |
 |  Text |    string |  ❌ |  Download {DocumentType} document |  Text describing the action the button performs  |
 |  DocumentType              |    string | ✔️ |  ❌ |  determines the type of document created  |
 
