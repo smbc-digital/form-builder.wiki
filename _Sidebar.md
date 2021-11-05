@@ -38,6 +38,7 @@
   - [Date Input](https://github.com/smbc-digital/form-builder/wiki/DateInput)
   - [Date Picker](https://github.com/smbc-digital/form-builder/wiki/DatePicker)
   - [Declaration](https://github.com/smbc-digital/form-builder/wiki/Declaration)
+  - [Document Download](https://github.com/smbc-digital/form-builder/wiki/Document-download)
   - [Document Upload](https://github.com/smbc-digital/form-builder/wiki/document-upload)
   - [File Upload](https://github.com/smbc-digital/form-builder/wiki/File-Upload)
   - [H1-H6](https://github.com/smbc-digital/form-builder/wiki/H1-H6)
