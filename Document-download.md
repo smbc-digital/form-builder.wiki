@@ -16,7 +16,7 @@ Document download allows the user of the form to download a document containing 
 ### DS Json for document download
 ```json
 {
-  "Type":"DocumentDownloadButton",
+  "Type":"DocumentDownload",
   "Properties":{
     "QuestionId": "docDownload",
     "DocumentType": "Txt"
