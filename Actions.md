@@ -223,6 +223,7 @@ To retrieve previous form answers, you need to add the 'Lookup' property follow 
 
 
 ## Example
+
 ```previous page json
 "PageActions": [
         {
