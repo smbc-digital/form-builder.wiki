@@ -17,7 +17,7 @@ These are configured within `FormActions`, if to be executed on successful submi
 * [Email](https://github.com/smbc-digital/form-builder/wiki/Actions#email)
 * [Validate](https://github.com/smbc-digital/form-builder/wiki/Actions#validate)
 * [Templated Email](https://github.com/smbc-digital/form-builder/wiki/Actions#templated-email)
-* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Actions#look-up)
+* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Actions#lookup)
 * [SMS](#) (coming soon...)
 
 # Retrieve External Data
