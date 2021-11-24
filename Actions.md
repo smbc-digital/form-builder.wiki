@@ -17,6 +17,7 @@ These are configured within `FormActions`, if to be executed on successful submi
 * [Email](https://github.com/smbc-digital/form-builder/wiki/Actions#email)
 * [Validate](https://github.com/smbc-digital/form-builder/wiki/Actions#validate)
 * [Templated Email](https://github.com/smbc-digital/form-builder/wiki/Actions#templated-email)
+* [Lookup](https://github.com/smbc-digital/form-builder/wiki/Actions#look-up)
 * [SMS](#) (coming soon...)
 
 # Retrieve External Data
@@ -208,3 +209,4 @@ To add case reference to Notify email template, you can specify the parameter na
     }
   ],
 ```
+# Lookup
