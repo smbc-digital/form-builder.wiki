@@ -4,6 +4,7 @@
   - [Email](https://github.com/smbc-digital/form-builder/wiki/Actions#email)
   - [Validate](https://github.com/smbc-digital/form-builder/wiki/Actions#validate)
   - [Templated email](https://github.com/smbc-digital/form-builder/wiki/Actions#templated-email)
+  - [Lookup](https://github.com/smbc-digital/form-builder/wiki/Actions#lookup)
 - [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
   - [Go to Page](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
