@@ -84,6 +84,11 @@ We add an : Apply to each which goes through the files attached.
 5) Increment variable - 1
 
 
+### Adding files as Sharepoint List attachments
+Same as above, but instead using an `Add attachment` sharepoint node
+
+This node has to go after the list creation as it references the list item id.
+
 
 ## Issues of note
 The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
