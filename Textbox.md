@@ -16,7 +16,11 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Regex                   |   string  | ❌  |  ❌ | The regex pattern for validating input |
 |  RegexValidationMessage  |   string  | ❌  | Check the {label} and try again | The validation message that appears if the input doesn't match the Regex pattern |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
-|  Numeric | bool | ❌ | false | Used to validate input as numeric |
+|  Numeric | bool | ❌ | false | Used to validate input as numeric (whole number) **NOTE**: Both Numeric and Decimal propety cannot be true at the same time |
+|  Decimal | bool | ❌ | false | Used to validate input as decimal **NOTE:** Both Decimal and Numeric propety cannot be true at the same time |
+|  DecimalPlaces | int | ❌ | 2 | Use with Decimal to determin how many decimal places are allowed, Defaults to 2 |
+|  DecimalPlacesValidationMessage | string | ❌ | ❌ | Custom validation message for if the entered value has more then the allowed decimal places |
+|  NotAnDecimalValidationMessage| string | ❌ | ❌ | Custom validation message for if the entered value is not a valid decimal |
 |  Max | string | ❌ | ❌ | Maximum integer value of input e.g. '25' |
 |  Min | string | ❌ | ❌ | Minimum integer value of input e.g. '0' |
 |  Email | bool | ❌ | false | Used to validate input as an email address (you don't need a separate Regex for email if this is true) |
