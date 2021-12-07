@@ -47,7 +47,7 @@ The example below would group `page-one`, `page-two` in one section and `page-th
 },
 ```
 
-*NOTE* - The links will always be styled as 'visited links' as they are links to form pages already visited during the user journey. 
+**NOTE** - The 'change' links will always be styled as 'visited links' as they are links to form pages already visited during the user journey. 
 ![summary-apples](https://user-images.githubusercontent.com/19569720/87683197-ae26c200-c778-11ea-9108-b128842d2dd6.png)
 
 ### DS Json for summary without editing:
