@@ -66,6 +66,18 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
   }
 ```
 
+### DS Json for decimal textbox :
+```json
+  {
+    "Type": "Textbox",
+    "Properties": {
+      "QuestionId": "howManyChildren",
+      "Label": "How Many Children",
+      "Decimal": true
+    }
+  }
+```
+
 
 ### DS Json for email textbox :
 ```json
