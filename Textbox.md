@@ -21,7 +21,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Decimal | bool | ❌ | false | Used to validate input as decimal **NOTE:** Both Decimal and Numeric propety cannot be true at the same time |
 |  DecimalPlaces | int | ❌ | 2 | Use with Decimal to determin how many decimal places are allowed, Defaults to 2 |
 |  DecimalPlacesValidationMessage | string | ❌ | ❌ | Custom validation message for if the entered value has more then the allowed decimal places |
-|  NotAnDecimalValidationMessage| string | ❌ | ❌ | Custom validation message for if the entered value is not a valid decimal |
+|  DecimalValidationMessage | string | ❌ | ❌ | Custom validation message for if the entered value is not a valid decimal |
 |  Max | string | ❌ | ❌ | Maximum integer value of input e.g. '25' |
 |  Min | string | ❌ | ❌ | Minimum integer value of input e.g. '0' |
 |  Email | bool | ❌ | false | Used to validate input as an email address (you don't need a separate Regex for email if this is true) |
