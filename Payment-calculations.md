@@ -3,6 +3,10 @@ Any form that processes a payment must have a payment configuration set up for e
 
 If CivicaServicePay is required, you must set a value for Settings.ServicePayReference **AND** Settings.ServicePayNarrative. You can use TagParsers for these, see the examples below.
 
+The Settings.AddressReference must match to a questionID on an Address element within the form.
+
+The
+
 ### Static payment amount
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the static amount in the payment-configuration. An example of this would be additional black bin.
 
@@ -12,7 +16,8 @@ Where a form only allows 1 item at a set cost to be ordered at a time, you can u
   "formName": [ "pay-using-config" ],
   "PaymentProvider": "CivicaPay",
   "settings": {
-    "accountReference": "123456",
+    "accountReference": "123456",,
+    "addressReference": "{{QUESTION:yourAddress}}",
     "servicePayReference": "{{CASEREFERENCE}}",
     "servicePayNarrative": "{{QUESTION:firstName}} {{QUESTION:lastName}}",
     "amount": "1.20",
@@ -32,6 +37,7 @@ Where a form allows 1 or more items to be ordered at a time, or where the cost i
   "PaymentProvider": "CivicaPay",
   "settings": {
     "accountReference": "123456",
+    "addressReference": "{{QUESTION:yourAddress}}",
     "servicePayReference": "{{QUESTION:existingCaseReference}}",
     "servicePayNarrative": "{{QUESTION:firstName}} {{QUESTION:lastName}}",
     "catalogueId": "F0",
