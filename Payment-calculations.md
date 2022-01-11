@@ -5,8 +5,6 @@ If CivicaServicePay is required, you must set a value for Settings.ServicePayRef
 
 The Settings.AddressReference must match to a questionID on an Address element within the form.
 
-The
-
 ### Static payment amount
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the static amount in the payment-configuration. An example of this would be additional black bin.
 
