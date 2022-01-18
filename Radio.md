@@ -11,8 +11,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
-|  Hint                    |     string  | ❌  |  ❌ | hint which appears above the options  |
-|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
+|  Warning                 |     string  | ❌  |  ❌ | Warning which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
@@ -116,6 +117,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "Label": "Do you like things?",
     "StrongLabel": true,
     "Hint": "Things like shoes, clothes, gardening tools, etc.",
+    "Warning": "This thing that you want to do, should be done with care",
     "IAG": "some iag displayed in inset text",
     "LegendAsH1": true,
     "Optional": true,
