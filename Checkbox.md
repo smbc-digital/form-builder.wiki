@@ -11,8 +11,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
-|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the options  |
-|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE: Do not use both Hint and IAG, use only one** |
+|  Warning                 |     string  | ❌  |  ❌ | Warning which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
+|  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  false |  |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
 | ExclusiveCheckboxValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when javascript in not enabled while using an  exclusive option. This is required when an option provided is exclusive |
@@ -115,6 +116,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "Properties": {
       "QuestionId": "whatHobbies",
       "Hint": "You can select more than one option",
+      "Warning": "Please read carefully",
       "StrongLabel": true,
       "LegendAsH1": true,
       "Label": "What are your hobbies?",
