@@ -25,6 +25,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 |  NoManualAddressDetailText |     string (Html.Raw) |  ❌  | ❌ | Content to be displayed in manual address Detail section. Telephone numbers should be in bold. **NOTE: This is handled as raw html** |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
+## Manual Address
+Further work needed to enable the manual address to work. At the moment the manual address is overridden for forms with Street element value. For forms that don't include the Street element that the 'DisableManualAddress' property need to set to 'True'
+
 ## Address examples
 
 ### DS Json for address:
