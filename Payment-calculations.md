@@ -3,7 +3,8 @@ Any form that processes a payment must have a payment configuration set up for e
 
 If CivicaServicePay is required, you must set a value for Settings.ServicePayReference **AND** Settings.ServicePayNarrative. You can use TagParsers for these, see the examples below.
 
-The Settings.AddressReference must match to a questionID on an Address element within the form, and isn't mandatory.
+**If** your form journey will hand off to **Civica**, why not use this customer address feature:
+The **Settings.AddressReference** must match to a questionID on an Address element within the form, _**but that element must currently have manual address disabled**_, this will allow the customer address details to be passed to Civica.
 
 ### Static payment amount
 Where a form only allows 1 item at a set cost to be ordered at a time, you can use the static amount in the payment-configuration. An example of this would be additional black bin.
