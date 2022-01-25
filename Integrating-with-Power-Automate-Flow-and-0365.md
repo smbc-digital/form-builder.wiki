@@ -90,6 +90,20 @@ Same as above, but instead using an `Add attachment` sharepoint node
 This node has to go after the list creation as it references the list item id.
 
 
+## Working with the `AddAnother` element
+The `AddAnother` element introduces dynamic data into the form answers. A soloution to this is to ignore the element when creating the initial data object list and appending the additional answers at the end.
+
+1) Create a int variable to keep track of the current AddAnother array index.
+2) Create a string variable to keep hold of the current AddAnother Object 
+3) Before the empty variables have been removed, create a for loop to iterate over the array
+4) Inside this loop:
+   * Set the string variable created in **(2** to a Json object e.g. {"Name": "John", "Age": 24}
+   * Convert the String variable to a JSON value using the `json()` function is expressions
+   * Add this value to the data objects array
+   * Increment the index variable
+
+This will append each object created in the AddAnother element to the end of the Html file. 
+
 ## Issues of note
 The flows can not contain any premium actions/steps such as create a row in excel or create a word document if it's being ran as a person who doesn't have the Premium account.
 
