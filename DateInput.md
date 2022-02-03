@@ -12,6 +12,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  false |  |
+|  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
 |  RestrictFutureDate      |     bool    | ❌  |  false | Prevents user from entering a date in the future  | 
 |  RestrictPastDate        |     bool    | ❌  |  false | Prevents user from entering a date in the past  |
 |  RestrictCurrentDate     |     bool    | ❌  |  false | Prevents user from entering todays date  |
