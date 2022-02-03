@@ -8,6 +8,7 @@
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  false |  |
+|  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not enter a time.|
 |  CustomValidationMessageAmPm |     bool    | ❌  | false |  Set a custom validation message for when user does not select am or pm. |
 |  ValidationMessageInvalidTime |     bool    | ❌  | false |  Set a custom validation message for when user does not enter a valid time |
