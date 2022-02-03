@@ -3,7 +3,11 @@
 
 ## Overview
 
-A condition is like equal to or greater than in normal programming languages. It compares a value of a form element to a value and returns true if a condition is met. If the condition or conditions defined in the behavior are true. The action defined in the behavior is carried out. The conditions are enumerated as follows
+A condition is like equal to or greater than in normal programming languages. It compares a value of a form element to a value and returns true if a condition is met. If the condition or conditions defined in the behavior are true, The action defined in the behavior is carried out. 
+
+Conditions can also be used within elements to dictate whether a component should be optional. Inside of an elements properties, you can create an OptionalIf object, that contains the questionId, conditionType and comparisonValue
+
+The conditions are enumerated as follows
 
 ```c#
 
