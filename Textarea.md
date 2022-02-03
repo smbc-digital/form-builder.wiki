@@ -14,6 +14,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  MaxLength  |  int | ❌ | 200 | The maximum length of the input value |
 |  Optional  |  bool | ❌ | false |  |
+|  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
 |  TargetMapping  |  string |  ❌ |  ❌ |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping)) |
 |  DisplayCharacterCount | bool | ❌ | false | Displays a countdown of the remaining characters available |
 | Spellcheck | bool | ❌ | true | Can be used to enable browser spellchecking (refer to [Govuk Design System](https://design-system.service.gov.uk/components/text-input/#how-and-when-to-spellcheck-a-user-s-input) for when to use this) |
