@@ -15,6 +15,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  true |  |
+|  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
 | CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when a user does not select an option |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
