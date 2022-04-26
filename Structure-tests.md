@@ -41,5 +41,5 @@
 - Run the test and this should update the `snapshot.js` file with the current DOM
 
 ## Updating a snapshot
-- Once you are sure that a `snapshot.js` should be updated, remove the corresponding snapshot test DOM from the base `snapshot.js`
+- Once you are sure that a `snapshot.js` should be updated, remove the key value pair (eg "1": "\n    <fieldset aria-describedby=...") from the corresponding snapshot test DOM in the base `snapshot.js`
 - Run the test and this should update the `snapshot.js` file with the new DOM
