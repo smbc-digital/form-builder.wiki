@@ -14,10 +14,10 @@
 {
   "Type": "link",
   "Properties": {
-  "Text": "Go to the homepage",
-  "Url": "https://www.stockport.gov.uk/",
-  "OpenInTab": true,
-  "ClassName": "govuk-button"
+    "Text": "Go to the homepage",
+    "Url": "https://www.stockport.gov.uk/",
+    "OpenInTab": true,
+    "ClassName": "govuk-button"
  }
 }
 ```
@@ -27,11 +27,11 @@
 {
   "Type": "link",
   "Properties": {
-  "Text": "Start now",
-  "Url": "https://www.stockport.gov.uk/",
-  "OpenInTab": true,
-  "ClassName": "govuk-button govuk-button--start",
-  "DisplayRightChevron": true
+    "Text": "Start now",
+    "Url": "https://www.stockport.gov.uk/",
+    "OpenInTab": true,
+    "ClassName": "govuk-button govuk-button--start",
+    "DisplayRightChevron": true
  }
 }
 ```
