@@ -19,6 +19,8 @@ Where a form only allows 1 item at a set cost to be ordered at a time, you can u
     "addressReference": "{{QUESTION:yourAddress}}",
     "servicePayReference": "{{CASEREFERENCE}}",
     "servicePayNarrative": "{{QUESTION:firstName}} {{QUESTION:lastName}}",
+    "name": "{{QUESTION:firstName}} {{QUESTION:lastName}}",
+    "email": "{{QUESTION:email}}",
     "amount": "1.20",
     "catalogueId": "F0",
     "description": "Pay using the config"
