@@ -33,6 +33,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 | Spellcheck | bool | ❌ | true | Can be used to enable browser spellchecking (refer to [Govuk Design System](https://design-system.service.gov.uk/components/text-input/#how-and-when-to-spellcheck-a-user-s-input) for when to use this) |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 |  Prefix |     string |  ❌  | ❌ | Supply a prefix to appear before the input |
+|  Suffix|     string |  ❌  | ❌ | Supply a suffix to appear after the input |
 
 ## Textbox examples
 
@@ -136,3 +137,15 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 ```
 
 ![image](https://user-images.githubusercontent.com/35955528/143269068-9d912f44-35d6-4826-8c61-3b25a1f839e8.png)
+
+### Textbox with prefix:
+```json
+  {
+    "Type": "Textbox",
+    "Properties": {
+      "QuestionId": "textBoxWithSuffix",
+      "Label": "Textbox with suffix",
+      "prefix": " cm<sup>2</sup?"
+    }
+  }
+```
