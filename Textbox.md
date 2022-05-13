@@ -149,3 +149,4 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     }
   }
 ```
+![image](https://user-images.githubusercontent.com/19569720/168253883-324c7233-6633-4ecb-a63f-b5dc9dd45795.png)
