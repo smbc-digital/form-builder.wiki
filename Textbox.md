@@ -138,14 +138,14 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 ![image](https://user-images.githubusercontent.com/35955528/143269068-9d912f44-35d6-4826-8c61-3b25a1f839e8.png)
 
-### Textbox with prefix:
+### Textbox with suffix:
 ```json
   {
     "Type": "Textbox",
     "Properties": {
       "QuestionId": "textBoxWithSuffix",
       "Label": "Textbox with suffix",
-      "prefix": " cm<sup>2</sup?"
+      "suffix": " cm<sup>2</sup>"
     }
   }
 ```
