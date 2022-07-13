@@ -15,6 +15,8 @@
         "SavePaymentAmount": true,
         "PaymentAmountTargetMapping": "PaymentAmount"
         "ReferencePrefix": "TEST-",
+        "ProcessPaymentCallbackResponse": true,
+        "CallbackFailureContactNumber": "0161 217 6017",
         "DocumentType": [],
         "BreadCrumbs": [],
         "FormActions": [],
@@ -59,6 +61,9 @@ Specify that the form should attempt to create a unique reference number and add
 
 # Payment Amount
 Setting `SavePaymentAmount` to `true` specifies that the payment amount should included in the list of answers submitted. **NOTE: If a form has a SubmitAndPay behaviour this will happen by default, the purpose of this is for internal forms used by staff where a payment amount is calculated but the payment itself is not handled by the form.** The default answer key for the payment amount is `PaymentAmount` but you can use `PaymentAmountTargetMapping` to override this to your own preferred key. 
+
+Post Payment Callback Handling
+Setting `ProcessPaymentCallbackResponse` to `true` will enforce the checking of a successful callback, redirecting the user to a failure page that will instruct them to call the number provided in `CallbackFailureContactNumber` quoting their case reference. If `ProcessPaymentCallbackResponse` is `true` then `CallbackFailureContactNumber` cannot be empty.
 
 # Breadcrumbs
 Add breadcrumbs for success page and endpoint pages which require them.
