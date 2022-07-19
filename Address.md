@@ -23,6 +23,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/Patterns/wiki
 |  LabelAsH1               |     bool    | ❌  | false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  DisableManualAddress    |     bool    |  ❌  | false | Used to disable manual address input in favour of a Detail element with IAG |
 |  NoManualAddressDetailText |     string (Html.Raw) |  ❌  | ❌ | Content to be displayed in manual address Detail section. Telephone numbers should be in bold. **NOTE: This is handled as raw html** |
+|  ValidatePostcode|     bool |  ❌  | true | Disable validation of the address control - this will allow non-standard zip or overseas postal codes |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 
 ## Manual Address
