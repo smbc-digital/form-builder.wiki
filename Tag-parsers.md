@@ -12,7 +12,11 @@ Tag parsers allow us to show a collected form data value on a page. This allows 
 ## TagParser Methods
 
 ### Parse
-Currently works with `Text` property for all TagParsers 
+Currently works with `Text` property for all TagParsers
+
+and
+
+`Text` property and `Hint` property for {{FORMANSWERS:answer}} and {{FORMDATA:answer}}
 
 and
 
