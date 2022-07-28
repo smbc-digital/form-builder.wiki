@@ -16,7 +16,7 @@ Currently works with `Text` property for all TagParsers
 
 and
 
-`Text` property and `Hint` property for {{FORMANSWERS:answer}} and {{FORMDATA:answer}}
+`Text` property and `Hint` property for {{QUESTION:answer}} and {{FORMDATA:answer}}
 
 and
 
