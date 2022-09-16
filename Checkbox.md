@@ -25,6 +25,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  ConditionalElementId     |     string  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
 |  OrderOptionsAlphabetically  |     Boolean| ❌  |  true     | Default ordering as alphabetical unless set to false (false will display options as input order)|
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
+| SelectExactly |        int |  ❌  | ❌ | The number of checkboxes that are required to be selected  |
 
 ## Checkbox examples
 ### DS Json for single checkbox on a page:
@@ -108,6 +109,66 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     "IsConditionalElement": true
   }
 }
+```
+
+### SelectExactly Example
+
+Exactly four checkboxes out of eight are required:
+
+```json
+{
+          "Type": "Checkbox",
+          "Properties": {
+            "Hint": "Select exactly four options",
+            "Label": "What are your hobbies?",
+            "CustomValidationMessage": "Select exactly four options",
+            "QuestionId": "optionalHobbies",
+            "LegendAsH1": true,
+            "Optional": false,
+            "SelectExactly": 4,
+            "Options": [
+              {
+                "Text": "Learn a foreign language",
+                "Value": "language",
+                "Hint": "Ie: Chinese, Russian, Romanian"
+              },
+              {
+                "Text": "Start writing a book",
+                "Value": "book"
+              },
+              {
+                "Text": "Take a photography course",
+                "Value": "photography"
+              },
+              {
+                "Text": "Make your own jewellery",
+                "Value": "jewellery"
+              },
+              {
+                "Text": "Bird Watching",
+                "Value": "bird watching"
+              },
+              {
+                "Text": "Cycling",
+                "Value": "cycling"
+              },
+              {
+                "Text": "Hill Walking",
+                "Value": "hill walking"
+              },
+              {
+                "Text": "Pottery Classes",
+                "Value": "pottery classes"
+              }
+            ]
+          }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "continue"
+          }
+        }
 ```
 
 ### All possible properties example:
