@@ -1,6 +1,7 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes) for styling information and reference images
 
 ## Related
+* [Options](https://github.com/smbc-digital/form-builder/wiki/Options)
 * [Using Lookups](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 * [Conditionally revealing content](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)
 
