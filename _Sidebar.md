@@ -4,7 +4,6 @@
   - [Email](https://github.com/smbc-digital/form-builder/wiki/Actions#email)
   - [Validate](https://github.com/smbc-digital/form-builder/wiki/Actions#validate)
   - [Templated email](https://github.com/smbc-digital/form-builder/wiki/Actions#templated-email)
-- [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
 - [Behaviours](https://github.com/smbc-digital/form-builder/wiki/Behaviours)
   - [Go to Page](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
   - [Go to External Page](https://github.com/smbc-digital/form-builder/wiki/external-page)
@@ -67,6 +66,9 @@
   - [Time Window](https://github.com/smbc-digital/form-builder/wiki/TimeWindow)
 - [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
 - [File uploads](https://github.com/smbc-digital/form-builder/wiki/File-uploads)
+- [Form Schema]
+  - [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
+  - [Integrity Checks](https://github.com/smbc-digital/form-builder/wiki/Integrity-Checks)
 - [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
 - [Inbound Values](https://github.com/smbc-digital/form-builder/wiki/InboundValues)
 - [Integrating with PowerAutomate/0365](https://github.com/smbc-digital/form-builder/wiki/Integrating-with-Power-Automate-Flow-and-0365)
