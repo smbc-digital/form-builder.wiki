@@ -9,7 +9,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
+|  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed characters are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Warning                 |     string  | ❌  |  ❌ | Warning which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
