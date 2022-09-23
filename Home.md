@@ -25,7 +25,6 @@ Formbuilder uses a json file to render and process pages for a form
 * [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
 * [Conditionally revealing content](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)
 * [Custom validation](https://github.com/smbc-digital/form-builder/wiki/Custom-validation)
-* [Dynamic lookups](https://github.com/smbc-digital/form-builder/wiki/Dynamic-Lookup)
 * [Elements](https://github.com/smbc-digital/form-builder/wiki/Elements)
 * [EnabledFor](https://github.com/smbc-digital/form-builder/wiki/EnabledFor)
 * [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
