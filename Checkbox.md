@@ -1,8 +1,7 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Checkboxes) for styling information and reference images
 
 ## Related
-* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Reusable-Lookup/)
-* [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+* [Using Lookups](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 * [Conditionally revealing content](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)
 
 ## DSL properties
@@ -12,11 +11,11 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
 |  Label                   |     string  | ✔️  |  ❌ | Label associated with the search term  |
 |  Warning                 |     string  | ❌  |  ❌ | Warning which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG |
-|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
+|  Hint                    |     string  | ❌  |  ❌ | Hint which appears above the input. If using Dynamic Lookup & Select Exactly, the Hint will be populated for you **NOTE:** Only use ***one*** of Warning, Hint or IAG  |
 |  IAG                     |     string  | ❌  |  ❌ | Inset text to appear below the Label. **NOTE:** Only use ***one*** of Warning, Hint or IAG |
 |  Optional                |     bool    | ❌  |  false |  |
 |  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
-| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there |
+| CustomValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when user does not select an option. There is automatic validation there.  If using Dynamic Lookup & Select Exactly, the Custom Validation Message will be populated for you |
 | ExclusiveCheckboxValidationMessage  |     string  | ❌  |    ❌    | Set a custom validation message for when javascript in not enabled while using an  exclusive option. This is required when an option provided is exclusive |
 |  TargetMapping           |     string  | ❌  | ❌ | Used for custom object mapping when creating submit data |
 |  StrongLabel             |     bool    | ❌  | true  | Labels associated to inputs are strong |
