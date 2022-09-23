@@ -1,4 +1,4 @@
-## Lookup options
+## Options
 
 Options for checkbox, select or radio are defined as stated below.
 
