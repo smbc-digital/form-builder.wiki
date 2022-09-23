@@ -3,8 +3,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 ## DSL properties
 
 ## Related
-* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
-* [Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup-Options)
+* [Options](https://github.com/smbc-digital/form-builder/wiki/Options)
+* [Using Lookups](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 
 
 |  Property | Type  | Required  | Default Value  | Description  |
