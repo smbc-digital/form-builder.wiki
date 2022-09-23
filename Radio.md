@@ -21,6 +21,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  StrongLabel             |     bool    | ❌  | true | Labels associated to inputs are strong |
 |  LegendAsH1               |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  Options                 |     object  | ✔️  |  ❌   | Select options |
+|  AllowSingleOption       |     bool  | ❌ |  false   | Allows the Radio element to have a single option (Should only be used with dynamic lookup or answer lookup, and only when approved) |
 |  ConditionalElementId     |     string  | ❌  |  ❌   | Display the element with this id only when option is checked [More info](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)|
 |  OrderOptionsAlphabetically  |     Boolean| ❌  |  true     | Default ordering as alphabetical unless set to false (false will display options as input order)|
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
