@@ -1,7 +1,7 @@
 Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki/Radio-button) for styling information and reference images
 
 ## Related
-* [Reusable Lookup Options](https://github.com/smbc-digital/form-builder/wiki/Lookup/)
+* [Using Lookups](https://github.com/smbc-digital/form-builder/wiki/Lookup)
 * [Options](https://github.com/smbc-digital/form-builder/wiki/Options)
 * [Conditionally revealing content](https://github.com/smbc-digital/form-builder/wiki/Conditionally-revealing-content)
 
