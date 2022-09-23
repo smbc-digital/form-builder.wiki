@@ -17,7 +17,7 @@ If a new component or element is being added to the DSL that contains rules cust
 You can create an Integrity Check for the whole form if required, perhaps when corresponding/dependent elements are on different pages. Or if it's just a specific behaviour, or just need to validate a stand-a-lone element.
 
 1) IFormSchemaIntegrityCheck -> Form wide validation
-2) IBehaviourSchemaIntegrityCheck -> For validating a new beahviour of a page
+2) IBehaviourSchemaIntegrityCheck -> For validating a new behaviour of a page
 3) IElementSchemaIntegrityCheck -> For validating just the element
 
 To create a new Integrity check you must implement the `I{Form/Behaviour/Element}SchemaIntegrityCheck.Validate` methods. 
