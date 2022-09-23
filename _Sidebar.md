@@ -66,7 +66,7 @@
   - [Time Window](https://github.com/smbc-digital/form-builder/wiki/TimeWindow)
 - [Feedback form](https://github.com/smbc-digital/form-builder/wiki/Feedback-form)
 - [File uploads](https://github.com/smbc-digital/form-builder/wiki/File-uploads)
-- [Form Schema]
+- Form Schema
   - [Base JSON](https://github.com/smbc-digital/form-builder/wiki/Base-JSON-Structure)
   - [Integrity Checks](https://github.com/smbc-digital/form-builder/wiki/Integrity-Checks)
 - [Header](https://github.com/smbc-digital/form-builder/wiki/Header)
