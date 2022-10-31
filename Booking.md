@@ -77,6 +77,8 @@ Example no-appointment-available json
 |  CustomerAddressId|     string  | ❌  |  ❌ | The QuestionId of the element capturing the customer address to be used for the booking. If not provided, no address will be populated in the booking |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 |  AutoConfirm| bool | ❌ | false | Enable form builder to confirm a booking |
+|  LimitNextAvailableByDays| int | ❌ | 0 | Delay the first available appointment by x days |
+|  LimitNextAvailableFromDate| string | ❌ | ❌ | The date from which to add the LimitNextAvailableByDays value, can be a hard coded string date or a reference to an earlier question using Tag Parser. **Note: if the date question is optional or only on certain journeys, you will need a separate booking page** |
 ## Booking examples
 
 ###  Json for booking (Date only):
