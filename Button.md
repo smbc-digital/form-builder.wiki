@@ -4,7 +4,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
-|  ButtonId              |    string   | ✔️  |  ❌ |  Unique button id |
+|  ButtonId              |    string   | ✔️  |  ❌ |  Button id that is unique to the page (For Continue buttons, use the buttonId 'continue' |
 |  Text                  |     string  | ❌  |  Continue/ Submit - for SubmitForm behaviour | Text describing the action the button performs  |
 |  ClassName             |     string  | ❌  |  govuk-button | Adds class to the button, ie: govuk-button--secondary  |
 |  Disabled              |     bool  | ❌  |  false | Disables the button  |
