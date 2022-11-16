@@ -20,7 +20,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
     {
       "Type": "Button",
       "Properties": {
-        "ButtonId": "nextStep"
+        "ButtonId": "continue"
       }
     }
   ]
