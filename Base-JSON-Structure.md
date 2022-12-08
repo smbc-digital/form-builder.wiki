@@ -6,6 +6,7 @@
         "BaseURL": "",
         "StartPageUrl": "",
         "FirstPageSlug": "",
+        "Embeddable": true,
         "FeedbackForm": "https://stockportcouncil.typeform.com/to/yzIJEe",
         "FeedbackPhase": "alpha",
         "EnvironmentAvailabilities": [],
@@ -36,6 +37,9 @@ The IAG start page for the form
 
 # FirstPageSlug
 The first `PageSlug` the users will visit
+
+# Embeddable
+Setting `Embeddable` to `true` will remove the header and footer from the form along with some other minor styling changes. It is set to false as standard, so is only required if being set to 'true'
 
 # FeedbackForm/FeedbackPhase
 `FeedbackForm` if present will be used at the top of the form to link users to, a feedback to capture feedback on the new form, if present the `FeedbackPhase` is also required, this will be used to communicate to the user this form is still in a testing phase(usually "alpha" or "beta")
