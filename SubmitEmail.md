@@ -5,7 +5,7 @@ SubmitForm subits a form to a web service
 
 The syntax is:
 
-- BehaviourType: "SubmitForm"
+- BehaviourType: "SubmitEmail"
 - conditions: List<conditions>
 - SubmitSlugs: List<SubmitSlug>
 
@@ -30,26 +30,26 @@ The below behaviour submits a form to
             {
               "Environment": "local",
               "URL": "https://localhost:44379/api/v1/Home",
-              "AuthToken": "accidentsandincidentsToken"
+              "AuthToken": "localhostToken"
             },
             {
               "Environment": "Int",
-              "URL": "https://int-submiturl/accidentsandincidentsservice/api/v1/Home",
+              "URL": "https://int-form-builder-url/api/v1/Home",
               "AuthToken": "int-authtoken"
             },
             {
               "Environment": "QA",
-              "URL": "https://qa-submiturl/accidentsandincidentsservice/api/v1/Home",
+              "URL": "https://qa-form-builder-url/api/v1/Home",
               "AuthToken": "qa-authtoken"
             },
             {
               "Environment": "Stage",
-              "URL": "https://stage-submiturl/accidentsandincidentsservice/api/v1/Home",
+              "URL": "https://stage-form-builder-url/api/v1/Home",
               "AuthToken": "stage-authtoken"
             },
             {
               "Environment": "Prod",
-              "URL": "https://prod-submiturl/accidentsandincidentsservice/api/v1/Home",
+              "URL": "https://prod-form-builder-url/api/v1/Home",
               "AuthToken": "prod-authtoken"
             }
           ]
