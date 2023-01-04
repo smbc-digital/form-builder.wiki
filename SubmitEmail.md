@@ -1,7 +1,7 @@
-# Submit form
+# Submit Email
 
 ## Overview
-SubmitForm subits a form to a web service
+SubmitEmail submits a form to an email address
 
 The syntax is:
 
@@ -55,4 +55,18 @@ The below behaviour submits a form to
           ]
         }
       ]
+```
+
+## Setting up the email address
+
+The email to and subject is set up in the emailconfigutation.json in the email-config folder in the dsl folder
+
+```json
+
+  {
+    "formName": [ "form-name" ],
+    "to": [ "email adress 1" ],
+    "subject": "Subject"
+  }
+]
 ```
