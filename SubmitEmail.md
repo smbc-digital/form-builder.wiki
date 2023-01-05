@@ -65,7 +65,7 @@ The email to and subject is set up in the emailconfigutation.json in the email-c
 
   {
     "formName": [ "form-name-1", "form-name-2" ],
-    "to": [ "emailaddress1@domain", ""emailaddress2@domain"],
+    "to": [ "emailaddress1@domain", "emailaddress2@domain"],
     "subject": "Subject"
   }
 ]
