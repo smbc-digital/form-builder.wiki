@@ -23,14 +23,15 @@ The below behaviour submits a form to
 
 ## Setting up the email address
 
-The email to and subject is set up in the emailconfigutation.[environment].json in the email-config folder in the dsl folder.
+The email to and subject is set up in the emailconfigutation.[environment].json in the email-config folder in the dsl folder. You can attach a PDF of the answers as well if you set `attachPdf` to `true`
 
 ```json
 [
   {
     "formName": [ "form-name-1", "form-name-2" ],
     "recipient": [ "emailaddress1@domain", "emailaddress2@domain"],
-    "subject": "Subject"
+    "subject": "Subject",
+    "attachPdf": true
   }
 ]
 ```
