@@ -1,7 +1,7 @@
-# Submit Email
+# Submit and Email
 
 ## Overview
-SubmitEmail submits a form to an email address
+SubmitAndEmail submits a form where the only required action is to send an email
 
 The syntax is:
 
