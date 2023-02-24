@@ -10,7 +10,7 @@
   - [Submit and pay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
   - [Submit and redirect](https://github.com/smbc-digital/form-builder/wiki/SubmitAndRedirect)
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
-  - [Submit email](https://github.com/smbc-digital/form-builder/wiki/SubmitEmail)
+  - [Submit and email](https://github.com/smbc-digital/form-builder/wiki/SubmitEmail)
 - [Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 - [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
   - String Conditions
