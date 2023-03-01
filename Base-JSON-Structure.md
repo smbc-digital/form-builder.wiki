@@ -11,6 +11,7 @@
         "FeedbackPhase": "alpha",
         "FormAccessKey": "AUniqueKey",
         "FormAccessKeyName": "QueryStringParameterName",
+        "FormAccessReferrers": [ "https://www.example-url.com" ],
         "EnvironmentAvailabilities": [],
         "DocumentDownload": true,
         "GenerateReferenceNumber": true,
@@ -46,11 +47,17 @@ Setting `Embeddable` to `true` will remove the header and footer from the form a
 # FeedbackForm/FeedbackPhase
 `FeedbackForm` if present will be used at the top of the form to link users to, a feedback to capture feedback on the new form, if present the `FeedbackPhase` is also required, this will be used to communicate to the user this form is still in a testing phase(usually "alpha" or "beta")
 
-# Key/KeyName
+# FormAccessKey/FormAccessKeyName
 Basic protection can be added to forms to prevent them from being accidentally discovered or completed. This feature could be used to enable forms for a limited specific audience. Both a key and a key name must be provided to enable this feature.
 
-`Key` the secret that needs to be provided in order for the form to be accessible
-`KeyName` the query string value the form builder should look at in order to find the key
+`FormAccessKey` the secret that needs to be provided in order for the form to be accessible
+`FormAccessKeyName` the query string value the form builder should look at in order to find the key
+
+# FormAccessReferrers
+Basic protection can be added to to enable a form to be only available when specific referrers are passed in the request referrer header.
+
+`FormAccessReferrers` An array of allowed referrer urls
+
 
 # EnvironmentAvailabilities
 Add basic availability to the form, by default forms are enabled, when developing forms it is recommended to disable the form within stage and production.
