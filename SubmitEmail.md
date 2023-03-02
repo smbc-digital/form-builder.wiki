@@ -32,7 +32,7 @@ The email to and subject is set up in the emailconfigutation.[environment].json 
     "recipient": [ "emailaddress1@domain", "emailaddress2@domain"],
     "sender": "Set to noreply@stockport.gov.uk by default"
     "subject": "Subject",
-    "body": "Optional, if left empty the body of the email will be populated by the form answers'
+    "body": "Optional, if left empty the body of the email will be populated by the form answers",
     "attachPdf": true
   }
 ]
