@@ -1,4 +1,4 @@
-Use the add another component to let users add multiple items of the same thing. For example adding first name and last name of multiple people.
+Use the add another component to let users add multiple items of the same thing. For example adding first name and last name of multiple people. Set `SetAutofocus` property on the `Elements > Properties`, so when a new element is added the focus moves to the new element.
 
 ## DSL properties
 
@@ -50,6 +50,7 @@ Use the add another component to let users add multiple items of the same thing.
               {
                 "Type": "DateInput",
                 "Properties": {
+                  "SetAutofocus": true,
                   "QuestionId": "dateOfBirth",
                   "Label": "Date of birth",
                   "Hint": "For example, 21 07 1998",
