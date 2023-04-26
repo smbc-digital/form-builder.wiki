@@ -37,6 +37,7 @@ Use the add another component to let users add multiple items of the same thing.
                 "ElementRef": "firstname",
                 "Type": "Reusable",
                 "Properties": {
+                  "SetAutofocus": true,
                   "QuestionId": "firstName"
                 }
               },
@@ -50,7 +51,6 @@ Use the add another component to let users add multiple items of the same thing.
               {
                 "Type": "DateInput",
                 "Properties": {
-                  "SetAutofocus": true,
                   "QuestionId": "dateOfBirth",
                   "Label": "Date of birth",
                   "Hint": "For example, 21 07 1998",
