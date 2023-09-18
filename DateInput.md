@@ -33,6 +33,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 |  OutsideRange|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' to allow user to input date after that date range from current date |
 |  WithinRange|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' to allow user to input date within that date range from current date|
+|  IsFutureDateAfterRelative|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' e.g. "2-d" would restrict a user entering a date that is within 2 days of the current date going forward. |
 
 ## Date input examples
 
@@ -56,7 +57,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "IsDateAfter": "anOtherQuestion",
             "IsDateBeforeAbsolute": "01/01/2020",
             "IsDateAfterValidationMessage": "Please make sure that the provided date is before the date passport was issued",
-            "IsDateEqualityAllowed": true 
+            "IsDateEqualityAllowed": true,
+            "IsFutureDateAfterRelative":"2-d",
+            "ValidationMessageIsFutureDateAfterRelative":"Date is too soon"
         }
     }
 ```
