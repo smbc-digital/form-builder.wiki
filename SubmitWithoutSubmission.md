@@ -7,6 +7,7 @@ The syntax is:
 
 - BehaviourType: "SubmitWithoutSubmission"
 - conditions: List<conditions>
+
 **NOTE - You must use GenerateReferenceNumber and the associated properties in the Schema, refer to the [Generating Reference Numbers page](https://github.com/smbc-digital/form-builder/wiki/add-reference-numbers) for details.**
 
 ## Example
