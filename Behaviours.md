@@ -3,8 +3,10 @@
 - [GoToPage](https://github.com/smbc-digital/form-builder/wiki/go-to-page)
 - [GoToExternalPage](https://github.com/smbc-digital/form-builder/wiki/external-page)
 - [SubmitAndPay](https://github.com/smbc-digital/form-builder/wiki/submit-and-pay)
+- [SubmitAndRedirect](https://github.com/smbc-digital/form-builder/wiki/submitAndRedirect)
 - [SubmitForm](https://github.com/smbc-digital/form-builder/wiki/submit-form)
-- [SubmitEmail](https://github.com/smbc-digital/form-builder/wiki/submit-email)
+- [SubmitAndEmail](https://github.com/smbc-digital/form-builder/wiki/submit-email)
+- [SubmitWithoutSubmission](https://github.com/smbc-digital/form-builder/wiki/submit-without-submission)
 
 # Overview 
 
@@ -34,7 +36,8 @@ namespace form_builder.Enum
         GoToExternalPage,
         SubmitAndPay,
         SubmitAndRedirect,
-        SubmitEmail
+        SubmitAndEmail,
+        SubmitWithoutSubmission
     }
 }
 ```
