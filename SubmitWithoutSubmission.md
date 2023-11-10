@@ -12,13 +12,55 @@ The syntax is:
 
 ## Example
 
-The below behaviour submits a form using SubmitWithoutSubmission 
+The below json is a shortened version of a form with a Booking that submits a form using SubmitWithoutSubmission 
 ```json
- "Behaviours": [
+{
+  "FormName": "Book an Independent Mobility Assessment",
+  "FirstPageSlug": "booking",
+  "GenerateReferenceNumber": true,
+  "GeneratedReferenceNumberMapping": "Reference",
+  "ReferencePrefix": "test",
+  "Pages": [
+    {
+      "Title": "Booking",
+      "PageSlug": "booking",
+      "HideTitle": true,
+      "Elements": [
+        {
+          "Type": "Booking",
+          "Properties": {
+            "QuestionId": "booking",
+            "Label": "Select a date and time",
+            "LabelAsH1": true,
+            "BookingProvider": "SMBC",
+            "CustomValidationMessage": "You must select a date and time",
+            "CustomerAddressId": "address",
+            "AutoConfirm": true,
+            "CheckYourBooking": true,
+            "SearchPeriod": 40,
+            "AppointmentTypes": [
+              {
+                "Environment": "local",
+                "AppointmentId": "a-guid"
+              }
+            ]
+          }
+        },
+        {
+          "Type": "Button",
+          "Properties": {
+            "ButtonId": "continue"
+          }
+        }
+      ],
+      "Behaviours": [
         {
           "conditions": [],
           "behaviourType": "SubmitWithoutSubmission",
           "pageSlug": "success"
         }
       ]
+    } 
+  ]
+}
 ```
