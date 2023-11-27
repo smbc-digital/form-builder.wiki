@@ -60,7 +60,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
             "IsDateBeforeAbsolute": "01/01/2020",
             "IsDateAfterValidationMessage": "Please make sure that the provided date is before the date passport was issued",
             "IsDateEqualityAllowed": true,
-            "IsFutureDateAfterRelative":"2-d",
+            "IsFutureDateAfterRelative":"2-d-ex",
             "ValidationMessageIsFutureDateAfterRelative":"Date is too soon"
         }
     }
