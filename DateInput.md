@@ -33,9 +33,9 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 |  OutsideRange|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' to allow user to input date after that date range from current date |
 |  WithinRange|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' to allow user to input date within that date range from current date|
-|  IsFutureDateAfterRelative |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' e.g. "2-d" would restrict a user entering a date that is within 2 days of the current date going forward. Including the current date  |
-|  IsFutureDateBeforeRelative|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' e.g. "2-d" would restrict a user entering a date that is after 2 days of the current date going forward. Including the current date.  |
-|  IsPastDateBeforeRelative  |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' e.g. "2-d" would restrict a user entering a date that is after 2 days of the current date going backwards. Including the current date.  |
+|  IsFutureDateAfterRelative |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is within 2 days of the current date going forward. Including the current date  |
+|  IsFutureDateBeforeRelative|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is after 2 days of the current date going forward. Including the current date.  |
+|  IsPastDateBeforeRelative  |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y'  followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is within 2 days of the current date going backwards. Including the current date.  |
 
 ## Date input examples
 
