@@ -6,7 +6,7 @@
 - [SubmitAndRedirect](https://github.com/smbc-digital/form-builder/wiki/submitAndRedirect)
 - [SubmitForm](https://github.com/smbc-digital/form-builder/wiki/submit-form)
 - [SubmitAndEmail](https://github.com/smbc-digital/form-builder/wiki/submit-email)
-- [SubmitWithoutSubmission](https://github.com/smbc-digital/form-builder/wiki/submit-without-submission)
+- [SubmitWithoutSubmission](https://github.com/smbc-digital/form-builder/wiki/submitWithoutSubmission)
 
 # Overview 
 
