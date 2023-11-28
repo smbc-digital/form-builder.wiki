@@ -19,7 +19,7 @@ The below json is a shortened version of a form with a Booking that submits a fo
   "FirstPageSlug": "booking",
   "GenerateReferenceNumber": true,
   "GeneratedReferenceNumberMapping": "Reference",
-  "ReferencePrefix": "test",
+  "ReferencePrefix": "test-",
   "Pages": [
     {
       "Title": "Booking",
