@@ -11,6 +11,7 @@
   - [Submit and redirect](https://github.com/smbc-digital/form-builder/wiki/SubmitAndRedirect)
   - [Submit form](https://github.com/smbc-digital/form-builder/wiki/submit-form)
   - [Submit and email](https://github.com/smbc-digital/form-builder/wiki/SubmitEmail)
+  - [Submit without submission](https://github.com/smbc-digital/form-builder/wiki/submitWithoutSubmission)
 - [Breadcrumbs](https://github.com/smbc-digital/form-builder/wiki/Breadcrumbs)
 - [Conditions](https://github.com/smbc-digital/form-builder/wiki/Conditions)
   - String Conditions
