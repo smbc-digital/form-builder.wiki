@@ -88,7 +88,9 @@ Further work needed to enable the manual address to work. At the moment the manu
             "AddressManualHint":"Enter your address line 1, line 2, and postcode",
             "Optional": true,
             "DisableManualAddress": true,
-            "NoManualAddressDetailText": "If you cannot find your address in the list please call <b>0161 217 6111</b> to report the flood"
+            "NoManualAddressDetailText": "If you cannot find your address in the list please call <b>0161 217 6111</b> to report the flood",
+            "AddressManualLineMaxLength": 150,
+            "AddressManualPostcodeMaxLength": 20,
           }
         },
         {
