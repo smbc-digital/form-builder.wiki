@@ -8,6 +8,8 @@ The syntax is:
 - BehaviourType: "SubmitAndEmail"
 - conditions: List<conditions>
 
+Element labels displayed within the email can be modified using the 'SummaryLabel' property.
+
 ## Example
 
 The below behaviour submits a form to 
