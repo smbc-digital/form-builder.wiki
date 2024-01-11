@@ -36,6 +36,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  IsFutureDateAfterRelative |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is within 2 days of the current date going forward. Including the current date  |
 |  IsFutureDateBeforeRelative|     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y' followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is after 2 days of the current date going forward. Including the current date.  |
 |  IsPastDateBeforeRelative  |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y'  followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is within 2 days of the current date going backwards. Including the current date.  |
+|  IsPastDateAfterRelative  |     string |  ❌  | ❌ | Set x days/ months / years follow by '-d' or '-m' or '-y'  followed by 'ex' or 'in' depending of if the date needs to be inclusive or exclusive. e.g. "2-d-ex" would restrict a user entering a date that is older than 2 days of the current date going backwards. Including the current date.  |
 
 ## Date input examples
 
