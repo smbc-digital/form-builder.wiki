@@ -16,6 +16,8 @@ Current allowed values which can be overridden are:
 * CustomValidationMessage
 * TargetMapping
 * MaxLength
+* SummaryLabel  (can be used in summary page and in submitandemail creation)
+* SetAutofocus  
 
 # Properties
 
