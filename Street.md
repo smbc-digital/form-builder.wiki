@@ -19,6 +19,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  MaxLength               |     int     | ❌  | 200   |  |
 |  LabelAsH1               |     bool    | ❌  | false | Display the inputs label as a h1 and not a label (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
+| StreetMissingText | string | ❌ | ❌ | Shows hint text to the user when they are unable to find their street in the returned list |
 
 ## Validation
 The street search query must only contain characters a to z and spaces to be valid.
@@ -72,7 +73,8 @@ The street search query must only contain characters a to z and spaces to be val
             "Optional": true,
             "CustomValidationMessage": "Custom street validation message",
             "SelectCustomValidationMessage": "Custom street select validation message",
-            "TargetMapping": "customer.street"
+            "TargetMapping": "customer.street",
+            "StreetMissingText": "This is shown when user can't find their street"
           }
         }
       ]
