@@ -21,6 +21,8 @@
         "ReferencePrefix": "TEST-",
         "ProcessPaymentCallbackResponse": true,
         "CallbackFailureContactNumber": "0161 217 6017",
+        "PaymentIssueButtonUrl": "https://www.stockrm.org",
+        "PaymentIssueButtonLabel": "Go to the Stockroom homepage",
         "DocumentType": [],
         "BreadCrumbs": [],
         "FormActions": [],
@@ -83,6 +85,9 @@ Setting `SavePaymentAmount` to `true` specifies that the payment amount should i
 
 # Post Payment Callback Handling
 Setting `ProcessPaymentCallbackResponse` to `true` will enforce the checking of a successful callback, redirecting the user to a failure page that will instruct them to call the number provided in `CallbackFailureContactNumber` quoting their case reference. If `ProcessPaymentCallbackResponse` is `true` then `CallbackFailureContactNumber` cannot be empty.
+
+# Payment Issue
+The two properties `PaymentIssueButtonUrl` and `PaymentIssueButtonLabel` have default values of `https://www.stockport.gov.uk` and `Go to the homepage`, but can be overridden if required (for example for a Stockroom form). The button appears on the three views `Declined`, `Failure`, and `CallbackFailure`.
 
 # Breadcrumbs
 Add breadcrumbs for success page and endpoint pages which require them.
