@@ -45,7 +45,7 @@ In the example below, using a static comparison date of 01/09/2025, a testDate o
      "conditionType": "isBefore",
      "questionID": "testDate",
      "comparisonValue": "0",
-     "comparisonDate": "today",
+     "comparisonDate": "01/09/2025",
      "unit": "day"
 }
 ```
