@@ -15,6 +15,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  OptionalIf              |  [Condition](https://github.com/smbc-digital/form-builder/wiki/Conditions)  | ❌  |  ❌ | A condition that can be used to determine if the element is optional by comparing it to an earlier answer |
 |  CustomValidationMessage |   string  | ❌  |  ❌ | Set a custom validation message for when user doesn't enter a date |
 |  MaxLength               |   int  | ❌  |  200  | The maximum length of the input value |
+|  MinLength               |   int  | ❌  |  ❌  | The minimum length of the input value - cannot be used on optional, numeric or decimal textboxes |
 |  Regex                   |   string  | ❌  |  ❌ | The regex pattern for validating input |
 |  RegexValidationMessage  |   string  | ❌  | Check the {label} and try again | The validation message that appears if the input doesn't match the Regex pattern |
 |  TargetMapping | string | ❌ | ❌ | Used for custom object mapping when creating submit data ([more info about target mapping](https://github.com/smbc-digital/form-builder/wiki/Target-mapping))
