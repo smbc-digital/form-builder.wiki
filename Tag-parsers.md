@@ -48,7 +48,9 @@ You have the ability to specify a formatter for the value which is to be display
 
 
 ## Question
-Question allow you to display any answer to a question which has been asked within the form
+Question allow you to display any answer to a question which has been asked within the form.
+
+This can be utilised in the LeadingParagraph property of success pages.
 
 ```json
 {
