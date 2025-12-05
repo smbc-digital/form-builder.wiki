@@ -5,7 +5,7 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  Property | Type  | Required  | Default Value  | Description  |
 |--------------------------|-------|-----------|----------------|--------------|
 |  QuestionId              |    string   | ✔️  |  ❌ |  Unique question id allowed charatcers are [a-zA-Z] only  |
-|  Label                   |     string  | ✔️  |  ❌ | Label associated with the question  |
+|  Label                   |     string  | ✔️  |  ❌ | Label associated with the question. **NOTE:** If you are using a prefix and/or suffix, make sure the question is clear about the type of value expected  |
 |  StrongLabel             |     bool    | ❌  |  true | Display label strongly  |
 |  LabelAsH1               |     bool    | ❌  |  false | Display Label as h1 not a label (if this is set to true, HideTitle in the Page properties should also be set to true)|
 |  Warning                 |     string  | ❌  |  ❌ | Warning which appears above the input **NOTE:** Only use ***one*** of Warning, Hint or IAG |
@@ -35,6 +35,8 @@ Refer to [Stockport Design System](https://github.com/smbc-digital/stockportgov-
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
 |  Prefix |     string |  ❌  | ❌ | Supply a prefix to appear before the input |
 |  Suffix|     string |  ❌  | ❌ | Supply a suffix to appear after the input |
+|  PrefixAriaLabel |     string |  ❌  | ❌ | Supply a value for a prefix to be read by a screen reader |
+|  SuffixAriaLabel|     string |  ❌  | ❌ | Supply a value for suffix to be read by a screen reader |
 
 ## Textbox examples
 
