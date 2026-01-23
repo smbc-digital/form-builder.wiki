@@ -55,8 +55,8 @@ You have the ability to specify a formatter for the value which is to be display
 |  Italic  |  {{ITALIC::text}}  |
 |  Break  |  {{BREAK}}  |
 |  Image  |  {{IMAGE::src url::alt text}}  |
-|  Ordered list  |  {{OLIST::item 1|item 2}}  |
-|  Unordered list  |  {{ULIST::item 1|item2}}  |
+|  Ordered list  |  {{OLIST::item 1\|item 2}}  |
+|  Unordered list  |  {{ULIST::item 1\|item2}}  |
 
 
 ## Question
