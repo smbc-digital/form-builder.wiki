@@ -12,15 +12,19 @@ Tag parsers allow us to show a collected form data value on a page. This allows 
 ## TagParser Methods
 
 ### Parse
-Currently works with `Text` property for all TagParsers
+Currently works with `Text` property for all TagParsers EXCEPT OLIST and ULIST
 
 and
 
-`Text` property and `Hint` property for {{QUESTION:answer}} and {{FORMDATA:answer}}
+`Text` property and `Hint` property for {{QUESTION:answer}} and {{FORMDATA:answer}} and {{STRONG::text}} and {{BOLD::text}} and {{EMPHASIS::text}} and {{ITALIC::text}} and {{BREAK}} and {{IMAGE::url::alt text}}
 
 and
 
 `Text` property and `LeadingParagraph` for {{PAYMENTAMOUNT}} and {{CASEREFERENCE}}
+
+and
+
+`IAG` property and `Hint` property for {{ULIST::item 1|item 2}} and {{OLIST::item 1|item 2}}
 
 ### ParseString
 Works for any `String` value
@@ -45,6 +49,14 @@ You have the ability to specify a formatter for the value which is to be display
 |  PaymentAmount |    {{PAYMENTAMOUNT}}  |
 |  CaseReference|    {{CASEREFERENCE}}  |
 |  MailTo|    {{MAILTO:john.smith@stockport.gov.uk}}  |
+|  Strong |  {{STRONG::text}}  |
+|  Bold  |  {{BOLD::text}}  |
+|  Emphasis  |  {{EMPHASIS::text}}  |
+|  Italic  |  {{ITALIC::text}}  |
+|  Break  |  {{BREAK}}  |
+|  Image  |  {{IMAGE::src url::alt text}}  |
+|  Ordered list  |  {{OLIST::item 1|item 2}}  |
+|  Unordered list  |  {{ULIST::item 1|item2}}  |
 
 
 ## Question
