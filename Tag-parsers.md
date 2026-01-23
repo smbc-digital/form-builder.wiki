@@ -40,7 +40,7 @@ so the example above is using the `QUESTION` tag parser and will be replaced wit
 You have the ability to specify a formatter for the value which is to be displayed, this can be done by suppplying an additional value when adding a tag parser, refer to the [Formatters](https://github.com/smbc-digital/form-builder/wiki/Formatter) entry 
 
 # Current Tag parsers
-## NOTE - Strong, Bold, Emphasis, Italic, Image, Unordered list and Ordered list require double `::`
+NOTE - Strong, Bold, Emphasis, Italic, Image, Unordered list and Ordered list require double `::`
 
 |  Tag | Example |
 |--------------------------|-------|
