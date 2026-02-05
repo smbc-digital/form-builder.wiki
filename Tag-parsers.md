@@ -58,7 +58,7 @@ NOTE - Strong, Bold, Emphasis, Italic, Image, Unordered list and Ordered list re
 |  Image  |  {{IMAGE::src url::alt text}}  |
 |  Ordered list  |  {{OLIST::item 1\|item 2}}  |
 |  Unordered list  |  {{ULIST::item 1\|item2}}  |
-|  Date  |  {{DATE::item 1}}  |
+|  Date  |  {{DATE::string}}  |
 
 
 ## Question
@@ -168,4 +168,31 @@ MailTo allows you to display a mailto within a line or text with the correct htm
 	"Text": "Contact {{MAILTO:john.smith@stockport.gov.uk}} for more information"
     }
 }
+```
+
+## Date
+
+Allows you to pull through a dynamic date, either based on a predefined string listed below:
+
+|  Parameter | Output |
+|--------------------------|-------|
+|  childBirthYear           |    Current date - 15 years |
+|  adultBirthYear           |    Current date - 40 years |
+|  oapBirthYear |    Current date - 66 years  |
+|  nextWeek |    Current date + 7 days  |
+|  nextMonth |    Current date + 1 month  |
+|  nextYear |    Current date + 1 year  |
+|  lastWeek |  Current date - 1 week |
+|  lastMonth |  Current date - 1 month  |
+
+Or a custom day, week, month or year parameter that's passed in.
+
+
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "the date is {{DATE:+17y}}"
+    }
+},
 ```
