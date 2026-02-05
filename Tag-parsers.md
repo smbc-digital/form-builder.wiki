@@ -58,6 +58,7 @@ NOTE - Strong, Bold, Emphasis, Italic, Image, Unordered list and Ordered list re
 |  Image  |  {{IMAGE::src url::alt text}}  |
 |  Ordered list  |  {{OLIST::item 1\|item 2}}  |
 |  Unordered list  |  {{ULIST::item 1\|item2}}  |
+|  Date  |  {{DATE::item 1}}  |
 
 
 ## Question
