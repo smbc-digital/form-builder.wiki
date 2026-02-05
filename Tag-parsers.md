@@ -190,7 +190,7 @@ Allows you to pull through a dynamic date, either based on a predefined string l
 {
     "Type": "p",
     "Properties": {
-        "Text": "the date is {{DATE:childBirthYear}}"
+        "Text": "the date is {{DATE::childBirthYear}}"
     }
 },
 ```
@@ -206,7 +206,7 @@ The example listed below would return current date + 17 years.
 {
     "Type": "p",
     "Properties": {
-        "Text": "the date is {{DATE:+17y}}"
+        "Text": "the date is {{DATE::+17y}}"
     }
 },
 ```
