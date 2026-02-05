@@ -184,8 +184,13 @@ Allows you to pull through a dynamic date, either based on a predefined string l
 |  nextYear |    Current date + 1 year  |
 |  lastWeek |  Current date - 1 week |
 |  lastMonth |  Current date - 1 month  |
+|  lastYear |  Current date - 1 year |
 
-Or a custom day, week, month or year parameter that's passed in.
+Or a custom day, week, month or year parameter that's passed in the format:
+
+(+/-)(X)(d/w/m/y)
+
+The example listed below would return current date + 17 years.
 
 
 ```json
