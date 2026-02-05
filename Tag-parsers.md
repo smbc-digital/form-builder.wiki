@@ -186,6 +186,15 @@ Allows you to pull through a dynamic date, either based on a predefined string l
 |  lastMonth |  Current date - 1 month  |
 |  lastYear |  Current date - 1 year |
 
+```json
+{
+    "Type": "p",
+    "Properties": {
+        "Text": "the date is {{DATE:childBirthYear}}"
+    }
+},
+```
+
 Or a custom day, week, month or year parameter that's passed in the format:
 
 (+/-)(X)(d/w/m/y)
