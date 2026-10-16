@@ -17,6 +17,8 @@
 |  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  MaxLength               |     int  | ❌  |  2   | Set max length for the input field |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
+|  MinTime |     string |  ❌  | ❌ | Set a minimum time that can be inputted |
+|  MaxTime |     string |  ❌  | ❌ | Set a maximum time that can be inputted |
 
 ## Time input examples
 ### DS Json for single time input on a page
@@ -64,6 +66,8 @@
     "CustomValidationMessage": "This field is required",
     "ValidationMessageInvalidTime": "Enter a valid time",
     "CustomValidationMessageAmPm": "You must choose AM or PM",
+    "MinTime": "12:00",
+    "MaxTime": "17:00",
     "MaxLength": "4",
     "TargetMapping": "customer.time",
     "Optional": false
