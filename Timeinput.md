@@ -17,8 +17,8 @@
 |  LegendAsH1              |     bool    | ❌  | false |  Display the input's label as a h1 and not a legend (if this is set to true, HideTitle in the Page properties should also be set to true) |
 |  MaxLength               |     int  | ❌  |  2   | Set max length for the input field |
 |  SummaryLabel |     string |  ❌  | ❌ | Change the label associated with this input on the summary |
-|  MinTime |     string |  ❌  | ❌ | Set a minimum time that can be inputted |
-|  MaxTime |     string |  ❌  | ❌ | Set a maximum time that can be inputted |
+|  MinTime |     string |  ❌  | ❌ | Set a minimum time that can be inputted. 24 hour clock inclusive, e.g. "13:00" would allow any time of 1pm and after. |
+|  MaxTime |     string |  ❌  | ❌ | Set a maximum time that can be inputted. 24 hour clock inclusive, e.g. "13:00" would allow any time of 1pm and before. |
 
 ## Time input examples
 ### DS Json for single time input on a page
